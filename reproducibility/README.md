@@ -13,10 +13,14 @@ are also available under `../paper/data/`.
 The original files retain historical absolute paths, parent-run imports and
 references to external checkpoints/task banks. Before any fresh evaluation,
 provide those assets, reconstruct dependencies, and adapt paths. We have not
-validated these archives as a turnkey standalone evaluator. No checkpoint,
-task-bank/trajectory tensor, environment installation, active job, or new
-experimental result is included in this release.
+validated these archives as a turnkey standalone evaluator. Model checkpoints, full processed task-bank tensors, the original installed
+environment, and complete raw trajectories/logs are not included. Selected
+case-visualization arrays are available under `../paper/data/`. No new
+experimental execution was performed for this release.
 
 Snapshot file hashes identify the actual source content; no upstream source
 commit is inferred. Added upstream LICENSE copies sit outside the original
 v30 manifest; the original manifest-covered files remain unchanged.
+
+For the current method/results index and environment setup, see
+[code and data](../docs/CODE_AND_DATA.md) and [installation](../docs/INSTALL.md).

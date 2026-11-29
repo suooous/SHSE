@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use SHSE, please cite the author manuscript below."
+title: "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Guojie
+  - family-names: Wang
+    given-names: Haitao
+  - family-names: Zou
+    given-names: Guowei
+  - family-names: Wu
+    given-names: Hejun
+repository-code: "https://github.com/suooous/SHSE"
+url: "https://github.com/suooous/SHSE"
+preferred-citation:
+  type: generic
+  title: "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models"
+  authors:
+    - family-names: Wang
+      given-names: Guojie
+    - family-names: Wang
+      given-names: Haitao
+    - family-names: Zou
+      given-names: Guowei
+    - family-names: Wu
+      given-names: Hejun
+  year: 2026
+  notes: "Author manuscript, v41."
+  url: "https://github.com/suooous/SHSE"

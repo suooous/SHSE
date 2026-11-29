@@ -1,0 +1,21 @@
+{
+  "source": "paper/figures/framework_v28_original.jpg",
+  "source_sha256": "cdc14b70687495e2504ab7e8f4d7d7e7a55d78855fb953982940fb02f4085514",
+  "transform": {
+    "crop_box_xyxy": [
+      22,
+      287,
+      2748,
+      1319
+    ],
+    "whitespace_threshold": 18,
+    "padding_pixels": 30,
+    "output_size": [
+      1800,
+      681
+    ],
+    "resampling": "Lanczos",
+    "jpeg_quality": 94
+  },
+  "note": "README preview derived from existing manuscript artwork; original source unchanged."
+}

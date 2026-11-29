@@ -1,0 +1,45 @@
+# Reconstructed from the archived H-JEPA pyproject.toml; not a historical lockfile.
+# Install the matching PyTorch CUDA wheels first; see docs/INSTALL.md.
+torch==2.7.1
+torchvision==0.22.1
+torchaudio==2.7.1
+gymnasium==1.2.3
+mujoco==3.14.0
+dm-control==1.0.47
+ogbench==1.2.1
+numpy
+scipy
+einops
+loguru
+tabulate
+h5py
+hdf5plugin
+tqdm
+gdown
+typer
+rich
+hydra-core
+omegaconf
+scikit-learn
+pillow
+pygame
+pymunk
+shapely
+minigrid
+opencv-python
+stable-baselines3
+imageio
+jax
+flax
+PyOpenGL
+huggingface-hub
+# Inherited training-stack imports / checkpoint compatibility; no training is required.
+stable-pretraining==0.1.7
+transformers>=4.50.0
+datasets>=4
+lightning>=2.5
+torchmetrics
+hydra-submitit-launcher
+wandb
+decord
+matplotlib

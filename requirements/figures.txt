@@ -1,0 +1,4 @@
+# Plotting dependencies; historical scripts may also require path adaptation.
+numpy
+matplotlib
+pillow
