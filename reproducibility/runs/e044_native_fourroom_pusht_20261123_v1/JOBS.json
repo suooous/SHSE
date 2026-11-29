@@ -1,0 +1,157 @@
+{
+  "F_fourroom_l3_s42": {
+    "key": "F_fourroom_l3_s42",
+    "phase": "formal",
+    "group": "fourroom_l3",
+    "env": "fourroom",
+    "seed": 42,
+    "gpu": 0,
+    "planned_tasks": 50
+  },
+  "F_fourroom_l3_s43": {
+    "key": "F_fourroom_l3_s43",
+    "phase": "formal",
+    "group": "fourroom_l3",
+    "env": "fourroom",
+    "seed": 43,
+    "gpu": 1,
+    "planned_tasks": 50
+  },
+  "F_fourroom_l3_s44": {
+    "key": "F_fourroom_l3_s44",
+    "phase": "formal",
+    "group": "fourroom_l3",
+    "env": "fourroom",
+    "seed": 44,
+    "gpu": 0,
+    "planned_tasks": 50
+  },
+  "ENG_fourroom_l3_s42": {
+    "key": "ENG_fourroom_l3_s42",
+    "phase": "superseded_engineering",
+    "group": "fourroom_l3",
+    "env": "fourroom",
+    "seed": 42,
+    "gpu": 0,
+    "planned_tasks": 1
+  },
+  "F_pusht_l3_s42": {
+    "key": "F_pusht_l3_s42",
+    "phase": "formal",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 1,
+    "planned_tasks": 50
+  },
+  "F_pusht_l3_s43": {
+    "key": "F_pusht_l3_s43",
+    "phase": "formal",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 43,
+    "gpu": 0,
+    "planned_tasks": 50
+  },
+  "F_pusht_l3_s44": {
+    "key": "F_pusht_l3_s44",
+    "phase": "formal",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 44,
+    "gpu": 1,
+    "planned_tasks": 50
+  },
+  "ENG_pusht_l3_s42": {
+    "key": "ENG_pusht_l3_s42",
+    "phase": "superseded_engineering",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 1,
+    "planned_tasks": 1
+  },
+  "F_pusht_l2_s42": {
+    "key": "F_pusht_l2_s42",
+    "phase": "formal",
+    "group": "pusht_l2",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 0,
+    "planned_tasks": 50
+  },
+  "F_pusht_l2_s43": {
+    "key": "F_pusht_l2_s43",
+    "phase": "formal",
+    "group": "pusht_l2",
+    "env": "pusht",
+    "seed": 43,
+    "gpu": 1,
+    "planned_tasks": 50
+  },
+  "F_pusht_l2_s44": {
+    "key": "F_pusht_l2_s44",
+    "phase": "formal",
+    "group": "pusht_l2",
+    "env": "pusht",
+    "seed": 44,
+    "gpu": 0,
+    "planned_tasks": 50
+  },
+  "ENG_pusht_l2_s42": {
+    "key": "ENG_pusht_l2_s42",
+    "phase": "superseded_engineering",
+    "group": "pusht_l2",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 0,
+    "planned_tasks": 1
+  },
+  "ENG_STOP_pusht_l3": {
+    "key": "ENG_STOP_pusht_l3",
+    "phase": "superseded_engineering",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 1,
+    "planned_tasks": 1,
+    "stop_at": 10
+  },
+  "ENG_fourroom_l3_s42_V11": {
+    "key": "ENG_fourroom_l3_s42_V11",
+    "phase": "engineering",
+    "group": "fourroom_l3",
+    "env": "fourroom",
+    "seed": 42,
+    "gpu": 0,
+    "planned_tasks": 1
+  },
+  "ENG_pusht_l3_s42_V11": {
+    "key": "ENG_pusht_l3_s42_V11",
+    "phase": "engineering",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 1,
+    "planned_tasks": 1
+  },
+  "ENG_pusht_l2_s42_V11": {
+    "key": "ENG_pusht_l2_s42_V11",
+    "phase": "engineering",
+    "group": "pusht_l2",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 0,
+    "planned_tasks": 1
+  },
+  "ENG_STOP_pusht_l3_V11": {
+    "key": "ENG_STOP_pusht_l3_V11",
+    "phase": "engineering",
+    "group": "pusht_l3",
+    "env": "pusht",
+    "seed": 42,
+    "gpu": 1,
+    "planned_tasks": 1,
+    "stop_at": 10
+  }
+}

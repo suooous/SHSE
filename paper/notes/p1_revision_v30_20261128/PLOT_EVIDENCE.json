@@ -1,0 +1,819 @@
+{
+  "main": [
+    {
+      "env": "AntMaze",
+      "arm": "B",
+      "counts": [
+        38,
+        38,
+        35
+      ],
+      "success": 111,
+      "total": 150,
+      "rate": 74.0
+    },
+    {
+      "env": "AntMaze",
+      "arm": "FIXED",
+      "counts": [
+        41,
+        40,
+        37
+      ],
+      "success": 118,
+      "total": 150,
+      "rate": 78.66666666666667,
+      "mean": 4.666666666666667,
+      "ci": [
+        -2.0,
+        11.333333333333332
+      ],
+      "rescue": 19,
+      "loss": 12
+    },
+    {
+      "env": "AntMaze",
+      "arm": "N1",
+      "counts": [
+        36,
+        41,
+        40
+      ],
+      "success": 117,
+      "total": 150,
+      "rate": 78.0,
+      "mean": 4.0,
+      "ci": [
+        -4.666666666666667,
+        12.666666666666664
+      ],
+      "rescue": 24,
+      "loss": 18
+    },
+    {
+      "env": "FourRoom",
+      "arm": "B",
+      "counts": [
+        45,
+        47,
+        45
+      ],
+      "success": 137,
+      "total": 150,
+      "rate": 91.33333333333333
+    },
+    {
+      "env": "FourRoom",
+      "arm": "FIXED",
+      "counts": [
+        47,
+        48,
+        48
+      ],
+      "success": 143,
+      "total": 150,
+      "rate": 95.33333333333333,
+      "mean": 4.0,
+      "ci": [
+        0.6666666666666666,
+        7.333333333333333
+      ],
+      "rescue": 7,
+      "loss": 1
+    },
+    {
+      "env": "FourRoom",
+      "arm": "N1",
+      "counts": [
+        49,
+        47,
+        49
+      ],
+      "success": 145,
+      "total": 150,
+      "rate": 96.66666666666667,
+      "mean": 5.333333333333333,
+      "ci": [
+        1.3333333333333333,
+        10.0
+      ],
+      "rescue": 10,
+      "loss": 2
+    },
+    {
+      "env": "Push-T",
+      "arm": "B",
+      "counts": [
+        7,
+        4,
+        5
+      ],
+      "success": 16,
+      "total": 150,
+      "rate": 10.666666666666666
+    },
+    {
+      "env": "Push-T",
+      "arm": "FIXED",
+      "counts": [
+        8,
+        2,
+        7
+      ],
+      "success": 17,
+      "total": 150,
+      "rate": 11.333333333333334,
+      "mean": 0.6666666666666666,
+      "ci": [
+        -7.547169811320755,
+        7.64022435897434
+      ],
+      "rescue": 12,
+      "loss": 11
+    },
+    {
+      "env": "Push-T",
+      "arm": "N1",
+      "counts": [
+        8,
+        4,
+        3
+      ],
+      "success": 15,
+      "total": 150,
+      "rate": 10.0,
+      "mean": -0.6666666666666666,
+      "ci": [
+        -7.335185185185183,
+        5.072463768115942
+      ],
+      "rescue": 13,
+      "loss": 14
+    }
+  ],
+  "ablations": [
+    {
+      "arm": "B",
+      "label": "H-JEPA L3 (native)",
+      "l2": "2/O/8",
+      "policy": "Native",
+      "reference": null,
+      "counts": [
+        38,
+        38,
+        35
+      ],
+      "success": 111,
+      "total": 150,
+      "rate": 74.0
+    },
+    {
+      "arm": "FIXED",
+      "label": "SHSE (persistent)",
+      "l2": "1/D/4",
+      "policy": "Persist",
+      "reference": "B",
+      "counts": [
+        41,
+        40,
+        37
+      ],
+      "success": 118,
+      "total": 150,
+      "rate": 78.66666666666667,
+      "mean": 4.666666666666667,
+      "ci": [
+        -2.0,
+        11.333333333333332
+      ],
+      "rescue": 19,
+      "loss": 12
+    },
+    {
+      "arm": "N1",
+      "label": "SHSE (refreshed)",
+      "l2": "1/D/4",
+      "policy": "Refresh",
+      "reference": "B",
+      "counts": [
+        36,
+        41,
+        40
+      ],
+      "success": 117,
+      "total": 150,
+      "rate": 78.0,
+      "mean": 4.0,
+      "ci": [
+        -4.666666666666667,
+        12.666666666666664
+      ],
+      "rescue": 24,
+      "loss": 18
+    },
+    {
+      "arm": "A1",
+      "label": "Midpoint skip",
+      "l2": "Skip",
+      "policy": "True goal",
+      "reference": "N1",
+      "counts": [
+        15,
+        20,
+        15
+      ],
+      "success": 50,
+      "total": 150,
+      "rate": 33.333333333333336,
+      "mean": -44.666666666666664,
+      "ci": [
+        -55.33333333333332,
+        -33.99999999999999
+      ],
+      "rescue": 9,
+      "loss": 76
+    },
+    {
+      "arm": "A2",
+      "label": "Local waypoint",
+      "l2": "1/L2/4",
+      "policy": "Native pred.",
+      "reference": "N1",
+      "counts": [
+        31,
+        33,
+        43
+      ],
+      "success": 107,
+      "total": 150,
+      "rate": 71.33333333333333,
+      "mean": -6.666666666666667,
+      "ci": [
+        -17.333333333333332,
+        4.0
+      ],
+      "rescue": 16,
+      "loss": 26
+    },
+    {
+      "arm": "N2",
+      "label": "Long refreshed rerun",
+      "l2": "2/O/8",
+      "policy": "Refresh",
+      "reference": "B",
+      "counts": [
+        37,
+        36,
+        35
+      ],
+      "success": 108,
+      "total": 150,
+      "rate": 72.0,
+      "mean": -2.0,
+      "ci": [
+        -12.0,
+        7.999999999999999
+      ],
+      "rescue": 20,
+      "loss": 23
+    },
+    {
+      "arm": "O2",
+      "label": "Long persistent",
+      "l2": "2/O/8",
+      "policy": "Persist",
+      "reference": "B",
+      "counts": [
+        29,
+        37,
+        33
+      ],
+      "success": 99,
+      "total": 150,
+      "rate": 66.0,
+      "mean": -8.0,
+      "ci": [
+        -18.0,
+        1.3333333333333337
+      ],
+      "rescue": 19,
+      "loss": 31
+    },
+    {
+      "arm": "FEEDBACK",
+      "label": "Residual release",
+      "l2": "1/D/4",
+      "policy": "Adaptive",
+      "reference": "FIXED",
+      "counts": [
+        33,
+        38,
+        40
+      ],
+      "success": 111,
+      "total": 150,
+      "rate": 74.0,
+      "mean": -4.666666666666667,
+      "ci": [
+        -11.999999999999998,
+        2.0
+      ],
+      "rescue": 9,
+      "loss": 16
+    },
+    {
+      "arm": "R1",
+      "label": "Single release",
+      "l2": "1/D/4",
+      "policy": "Adaptive",
+      "reference": "FIXED",
+      "counts": [
+        35,
+        37,
+        37
+      ],
+      "success": 109,
+      "total": 150,
+      "rate": 72.66666666666667,
+      "mean": -6.0,
+      "ci": [
+        -12.666666666666664,
+        0.6666666666666664
+      ],
+      "rescue": 8,
+      "loss": 17
+    },
+    {
+      "arm": "P1",
+      "label": "Progress-gated release",
+      "l2": "1/D/4",
+      "policy": "Adaptive",
+      "reference": "FIXED",
+      "counts": [
+        36,
+        38,
+        38
+      ],
+      "success": 112,
+      "total": 150,
+      "rate": 74.66666666666667,
+      "mean": -4.0,
+      "ci": [
+        -9.333333333333332,
+        0.6666666666666669
+      ],
+      "rescue": 5,
+      "loss": 11
+    }
+  ],
+  "tracking": [
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.1409258395433426",
+      "fixed_success": "1",
+      "other_error": "0.17141509056091309",
+      "other_success": "0",
+      "ratio": "0.35561505570731067",
+      "seed": "42",
+      "task": "8",
+      "native_error": 0.17141509056091309,
+      "shse_error": 0.1409258395433426
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.32578399777412415",
+      "fixed_success": "1",
+      "other_error": "0.6714379787445068",
+      "other_success": "0",
+      "ratio": "0.29047565131819364",
+      "seed": "42",
+      "task": "14",
+      "native_error": 0.6714379787445068,
+      "shse_error": 0.32578399777412415
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.1295997053384781",
+      "fixed_success": "1",
+      "other_error": "0.1306268721818924",
+      "other_success": "0",
+      "ratio": "0.6325712442200468",
+      "seed": "42",
+      "task": "25",
+      "native_error": 0.1306268721818924,
+      "shse_error": 0.1295997053384781
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.005585939157754183",
+      "fixed_success": "0",
+      "other_error": "0.1378251165151596",
+      "other_success": "1",
+      "ratio": "1.4406757233830119",
+      "seed": "42",
+      "task": "26",
+      "native_error": 0.1378251165151596,
+      "shse_error": 0.005585939157754183
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.008158395998179913",
+      "fixed_success": "0",
+      "other_error": "0.019528625532984734",
+      "other_success": "1",
+      "ratio": "23.001370645399362",
+      "seed": "42",
+      "task": "29",
+      "native_error": 0.019528625532984734,
+      "shse_error": 0.008158395998179913
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.09233041852712631",
+      "fixed_success": "1",
+      "other_error": "0.12605030834674835",
+      "other_success": "0",
+      "ratio": "0.4652172790610981",
+      "seed": "42",
+      "task": "35",
+      "native_error": 0.12605030834674835,
+      "shse_error": 0.09233041852712631
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.18973679840564728",
+      "fixed_success": "1",
+      "other_error": "0.29811522364616394",
+      "other_success": "0",
+      "ratio": "0.4667813539119592",
+      "seed": "42",
+      "task": "37",
+      "native_error": 0.29811522364616394,
+      "shse_error": 0.18973679840564728
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.034832149744033813",
+      "fixed_success": "0",
+      "other_error": "0.10797207802534103",
+      "other_success": "1",
+      "ratio": "0.7499420691569192",
+      "seed": "42",
+      "task": "42",
+      "native_error": 0.10797207802534103,
+      "shse_error": 0.034832149744033813
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.630557119846344",
+      "fixed_success": "1",
+      "other_error": "0.5679100155830383",
+      "other_success": "0",
+      "ratio": "0.9418337529924786",
+      "seed": "42",
+      "task": "49",
+      "native_error": 0.5679100155830383,
+      "shse_error": 0.630557119846344
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.3812275230884552",
+      "fixed_success": "1",
+      "other_error": "0.4475851058959961",
+      "other_success": "0",
+      "ratio": "0.6001028380504478",
+      "seed": "43",
+      "task": "5",
+      "native_error": 0.4475851058959961,
+      "shse_error": 0.3812275230884552
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.29316356778144836",
+      "fixed_success": "0",
+      "other_error": "0.38376864790916443",
+      "other_success": "1",
+      "ratio": "0.44877112652854395",
+      "seed": "43",
+      "task": "8",
+      "native_error": 0.38376864790916443,
+      "shse_error": 0.29316356778144836
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.17954879999160767",
+      "fixed_success": "1",
+      "other_error": "0.22006219625473022",
+      "other_success": "0",
+      "ratio": "0.3966274492417143",
+      "seed": "43",
+      "task": "15",
+      "native_error": 0.22006219625473022,
+      "shse_error": 0.17954879999160767
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.43775054812431335",
+      "fixed_success": "1",
+      "other_error": "0.4671647846698761",
+      "other_success": "0",
+      "ratio": "0.7238605405258962",
+      "seed": "43",
+      "task": "18",
+      "native_error": 0.4671647846698761,
+      "shse_error": 0.43775054812431335
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.2840459644794464",
+      "fixed_success": "0",
+      "other_error": "0.2957651615142822",
+      "other_success": "1",
+      "ratio": "0.6462593927395474",
+      "seed": "43",
+      "task": "24",
+      "native_error": 0.2957651615142822,
+      "shse_error": 0.2840459644794464
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.09241505712270737",
+      "fixed_success": "1",
+      "other_error": "0.11256172508001328",
+      "other_success": "0",
+      "ratio": "0.728971275313158",
+      "seed": "43",
+      "task": "25",
+      "native_error": 0.11256172508001328,
+      "shse_error": 0.09241505712270737
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.1747964769601822",
+      "fixed_success": "1",
+      "other_error": "0.26410794258117676",
+      "other_success": "0",
+      "ratio": "0.10486168781270079",
+      "seed": "43",
+      "task": "28",
+      "native_error": 0.26410794258117676,
+      "shse_error": 0.1747964769601822
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.013306803070008755",
+      "fixed_success": "0",
+      "other_error": "0.1038312315940857",
+      "other_success": "1",
+      "ratio": "0.31728309317796344",
+      "seed": "43",
+      "task": "30",
+      "native_error": 0.1038312315940857,
+      "shse_error": 0.013306803070008755
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.013271649368107319",
+      "fixed_success": "1",
+      "other_error": "0.022303074598312378",
+      "other_success": "0",
+      "ratio": "2.00355139950406",
+      "seed": "43",
+      "task": "38",
+      "native_error": 0.022303074598312378,
+      "shse_error": 0.013271649368107319
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.18959905207157135",
+      "fixed_success": "0",
+      "other_error": "0.09520570188760757",
+      "other_success": "1",
+      "ratio": "0.12622080127449875",
+      "seed": "43",
+      "task": "41",
+      "native_error": 0.09520570188760757,
+      "shse_error": 0.18959905207157135
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.37672027945518494",
+      "fixed_success": "1",
+      "other_error": "0.38523542881011963",
+      "other_success": "0",
+      "ratio": "0.8257109137659471",
+      "seed": "43",
+      "task": "42",
+      "native_error": 0.38523542881011963,
+      "shse_error": 0.37672027945518494
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.2822481691837311",
+      "fixed_success": "0",
+      "other_error": "0.12522850930690765",
+      "other_success": "1",
+      "ratio": "0.21489427525873595",
+      "seed": "43",
+      "task": "45",
+      "native_error": 0.12522850930690765,
+      "shse_error": 0.2822481691837311
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.07569505274295807",
+      "fixed_success": "1",
+      "other_error": "0.09033757448196411",
+      "other_success": "0",
+      "ratio": "4.064103943000065",
+      "seed": "44",
+      "task": "0",
+      "native_error": 0.09033757448196411,
+      "shse_error": 0.07569505274295807
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.08908335119485855",
+      "fixed_success": "1",
+      "other_error": "0.04278895631432533",
+      "other_success": "0",
+      "ratio": "1.2514113381094825",
+      "seed": "44",
+      "task": "2",
+      "native_error": 0.04278895631432533,
+      "shse_error": 0.08908335119485855
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.205705925822258",
+      "fixed_success": "0",
+      "other_error": "0.21074624359607697",
+      "other_success": "1",
+      "ratio": "0.813005954305858",
+      "seed": "44",
+      "task": "7",
+      "native_error": 0.21074624359607697,
+      "shse_error": 0.205705925822258
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.18023495376110077",
+      "fixed_success": "1",
+      "other_error": "0.20143087208271027",
+      "other_success": "0",
+      "ratio": "0.11466999661564407",
+      "seed": "44",
+      "task": "19",
+      "native_error": 0.20143087208271027,
+      "shse_error": 0.18023495376110077
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.2118065357208252",
+      "fixed_success": "1",
+      "other_error": "0.21615803241729736",
+      "other_success": "0",
+      "ratio": "0.13795980437944153",
+      "seed": "44",
+      "task": "27",
+      "native_error": 0.21615803241729736,
+      "shse_error": 0.2118065357208252
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.05668270215392113",
+      "fixed_success": "0",
+      "other_error": "0.10519019514322281",
+      "other_success": "1",
+      "ratio": "0.348316571285483",
+      "seed": "44",
+      "task": "28",
+      "native_error": 0.10519019514322281,
+      "shse_error": 0.05668270215392113
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.051114458590745926",
+      "fixed_success": "0",
+      "other_error": "0.11963287740945816",
+      "other_success": "1",
+      "ratio": "0.9465561994712087",
+      "seed": "44",
+      "task": "32",
+      "native_error": 0.11963287740945816,
+      "shse_error": 0.051114458590745926
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "-1",
+      "first_decision": "10",
+      "fixed_error": "0.8379702568054199",
+      "fixed_success": "0",
+      "other_error": "0.8579645156860352",
+      "other_success": "1",
+      "ratio": "0.7496116244815842",
+      "seed": "44",
+      "task": "38",
+      "native_error": 0.8579645156860352,
+      "shse_error": 0.8379702568054199
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.2953566014766693",
+      "fixed_success": "1",
+      "other_error": "0.3479900658130646",
+      "other_success": "0",
+      "ratio": "0.4289471724405826",
+      "seed": "44",
+      "task": "46",
+      "native_error": 0.3479900658130646,
+      "shse_error": 0.2953566014766693
+    },
+    {
+      "comparison": "FIXED-B",
+      "delta": "1",
+      "first_decision": "10",
+      "fixed_error": "0.3429628312587738",
+      "fixed_success": "1",
+      "other_error": "0.26920953392982483",
+      "other_success": "0",
+      "ratio": "0.1944998263279466",
+      "seed": "44",
+      "task": "49",
+      "native_error": 0.26920953392982483,
+      "shse_error": 0.3429628312587738
+    }
+  ],
+  "inputs_sha256": {
+    "e041_results.csv": "1184e363f7d628fa670b58372725f12cabb5eb17a49a92bf093cc1834b6574d4",
+    "e042_results.csv": "d28cd674323480a47e3c70b4d8cae8acbc291cff05c757421274300fff427cbe",
+    "e043_results.csv": "baa8d5ac38f4bd8b24a5c752f73431fc70ac930df6190594c60f77004ddbe3d2",
+    "e045_results.csv": "2ccbbbaf50ea08a089b453053c4577696d816b4ca474f00aab269662a7974163",
+    "e046_results.csv": "e91eabda7205bcea2dd9cc8718ec519e79bf602f38d4cce1fcb9a1a29c16ae3e",
+    "statistics95_v19.json": "e8dfaa4aecff1a7637080bb4faaaf84a9affff382d0965a7a7d6cb5906fe79b5",
+    "antmaze_author_reproductions.json": "68c702013ef2416edb95166b5c3679a118ddd82e30e07a4a323f9d5adcf1572c"
+  },
+  "tracking_source": "/data/wgh/hjepa-history/runtime/repo/docs/analysis/e040_value_review_20261122/CASES.csv",
+  "tracking_csv_sha256": "2436ef550cc64a7e3547850caf5f475e6da8240e0bf0ade64ecbd1e21b274475",
+  "supplemental_interval_source": "notes/polish_v23_20261126/e041_results_verified.json",
+  "supplemental_interval_sha256": "bb495775ced6798cb79b87d6a61d40830752a807218a2fc1b27464c541ed1460",
+  "scope": "Existing outcomes only. Paired 95% CIs inherited, interface contrasts sign-reversed with bounds reordered. No new bootstrap or model/environment execution."
+}

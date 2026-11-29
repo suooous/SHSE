@@ -1,0 +1,222 @@
+{
+  "selection": "Existing first audited rescue/loss cases; for each arm use steps 10,100,and the last native L1 input at or before first success or episode end.",
+  "scope": "Original 64x64 uint8 simulator observations; no reconstruction, interpolation, rerendering, model forward, or environment execution. Outcome-selected qualitative examples.",
+  "frames": [
+    {
+      "key": "rescue_B_0",
+      "task": 8,
+      "checkpoint": 42,
+      "arm": "B",
+      "physical_step": 10,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/solves/0006.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "a73c181270445e63d5626f53e4fca730facbe5ca585b0b2e58693f03031c869e",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "rescue_B_1",
+      "task": 8,
+      "checkpoint": 42,
+      "arm": "B",
+      "physical_step": 100,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/solves/0043.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "27164149225770d97a0a530edd4a1e53db10784c78cf7b91bb43aed6ead78d9c",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "rescue_B_2",
+      "task": 8,
+      "checkpoint": 42,
+      "arm": "B",
+      "physical_step": 345,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/solves/0123.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "7b6374f29ce8bce483e33f5ca8ab5cdf25e93b0ac76ec164c98e2e67bde362c2",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "rescue_FIXED_0",
+      "task": 8,
+      "checkpoint": 42,
+      "arm": "FIXED",
+      "physical_step": 10,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0006.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "a73c181270445e63d5626f53e4fca730facbe5ca585b0b2e58693f03031c869e",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "rescue_FIXED_1",
+      "task": 8,
+      "checkpoint": 42,
+      "arm": "FIXED",
+      "physical_step": 100,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0043.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "551776db81b5ebbf991ebc751cc925392a139158d0003d5fac66572d7fcfa063",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "rescue_FIXED_2",
+      "task": 8,
+      "checkpoint": 42,
+      "arm": "FIXED",
+      "physical_step": 220,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0091.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "e5ee6cca2ebaa72f485c3897f9eb27f70b3eb40bbf3cdd79f8913917469d029d",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "loss_B_0",
+      "task": 26,
+      "checkpoint": 42,
+      "arm": "B",
+      "physical_step": 10,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/solves/0006.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "30f83dec96d0e15394a99be4dc155914ba9ea41527292f071cb6d24049eeddb7",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "loss_B_1",
+      "task": 26,
+      "checkpoint": 42,
+      "arm": "B",
+      "physical_step": 100,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/solves/0043.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "677d582897e636d769203f4cb14bd35024006a968dd87193c9599d5763eba74d",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "loss_B_2",
+      "task": 26,
+      "checkpoint": 42,
+      "arm": "B",
+      "physical_step": 210,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/solves/0086.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "6f15c5237ae1637b6c3181638157883a2af3520dfe255261e4327d9089405347",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "loss_FIXED_0",
+      "task": 26,
+      "checkpoint": 42,
+      "arm": "FIXED",
+      "physical_step": 10,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/solves/0006.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "30f83dec96d0e15394a99be4dc155914ba9ea41527292f071cb6d24049eeddb7",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "loss_FIXED_1",
+      "task": 26,
+      "checkpoint": 42,
+      "arm": "FIXED",
+      "physical_step": 100,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/solves/0043.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "a71c42f9fca3ab4fba4cb0d5e145e22b3c30efee06a96a5b56a6cf5ddf278e5b",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    },
+    {
+      "key": "loss_FIXED_2",
+      "task": 26,
+      "checkpoint": 42,
+      "arm": "FIXED",
+      "physical_step": 345,
+      "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/solves/0123.pt",
+      "field": "input.observation",
+      "shape": [
+        64,
+        64,
+        3
+      ],
+      "observation_sha256": "f373f30f2ff8acc15f705038640c437bd07cb8eaa3e10ccea86213ab98a45faf",
+      "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true
+    }
+  ],
+  "sources": {
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/solves/0006.pt": "accffd4e1ba825f00c86b519a47a6579531702ff4a4965c4188ea92573052bcb",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/solves/0043.pt": "dc7aee1c1e1e8815a0e3be0a9508f156818cba8031eae6c0ec881c575250ff87",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/solves/0123.pt": "27f856ed6a06888b4eee770c35c8388eba7dbed582bbafc2b2143014c20416a1",
+    "runs/e040_subgoal_commitment_20261122_v1/done/F_B_s42_t8.json": "f3ef15a38e25a8a148f346d4a98accc4ee3fdbffde5b3271eaa62a29f08001ed",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t8/1795335977908430840/trajectory.pt": "c334411d62ccfca25309d819df41a2a7e162fe4529f4c6e2736dc84873d31a87",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0006.pt": "9c9e9fa21e87238fe7dad881a37ae17a9d14b2aad22e6a5b6855742a49a4f790",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0043.pt": "c651a0f75869c362d5c569a1cd38d44e5d223cc8765d8bd8fffaf1103f5f0b50",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0091.pt": "9d5905e3d799c662b525ffee318c4c901a0674632f64093b4bded5f7441e6790",
+    "runs/e040_subgoal_commitment_20261122_v1/done/F_FIXED_s42_t8.json": "6b10e617cd4bd08eff3e5559326751ee435d1eec4325036ec0d1a1c9f2296a87",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/trajectory.pt": "febda75347e813c21f0aabe3dd5c29203e963405f123c21d697f060e74d6928e",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/solves/0006.pt": "89c9238dc942c19b9221810b4f5263b8f36c1afd18ecca02d07e5456c166e956",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/solves/0043.pt": "aa92def3d924138cf6ee1d45313078eb8f92ce5ee30dba82e14d8ca2cd0e6c87",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/solves/0086.pt": "35661f3940e4dd21e07f888a19f62b290362be354403161ec32917eae75b0dd0",
+    "runs/e040_subgoal_commitment_20261122_v1/done/F_B_s42_t26.json": "8b557b8f09618224e009607ae520aa55cee3816893a70afb3157038305bd5516",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_B_s42_t26/1795340720245943087/trajectory.pt": "dc6aa1d9a99ce8e0c6ab25193ff28182388ac6cf354390d0518093139c845110",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/solves/0006.pt": "3b31a127ce0e4e03b69f08a4d342f042048808718f4827c11d938e6f5689f99a",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/solves/0043.pt": "c63b09132c03c9465cafad21eeccc0add36adb2fc0ebb4c2c25caaec7ac9e30b",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/solves/0123.pt": "9657d69ffa5922df4d890c09226c69dcd5ccae06867a9ea4b1dae91892212dea",
+    "runs/e040_subgoal_commitment_20261122_v1/done/F_FIXED_s42_t26.json": "0c1e4d771c57912ef1a3aefd534cf700846a6d333c89317cf13c04e5eb0d4979",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t26/1795340829465160546/trajectory.pt": "eba3a886355210425753316f838fc00b9cc589c91e807696bd85ad43b7cdb7ab"
+  },
+  "snapshot_sha256": "4e00e383b68df1ff8e979f1cc4f95260bc1be2360e020b2debce23b2eb36356f"
+}

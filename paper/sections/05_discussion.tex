@@ -1,0 +1,32 @@
+\section{Discussion and Limitations}
+
+When receding-horizon replanning can revise future steps, the value of an
+intermediate action depends on how closely the planner's continuation
+assumption matches subsequent execution (Eq.~\eqref{eq:mismatch_decomp}). Our
+results connect this mismatch from two angles: SHSE eliminates explicit
+reliance on a replaceable intermediate tail by aligning intermediate search to
+the next executable segment under dense upper-level scoring, while the
+shared-prefix diagnostic in Section~\ref{sec:continuation} provides controlled
+evidence that replacing the original continuation with native replanning can
+reduce subsequent local progress (with no established gain from additional
+optimization on the matched compute subset). Together, these findings
+characterize both the practical scope of short-horizon guided execution across
+tasks and the local sensitivity of multi-step plans to replanning, while
+leaving open how local continuation shifts translate into 350-step task gains
+and whether an independent benefit over fixed-target replanning holds.
+
+Several caveats bound these findings. In the local request comparisons,
+prefix-specific preparation and a stronger second request remain competing
+explanations, and H2T retains the predicted state and macro-action jointly.
+Across full-task comparisons, horizon, projection stride, and search dimension
+vary together, target-policy interactions remain uncertain, and Push-T's
+contact-rich dynamics appear less suited to coarse latent targets than
+navigation subgoals. Moreover, lower L3 tracking error across both rescues and
+losses shows that local alignment does not by itself determine task completion.
+
+Finally, all experiments use one frozen architecture, three checkpoints, and
+50 official tasks per environment, with AntMaze tasks informing both interface
+design and evaluation while FourRoom and Push-T evaluate the fixed interface
+without tuning. The continuation panel draws from native-source states, and
+generalization to other hierarchies, standalone behavioral equivalence, and
+deployment latency remain to be established.

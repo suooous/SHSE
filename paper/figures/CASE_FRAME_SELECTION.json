@@ -1,0 +1,22 @@
+{
+  "frame_key": "rescue_FIXED_2",
+  "image": "figures/case_frames/rescue_FIXED_t160.png",
+  "image_sha256": "bd731f4def9c698419b948fb32e61743ba8dd1d448f88dcd45e3849260b1f48c",
+  "physical_step": 160,
+  "checkpoint": 42,
+  "task": 8,
+  "arm": "FIXED",
+  "field": "input.observation",
+  "source": "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0067.pt",
+  "observation_sha256": "484bde56c938f85dd994f56a6c44cd80364e3eed9691af84251e2efc0e6a9441",
+  "denormalized_qpos_matches_saved_trajectory_atol_1e_minus12": true,
+  "first_success_step": 222,
+  "selection": "Visually inspected original native L1 observations at steps 140 through 220 of this same successful trajectory; step 160 shows the robot without foreground-wall occlusion. Selected for visual clarity only, not as a terminal observation.",
+  "sources": {
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/solves/0067.pt": "57d1ca3d6292a45a17a6621cb3b0ab0890eda386eb04f07041d5eb595a0936c6",
+    "runs/e040_subgoal_commitment_20261122_v1/attempts/F_FIXED_s42_t8/1795336010553605148/trajectory.pt": "febda75347e813c21f0aabe3dd5c29203e963405f123c21d697f060e74d6928e",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/done/F_FIXED_s42_t8.json": "6b10e617cd4bd08eff3e5559326751ee435d1eec4325036ec0d1a1c9f2296a87"
+  },
+  "scope": "Unmodified original uint8 observation; no rerendering, simulation, model call, interpolation, or experimental-outcome change."
+}

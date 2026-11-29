@@ -1,0 +1,11 @@
+{
+  "snapshot": "statistics95_v19.json",
+  "sha256": "e8dfaa4aecff1a7637080bb4faaaf84a9affff382d0965a7a7d6cb5906fe79b5",
+  "paired_csv_sha256": {
+    "e041_results.csv": "1184e363f7d628fa670b58372725f12cabb5eb17a49a92bf093cc1834b6574d4",
+    "e042_results.csv": "d28cd674323480a47e3c70b4d8cae8acbc291cff05c757421274300fff427cbe",
+    "e043_results.csv": "baa8d5ac38f4bd8b24a5c752f73431fc70ac930df6190594c60f77004ddbe3d2",
+    "e045_results.csv": "2ccbbbaf50ea08a089b453053c4577696d816b4ca474f00aab269662a7974163",
+    "e046_results.csv": "e91eabda7205bcea2dd9cc8718ec519e79bf602f38d4cce1fcb9a1a29c16ae3e"
+  }
+}

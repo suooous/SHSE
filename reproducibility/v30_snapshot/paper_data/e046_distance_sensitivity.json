@@ -1,0 +1,224 @@
+{
+  "scope": "Post-hoc descriptive sensitivity on all original endpoints; no models, environment, rerendering or new branch execution.",
+  "sources": 300,
+  "branches": 960,
+  "task_clusters": 50,
+  "original_progress_max_abs_error": 0.0,
+  "metrics": {
+    "original": "Frozen four-neighbor center graph and original endpoint visibility, extracted as a pure function.",
+    "center8": "Eight-neighbor center graph with closed-wall segment collision checks and visible endpoint connections.",
+    "corner_visibility": "All-pairs visibility graph of free-cell corners inset 1e-6 cell; closed-wall collision checks. Point-root diagnostic, not body-radius geodesic."
+  },
+  "inference": "All alternative intervals descriptive 95%, 10000 task-cluster bootstrap draws, Python Random seed 20261124; no change to frozen primary endpoint or 97.5% intervals.",
+  "comparisons": {
+    "original": {
+      "H1R-H2R": {
+        "mean": 0.02982590018922558,
+        "ci95": [
+          0.00994570745164001,
+          0.049272994828578234
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 169,
+        "negative_states": 129,
+        "by_checkpoint": {
+          "42": 0.03352923382264993,
+          "43": 0.011018879334347158,
+          "44": 0.04492958741067967
+        }
+      },
+      "H2T-H2R": {
+        "mean": 0.036086278651806504,
+        "ci95": [
+          0.016504900842053704,
+          0.05652649306113791
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 186,
+        "negative_states": 114,
+        "by_checkpoint": {
+          "42": 0.03032590457218275,
+          "43": 0.028853144261228238,
+          "44": 0.049079787122008514
+        }
+      },
+      "H2T-H1R": {
+        "mean": 0.0062603784625809185,
+        "ci95": [
+          -0.012718248052910972,
+          0.026060825459479065
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 162,
+        "negative_states": 137,
+        "by_checkpoint": {
+          "42": -0.003203329250467173,
+          "43": 0.017834264926881078,
+          "44": 0.0041501997113288554
+        }
+      },
+      "H2PLUS_R-H2R": {
+        "mean": -0.003738350195939862,
+        "ci95": [
+          -0.03228928732650594,
+          0.03209442282825345
+        ],
+        "tasks": 10,
+        "states": 60,
+        "positive_states": 29,
+        "negative_states": 30,
+        "by_checkpoint": {
+          "42": -0.013036205649938598,
+          "43": -0.02305747196960653,
+          "44": 0.024878627031725536
+        }
+      }
+    },
+    "center8": {
+      "H1R-H2R": {
+        "mean": 0.02982590018922558,
+        "ci95": [
+          0.009945707451640005,
+          0.049272994828578234
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 169,
+        "negative_states": 129,
+        "by_checkpoint": {
+          "42": 0.03352923382264996,
+          "43": 0.011018879334347127,
+          "44": 0.04492958741067964
+        }
+      },
+      "H2T-H2R": {
+        "mean": 0.0360862786518065,
+        "ci95": [
+          0.01650490084205369,
+          0.05652649306113789
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 186,
+        "negative_states": 114,
+        "by_checkpoint": {
+          "42": 0.03032590457218275,
+          "43": 0.028853144261228217,
+          "44": 0.04907978712200853
+        }
+      },
+      "H2T-H1R": {
+        "mean": 0.006260378462580922,
+        "ci95": [
+          -0.01271824805291098,
+          0.02606082545947907
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 162,
+        "negative_states": 137,
+        "by_checkpoint": {
+          "42": -0.003203329250467214,
+          "43": 0.017834264926881088,
+          "44": 0.004150199711328887
+        }
+      },
+      "H2PLUS_R-H2R": {
+        "mean": -0.0037383501959398643,
+        "ci95": [
+          -0.03228928732650602,
+          0.03209442282825349
+        ],
+        "tasks": 10,
+        "states": 60,
+        "positive_states": 29,
+        "negative_states": 30,
+        "by_checkpoint": {
+          "42": -0.013036205649938565,
+          "43": -0.02305747196960641,
+          "44": 0.024878627031725376
+        }
+      }
+    },
+    "corner_visibility": {
+      "H1R-H2R": {
+        "mean": 0.021962483622361622,
+        "ci95": [
+          0.00607507091211226,
+          0.03755622681404402
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 168,
+        "negative_states": 130,
+        "by_checkpoint": {
+          "42": 0.018205368414050717,
+          "43": 0.01479623962010728,
+          "44": 0.03288584283292687
+        }
+      },
+      "H2T-H2R": {
+        "mean": 0.029314739397347283,
+        "ci95": [
+          0.020671568228699713,
+          0.03793289078919782
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 191,
+        "negative_states": 109,
+        "by_checkpoint": {
+          "42": 0.02950952277566301,
+          "43": 0.02424102565213807,
+          "44": 0.034193669764240764
+        }
+      },
+      "H2T-H1R": {
+        "mean": 0.00735225577498566,
+        "ci95": [
+          -0.004760532590115654,
+          0.019647735984977825
+        ],
+        "tasks": 50,
+        "states": 300,
+        "positive_states": 164,
+        "negative_states": 135,
+        "by_checkpoint": {
+          "42": 0.011304154361612296,
+          "43": 0.009444786032030791,
+          "44": 0.0013078269313138884
+        }
+      },
+      "H2PLUS_R-H2R": {
+        "mean": -0.009226753435881262,
+        "ci95": [
+          -0.022934545896446626,
+          0.00418932538096844
+        ],
+        "tasks": 10,
+        "states": 60,
+        "positive_states": 30,
+        "negative_states": 29,
+        "by_checkpoint": {
+          "42": -0.0010457570665320215,
+          "43": -0.009998220534418617,
+          "44": -0.016636282706693144
+        }
+      }
+    }
+  },
+  "interaction_accounting": {
+    "experiment": "E046 only",
+    "unit": "primitive environment control steps, not MuJoCo integration substeps",
+    "formal_unique_control_steps": 16193,
+    "formal_initialization_steps": 1500,
+    "formal_total": 17693,
+    "engineering_total": 1241,
+    "all_total": 18934,
+    "shared_H2_first_segments_counted_once": true
+  },
+  "detail_file": "notes/interface_revision_v16_20261124/DISTANCE_SENSITIVITY.json"
+}

@@ -1,0 +1,102 @@
+{
+  "maze_type": "medium",
+  "maze_map": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "maze_unit": 4.0,
+  "offset_x": 4.0,
+  "offset_y": 4.0,
+  "source": "envs/hjepa-v100/lib/python3.11/site-packages/ogbench/locomaze/maze.py",
+  "source_sha256": "2dc9c19fd6d0e0e2d27eae97430eaa0e816c6bc2221463bbde051ee9dc328714",
+  "extraction": "AST literals only; no imports, environment creation or simulator step.",
+  "coordinate_rule": "wall cell (i,j) is centered at (j*maze_unit-offset_x,i*maze_unit-offset_y).",
+  "trajectory_free_cell_checks": {
+    "rescue_B_xy": 351,
+    "rescue_FIXED_xy": 223,
+    "rescue_goal": 1,
+    "rescue_start": 1,
+    "loss_B_xy": 220,
+    "loss_FIXED_xy": 351,
+    "loss_goal": 1,
+    "loss_start": 1
+  }
+}

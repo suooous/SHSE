@@ -1,0 +1,5 @@
+- seed=43
+- eval.num_eval=50
+- +eval.chunk_size=1
+- output.dir=repro_flat
+- policy=/data/wgh/hjepa-history/legacy/home_data/ckpts/ant/ant_lewm/seed43/ant_lewm_object.ckpt

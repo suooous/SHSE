@@ -1,0 +1,35 @@
+{
+  "source": "/data/wgh/hjepa-history/runtime/repo/docs/analysis/e040_value_review_20261122/EVENTS.csv",
+  "source_sha256": "d6cf8d3ed88d58675c1d2ae7be76290a62f97cb0ee0a6637033d2adb681500a3",
+  "selection": {
+    "arm": "FIXED",
+    "seed": 42,
+    "task": 8
+  },
+  "physical_steps": [
+    10,
+    30,
+    50,
+    70,
+    90,
+    110,
+    130,
+    150,
+    170,
+    190,
+    210
+  ],
+  "selected": [
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold",
+    "hold"
+  ]
+}

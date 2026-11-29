@@ -1,0 +1,17 @@
+{
+  "experiment": "E041",
+  "created": "2026-11-23T01:31:00.276433+08:00",
+  "start_epoch": null,
+  "deadline_epoch": null,
+  "workers_per_gpu": 8,
+  "worker_timeout_seconds": 7200,
+  "first_event_seconds": 900,
+  "total_physical_steps_cap": 271250,
+  "engineering_steps_cap": 5000,
+  "max_storage_gib": 128,
+  "reserve_gib": 128,
+  "automatic_retry": false,
+  "automatic_resume": false,
+  "engineering_wall_seconds": 10800,
+  "total_wall_seconds": 129600
+}

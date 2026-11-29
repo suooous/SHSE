@@ -1,0 +1,41 @@
+\section{Related Work}
+\textit{Hierarchical world models and frozen-model planners.}
+HWM combines high-level subgoals with receding-horizon low-level planning
+in a shared latent space~\cite{hwm}. H-JEPA uses level-specific spaces with
+upper-level goal costs and temporal decomposition~\cite{hjepa}. SHSE reuses
+its encoders and solvers to specify L3 endpoint scoring and target timing
+for an explicit one-step L2 solve in the frozen hierarchy.
+WARP-JEPA freezes H-JEPA but trains trajectory proposers through model costs
+and best-of-$K$ behavior cloning~\cite{warp}. Candidate selection replaces
+iterative search in supported calls, with gradient fallback at unconditioned
+episode tails. SHSE retains test-time AdamW search and introduces no planner
+training.
+
+\textit{Subgoals, timing, and execution.}
+Options formalize temporal abstraction~\cite{options}; HIRO and HAC learn
+goal-conditioned hierarchies~\cite{hac,hiro}, HiTS specifies target
+timing~\cite{hits}, and Director learns latent manager goals~\cite{director}.
+Mind the Gap constrains macro-action search around training actions in Hi-LeWM
+and examines execution timing and staged commitment through an episode-start
+waypoint sequence~\cite{gap}. SHSE reoptimizes a short L2 segment within a
+bounded target window; its shared-prefix intervention measures the local effect
+of retaining an original continuation request. Its local-waypoint
+control uses the current native plan, retaining indirect upper-level guidance.
+Diffusion Policy executes learned action sequences with receding-horizon
+control~\cite{diffusion}.
+D$^2$PPO improves diffusion-policy representations through dispersive
+regularization and policy-gradient fine-tuning~\cite{d2ppo}. OGPO combines
+one-step action generation with representation spreading and online policy
+optimization~\cite{ogpo}. Its one step concerns generative sampling;
+SHSE's concerns the L2 planning horizon.
+Unlike generic receding-horizon MPC, SHSE specifies an intermediate latent
+solve route inside a frozen predictive hierarchy, preserving upper-level goal
+semantics without skipping L2.
+
+\textit{Predictive representations and control.}
+I-JEPA and V-JEPA learn predictive visual features~\cite{ijepa,vjepa}.
+Action-conditioned latent planning appears in V-JEPA~2, DINO-WM, and
+LeWorldModel~\cite{vjepa2,lewm,dinowm}. Visual Foresight, PlaNet, and PETS
+optimize actions through predictions~\cite{pets,foresight,planet}. Dreamer,
+TD-MPC2, and MBPO combine models with learned
+behavior~\cite{dreamer,tdmpc2,mbpo}.

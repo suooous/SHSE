@@ -1,0 +1,62 @@
+{
+  "source_states": 300,
+  "local_branch_outcomes": 960,
+  "task_clusters": 50,
+  "subset_task_clusters": 10,
+  "comparisons": {
+    "H1R-H2R@20": {
+      "states": 300,
+      "tasks": 50,
+      "mean": 0.029825900189225582,
+      "ci": [
+        0.007290732940840763,
+        0.05250244301401728
+      ],
+      "level": 0.975,
+      "positive_states": 169,
+      "negative_states": 129,
+      "tied_states": 2
+    },
+    "H2T-H2R@20": {
+      "states": 300,
+      "tasks": 50,
+      "mean": 0.036086278651806504,
+      "ci": [
+        0.013790281138963204,
+        0.06020855989100521
+      ],
+      "level": 0.975,
+      "positive_states": 186,
+      "negative_states": 114,
+      "tied_states": 0
+    },
+    "H2PLUS_R-H2R@20_descriptive": {
+      "states": 60,
+      "tasks": 10,
+      "mean": -0.0037383501959398643,
+      "ci": [
+        -0.03228928732650594,
+        0.03209442282825345
+      ],
+      "level": 0.95,
+      "positive_states": 29,
+      "negative_states": 30,
+      "tied_states": 1
+    },
+    "H2T-H1R@20_posthoc_descriptive": {
+      "states": 300,
+      "tasks": 50,
+      "mean": 0.00626037846258092,
+      "ci": [
+        -0.012718248052910974,
+        0.026060825459479072
+      ],
+      "level": 0.95,
+      "positive_states": 162,
+      "negative_states": 137,
+      "tied_states": 1
+    }
+  },
+  "full_task_outcomes_unchanged": 2550,
+  "scope": "CSV identities and task-weighted means recomputed; intervals inherited from the frozen final CPU audit. No bootstrap, fitting, model calls or simulation."
+}

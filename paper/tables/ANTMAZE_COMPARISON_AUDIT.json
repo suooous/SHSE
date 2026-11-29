@@ -1,0 +1,45 @@
+{
+  "summary_sha256": "68c702013ef2416edb95166b5c3679a118ddd82e30e07a4a323f9d5adcf1572c",
+  "outcomes_sha256": "1184e363f7d628fa670b58372725f12cabb5eb17a49a92bf093cc1834b6574d4",
+  "provenance": {
+    "source_type": "user_reported_external_reproduction",
+    "user_statement": "我做过了，在其他地方做过了，和论文结果一模一样，你可以帮我按照我的需求加进去论文里面吗",
+    "date": "2026-11-25",
+    "verification_scope": "Values accepted as author-supplied results. External run files, configurations and per-task outcomes have not been imported or independently audited.",
+    "task_level_pairing_available": false,
+    "raw_run_artifacts_imported": false,
+    "matching_published_reference": {
+      "url": "https://arxiv.org/abs/2610.06805",
+      "figure": "Figure 6, bottom: final depth evaluation",
+      "source_sha256": "8ac580e675deb136b9561e2d3fc9c00027875cb50d8d7adfc1f91551506d0757"
+    },
+    "statistic": "Success rate percent, mean and standard error; values supplied as matching the referenced results"
+  },
+  "reproduced_baselines": [
+    {
+      "label": "LeWM (flat)",
+      "mean_percent": 18.0,
+      "se_percent": 3.5
+    },
+    {
+      "label": "HWM (3 levels)",
+      "mean_percent": 38.7,
+      "se_percent": 3.5
+    }
+  ],
+  "local_counts": {
+    "B": {
+      "success": 111,
+      "total": 150
+    },
+    "FIXED": {
+      "success": 118,
+      "total": 150
+    },
+    "N1": {
+      "success": 117,
+      "total": 150
+    }
+  },
+  "scope": "Table generation only; no new experiment or paired inference for external summaries"
+}

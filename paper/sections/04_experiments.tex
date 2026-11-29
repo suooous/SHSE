@@ -1,0 +1,185 @@
+\section{Experimental Evaluation}
+\label{sec:experiments}
+\subsection{Experimental setup}
+\label{sec:setup}
+Our paired evaluation uses all 50 official tasks and frozen checkpoints 42/43/44
+in each environment.
+Budgets are 350 physical steps for Visual AntMaze medium-stitch, 210 for
+FourRoom, and 90 for Push-T. Both SHSE variants are evaluated throughout;
+FourRoom and Push-T use the fixed interface without tuning or outcome-based
+variant selection. Goal tolerances are one world unit for AntMaze quadruped
+navigation and 16 pixels for FourRoom navigation among rooms and distractors.
+Push-T requires joint agent/block position error below 20 pixels and block
+angle error below $\pi/9$. Success is goal termination within the episode budget.
+
+Paired methods share task snapshots, normalizers, solver settings, and initial
+planner seeds (checkpoint seed plus task index). L1/L2/L3 candidate counts are
+100/100/400 in AntMaze, 50/200/200 in FourRoom, and 25/50/200 in Push-T; AdamW
+learning rates are 0.06/0.10/0.10, 0.08/0.10/0.10, and 0.10/0.075/0.075,
+respectively. Solvers use FP32 and at most 90 updates, with early stopping
+after at least 30 updates, patience 5, and relative-improvement threshold 0.01.
+Task goals and feedback rules remain unchanged within each environment.
+
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Full-task success and paired differences from our locally reproduced
+native H-JEPA L3 baseline (pp). All local evaluations use 50 official tasks
+across three fixed checkpoints (150 paired outcomes); R/L: rescues/losses.
+AntMaze LeWM and HWM are author-reported reproductions (mean $\pm$ SE)
+without paired outcomes. Bold marks the best local success per environment.}
+\label{tab:main}
+\input{tables/consolidated_main.tex}
+\end{table}
+
+Throughout, we report unadjusted 95\% task-cluster bootstrap intervals; under
+Bonferroni adjustment across the respective primary comparisons, the FourRoom
+lower bounds reach zero whereas the two original primary local contrasts in
+Section~\ref{sec:continuation} remain positive. Intervals use 10,000 percentile
+bootstrap draws. AntMaze and FourRoom resample
+their 50 tasks, retaining all three fixed models within each task; Push-T
+resamples 21 source episodes, retaining overlapping windows and using the
+success-rate ratio over sampled windows. Bootstrap seeds are 20261122 for
+initial AntMaze comparisons, 20261123 for the remaining full-task analyses,
+20261124 for the original local panel, and 20261128 for its fixed-target
+follow-up (Section~\ref{sec:continuation}). A rescue is a
+native failure changed to success; a loss is the reverse.
+
+\subsection{Task performance across visual-control environments}
+SHSE's gains concentrate in navigation (Table~\ref{tab:main};
+Figure~\ref{fig:mainresults}). Persistent SHSE gains +4.67 pp on AntMaze,
+with positive differences on all three checkpoints, although its paired
+interval includes zero. On FourRoom, refreshed SHSE gains +5.33 pp, and both
+variants' unadjusted paired intervals exclude zero. Push-T's nearly balanced rescues
+and losses establish no net benefit: changing individual outcomes does not
+ensure higher aggregate success.
+
+Paired differences use our local native L3 baseline. The published AntMaze
+score of 73.3\%~\cite{hjepa} and author-reported LeWM/HWM reproductions provide
+unpaired context. Native two-level H-JEPA reaches 40.67\% on Push-T with
+different weights. To check the depth gap's sensitivity to evaluation settings,
+a separate 450-episode sequential check omits added seed and deterministic
+overrides: FourRoom L3 reaches 137/150, and Push-T L2/L3 reach 56/150 versus
+14/150. The lower three-level Push-T score persists outside paired evaluation.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/main_results_v21.pdf}
+\caption{Full-task performance. (a) Success over 150 outcomes per bar;
+markers show the three fixed checkpoints on the same 50 tasks. (b) Matched
+losses extend left and rescues right; labels give matched outcome counts.
+P/R: persistent/refreshed SHSE.}
+\label{fig:mainresults}
+\end{figure}
+\subsection{Dissecting guidance, horizon, and target stability}
+\label{sec:interfacecontrols}
+Controlled AntMaze comparisons examine how high-level direction, intermediate
+planning horizon, and target stability shape closed-loop execution
+(Table~\ref{tab:ablations}), using shared tasks and checkpoints.
+
+\textit{Keeping high-level guidance in the short solve.}
+The midpoint skip replacement omits L2, clears generated targets, and gives
+L1 the true goal in L2 space. It is not full-episode horizon-one planning.
+The waypoint alternative optimizes one L2 step toward index 1 of the current
+native prediction, excluding context, with L2-space terminal cost and zero
+action weight. Both retain SHSE's eligibility and state restoration. Refreshed
+SHSE is the reference because the waypoint uses the current plan.
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.7pt}
+\caption{Ten AntMaze configurations, 150 outcomes each. Differences are
+variant minus the block's reference, with paired 95\% intervals. L2 codes give
+horizon/projection/search dimension: O = ordinary, D = dense, L2 = L2-space
+cost. P/R: persistent/refreshed. Dashes mark references; bold marks the best
+success per block.}
+\label{tab:ablations}
+\input{tables/consolidated_ablations.tex}
+\end{table}
+The skip replacement loses 44.67 pp relative to refreshed SHSE
+(Figure~\ref{fig:ablations}b), supporting an explicit guided solve across the
+joint routing, goal-source, and solve changes. The closer waypoint control remains below SHSE
+in aggregate, but its paired interval includes zero and it wins on checkpoint
+44: upper-level scoring has model-dependent value.
+
+\textit{Focusing search on the next executable segment.}
+
+Averaged across target policies, the short/dense configuration improves success
+over long/ordinary by +9.33 pp (95\% CI \ShortEffectCI;
+Figure~\ref{fig:ablations}a). This comparison jointly changes the L2 horizon,
+projection, and search dimension. Long/refreshed performs another L2/L1 search under the current
+target; native executes
+its first solve. Their difference is uncertain (Table~\ref{tab:ablations}).
+
+Extending short search to window starts gives continuous persistent SHSE
+74.67\% success, versus 78.67\% for alternating SHSE and 74.00\% for native
+planning ($-4.00$~pp relative to alternating, 95\% task-cluster CI
+$[-12.67, +4.67]$).
+The alternating schedule remains the default: continuous execution offers no
+established gain, although checkpoint 44 favors it and the comparison couples
+start-point coverage with the remaining target horizon.
+
+\textit{Updating targets independently of planning length.}
+Target persistence has different point effects across configurations. With
+long/ordinary planning it lowers success to 66.00\%; with short/dense it
+reaches the highest observed success, 78.67\% (Figure~\ref{fig:ablations}a).
+A fixed mid-window target may be harder to reconcile with two-segment
+optimization than with a solve focused on the executable endpoint. The
+interaction interval includes zero; Section~\ref{sec:continuation} directly
+tests continuation choices. The short interface shows no clear aggregate
+preference between persistence and refresh.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/ablation_results_v21.pdf}
+\caption{AntMaze design comparisons. (a) Horizon/projection and target
+policy: the interaction is +6.67 pp, 95\% CI $[-4.00,+18.00]$. (b) Alternatives
+relative to SHSE-R (interface) or SHSE-P (release). Bars show paired-difference
+95\% intervals, not absolute-success uncertainty.}
+\label{fig:ablations}
+\end{figure}
+\textit{Residual-based target release.}
+A residual rule compares midpoint tracking error
+$e=\operatorname{mean}(z_1-\hat z)^2$ with predicted movement
+$m=\operatorname{mean}(\hat z-z_0)^2$: $z_0$ is the window-start L2 state,
+$z_1$ the observed midpoint, and $\hat z$ its native prediction.
+Repeated release selects native actions when $e>m$, otherwise persistent SHSE.
+Single release considers only the first such midpoint; progress-gated release
+also requires no improvement toward the old L3 target. Either decision
+exhausts the allowance; no thresholds are outcome-fitted.
+
+Residual-based release provides no established improvement over persistence
+(Table~\ref{tab:ablations}; Figure~\ref{fig:ablations}b). All three point
+estimates favor persistent SHSE, but their paired intervals include zero.
+Tracking residuals alone therefore do not supply a demonstrated rule for
+deciding when to replace the stored target.
+
+\subsection{How SHSE changes execution}
+\label{sec:execution}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/execution_diagnostics_v21.pdf}
+\caption{Execution and tracking. (a,b) One matched AntMaze rescue
+(checkpoint 42, task 8). Diamonds: shared prefix ends at $t=10$; open orange
+circles: subsequent SHSE calls; stars: goal; squares: final states. Original
+observations retain their times; SHSE's $t=160$ frame precedes success at 222.
+(c) All 19 rescues and 12 losses: L3 MSE to the stored target at the first
+intervention's deadline, on log scales. Below diagonal: lower SHSE error.}
+\label{fig:cases}
+\end{figure}
+SHSE changes actions in every evaluated episode. In the matched AntMaze rescue
+(Figure~\ref{fig:cases}a,b), both methods share the first ten steps. Native
+planning then fails to enter the leftward corridor toward the goal before
+the 350-step budget expires, whereas persistent SHSE follows it and succeeds
+at step 222. Paired losses appear in Figure~\ref{fig:mainresults}b.
+
+Better latent tracking does not ensure task completion. Persistent SHSE
+reduces L3 error to the stored target in 16 of 19 rescues and 10 of 12 losses
+(Figure~\ref{fig:cases}c). Alignment improves in both outcome groups, so
+this local proxy cannot explain which episodes succeed. Complete-task success
+must be assessed alongside tracking and local progress.
+
+Mean AntMaze paired-wrapper runtimes are similar across policies (native
+471.1~s, persistent 470.1~s, refreshed 469.4~s per episode); because the wrapper
+evaluates both branches with shared overhead, these timings do not measure
+standalone deployment latency.

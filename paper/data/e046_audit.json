@@ -1,0 +1,203 @@
+{
+  "queried_at": "2026-11-24T08:05:32.106782+08:00",
+  "result_updated": "2026-11-24T01:31:15.086163+08:00",
+  "scope": "CPU-only saved receipts and hashes, static protocol/report/worker/path metric review; no raw tensor trajectory re-execution, model forward, environment steps, live process/GPU probe, or job control.",
+  "hashes_verified": 611,
+  "manifest_failures": [],
+  "formal_receipts_verified": 300,
+  "branch_results": 960,
+  "receipt_boolean_checks": {
+    "source_observation_restored": 300,
+    "native_generated_goal": 300,
+    "native_archive_iters_equal": 300,
+    "native_archive_slots_equal": 300,
+    "native_buffers_unchanged": 300,
+    "paired_initial": 300,
+    "dense": 300,
+    "first_only": 300,
+    "same_L1_initial": 300,
+    "side_restored": 300,
+    "tail_L1_initial_paired": 300,
+    "tail_original_request": 300,
+    "h2_shared_prefix": 300
+  },
+  "comparisons_recomputed": {
+    "H1R-H2R@20": {
+      "mean": 0.029825900189225582,
+      "ci": [
+        0.007290732940840763,
+        0.05250244301401728
+      ],
+      "clusters": 50,
+      "level": 0.975,
+      "degenerate": false,
+      "inferential_valid": true,
+      "caution": null,
+      "task_directions": {
+        "positive": 33,
+        "negative": 17,
+        "zero": 0
+      },
+      "examples": [
+        {
+          "source_key": "s43_t5_early_0010",
+          "difference": -0.8237997458643598,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s43_t5_early_0010.json"
+        },
+        {
+          "source_key": "s44_t44_early_0010",
+          "difference": 0.9018235058714135,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s44_t44_early_0010.json"
+        }
+      ]
+    },
+    "H2T-H2R@20": {
+      "mean": 0.036086278651806504,
+      "ci": [
+        0.013790281138963204,
+        0.06020855989100521
+      ],
+      "clusters": 50,
+      "level": 0.975,
+      "degenerate": false,
+      "inferential_valid": true,
+      "caution": null,
+      "task_directions": {
+        "positive": 40,
+        "negative": 10,
+        "zero": 0
+      },
+      "examples": [
+        {
+          "source_key": "s43_t5_early_0010",
+          "difference": -0.7431950067783131,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s43_t5_early_0010.json"
+        },
+        {
+          "source_key": "s42_t29_early_0010",
+          "difference": 0.9246227009398638,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s42_t29_early_0010.json"
+        }
+      ]
+    },
+    "H1R-H2R@10_descriptive": {
+      "mean": 0.021161133269681807,
+      "ci": [
+        0.005822491203499458,
+        0.03645169519805422
+      ],
+      "clusters": 50,
+      "level": 0.95,
+      "degenerate": false,
+      "inferential_valid": true,
+      "caution": null,
+      "task_directions": {
+        "positive": 34,
+        "negative": 16,
+        "zero": 0
+      },
+      "examples": [
+        {
+          "source_key": "s42_t15_early_0010",
+          "difference": -0.552536074809935,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s42_t15_early_0010.json"
+        },
+        {
+          "source_key": "s43_t47_early_0010",
+          "difference": 0.8102366777851555,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s43_t47_early_0010.json"
+        }
+      ]
+    },
+    "H2PLUS_R-H2R@20_descriptive": {
+      "mean": -0.0037383501959398643,
+      "ci": [
+        -0.03228928732650594,
+        0.03209442282825345
+      ],
+      "clusters": 10,
+      "level": 0.95,
+      "degenerate": false,
+      "inferential_valid": true,
+      "caution": null,
+      "task_directions": {
+        "positive": 3,
+        "negative": 7,
+        "zero": 0
+      },
+      "examples": [
+        {
+          "source_key": "s43_t12_late_0110",
+          "difference": -0.28010888995106387,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s43_t12_late_0110.json"
+        },
+        {
+          "source_key": "s44_t3_late_0110",
+          "difference": 0.7817331722898526,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s44_t3_late_0110.json"
+        }
+      ]
+    },
+    "H2T-H1R@20_posthoc_descriptive": {
+      "mean": 0.00626037846258092,
+      "ci": [
+        -0.012718248052910974,
+        0.026060825459479072
+      ],
+      "clusters": 50,
+      "level": 0.95,
+      "degenerate": false,
+      "inferential_valid": true,
+      "caution": null,
+      "task_directions": {
+        "positive": 27,
+        "negative": 23,
+        "zero": 0
+      },
+      "examples": [
+        {
+          "source_key": "s44_t44_early_0010",
+          "difference": -0.9469717860571878,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s44_t44_early_0010.json"
+        },
+        {
+          "source_key": "s42_t29_early_0010",
+          "difference": 0.8778121931224989,
+          "receipt": "/data/wgh/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/done/F_s42_t29_early_0010.json"
+        }
+      ]
+    }
+  },
+  "branch_means20": {
+    "H1R": 0.23153523658381422,
+    "H2R": 0.20170933639458866,
+    "H2T": 0.23779561504639515,
+    "H2PLUS_R": 0.17497823583263863
+  },
+  "feature_associations": {
+    "S": {
+      "tasks": 50,
+      "descriptive_task_pearson": 0.12724073755005666,
+      "inference": "Association only; no OOF rule selection or deployment validation performed."
+    },
+    "G": {
+      "tasks": 50,
+      "descriptive_task_pearson": -0.018215038935028655,
+      "inference": "Association only; no OOF rule selection or deployment validation performed."
+    },
+    "target_distance": {
+      "tasks": 50,
+      "descriptive_task_pearson": -0.03474996682536454,
+      "inference": "Association only; no OOF rule selection or deployment validation performed."
+    },
+    "first_action_disagreement": {
+      "tasks": 50,
+      "descriptive_task_pearson": 0.21436088969340508,
+      "inference": "Association only; no OOF rule selection or deployment validation performed."
+    }
+  },
+  "interaction_steps": 18934,
+  "formal_interaction_steps": 17693,
+  "engineering_interaction_steps": 1241,
+  "delta_local_maze_cells": 0.25
+}

@@ -1,0 +1,298 @@
+\section{Reproducibility and Evaluation Details}
+\label{app:protocol}
+\subsection{Frozen settings and statistical analysis}
+The official AntMaze tasks are indexed 0--49. The frozen models use training
+seeds 42, 43, and 44. Initial-state snapshots use root seed 42,
+environment seed $42+\text{task}$, and planner seed
+$\text{model seed}+\text{task}$. A given task uses GPU index
+$\text{task}\bmod 2$. Candidate counts at L1/L2/L3 are 100/100/400, with at most
+90 AdamW iterations and the existing early stopping. Numerical evaluation uses
+FP32 and the MATH attention backend. Model weights, normalization, primitive
+feedback, and the true task goal remain frozen.
+
+At eligible calls, L1 plans two prediction steps with action blocks of five
+physical steps, so an executed segment spans ten physical steps. L2 action cost
+has weight zero in the AntMaze protocol. The frozen implementation defines the
+20-step window, eligibility checks, distinction between generated targets and
+true goals, and fallback near the episode end. Targets are not forced to persist
+through terminal or skipped-level cases.
+
+AntMaze's first stage has 450 new episodes; the second adds 750, reusing the
+first three arms. The third adds 300 interface-alternative episodes and reuses
+450 native/persistent/refreshed outcomes. Deduplication gives 1500 unique evaluations
+across ten methods, each complete on 50 tasks and three checkpoints.
+
+We bootstrap 50 tasks, retaining paired models. Stage one uses 10,000 draws,
+seed 20261122, and three Bonferroni 98.333\% intervals; stage two uses 10,000
+draws, seed 20261123, and ten 99.5\% intervals. The latter family
+contains re-solved-native minus native, target main effect, implementation main
+effect, interaction, single-release minus persistent, single-release minus
+repeated release, progress-gated minus persistent, progress-gated minus single
+release, refreshed SHSE minus native, and long/persistent minus native.
+Stage three prespecifies refreshed SHSE minus each interface alternative:
+10,000 draws, seed 20261123, retaining conservative 98.75\% intervals from the
+earlier four-comparison plan. Other contrasts are exploratory. Families remain
+separate, with no missing outcomes. Fixed models and planner streams do not
+add independent tasks.
+
+\subsection{Interface-alternative implementation and validation}
+Native horizon-one routing follows the intermediate skip rule at eligible
+midpoints. L1 receives the true task goal encoded at L2 and uses dense
+upper-space projection with its existing horizon. Generated subgoals and their
+action targets are cleared. The local-waypoint alternative uses index 1 of the
+current native L2 prediction, excluding the context state. L2 optimizes one
+step toward this detached L2-space target with terminal state cost only, upper
+projection disabled, and action weight zero. Its prediction then guides ordinary
+L1 execution. One L2 step corresponds to ten physical steps. Both alternatives
+restore the native post-solve RNG, initialization, buffers, and queues after
+the isolated replacement search, and use native behavior outside eligible
+calls. Every episode invokes its replacement at least once: the routing and
+waypoint variants have 2043 and 1813 eligible replacement calls, respectively.
+
+Engineering checks verify complete reference-trajectory reproduction on both
+GPUs, target semantics, repeatability, restoration, and eight workers per GPU.
+An unused action-goal field in the engineering oracle caused a failure before
+control began. Correcting it leaves the formal policy unchanged. Checks and
+failed attempts consume 4910 physical steps, separate from the 300 formal episodes.
+
+\subsection{Method identity mapping and complete counts}
+Table~\ref{tab:complete} gives all checkpoint-wise outcomes. The identity mapping
+links the method descriptions to the original experiment records so the
+main-text results can be reproduced.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Complete AntMaze results by model. Model identifiers denote frozen
+training checkpoints, not additional independent task sets.}
+\label{tab:complete}
+\input{tables/main_results.tex}
+\end{table}
+Source IDs map as follows: B = native; FIXED = persistent SHSE (primary);
+N1 = refreshed SHSE; N2/O2 = long refreshed/persistent; FEEDBACK = repeated
+residual release; R1/P1 = single/progress-gated release; A1 = native horizon-one routing;
+A2 = local-waypoint baseline. These IDs are scoped by environment and depth.
+
+\section{FourRoom and Push-T Protocol and Results}
+\label{app:cross}
+Public training checkpoints 42/43/44 remain frozen. Each task runs in a fresh
+process on GPU $\text{task}\bmod2$, with global seed equal to the checkpoint
+seed and solver seed equal to checkpoint seed plus task index. FourRoom uses
+its task-generation seed metadata; Push-T uses environment seed $42+\text{task}$.
+Evaluation uses deterministic Torch operations, FP32/highest matmul precision,
+TF32 disabled, and a deterministic cuBLAS workspace. Official model, task,
+normalizer, success criterion, and planner settings are retained. This is the
+local deterministic E043 protocol, not an unmodified paper reproduction.
+
+Both environments have L1 action blocks of five physical steps, L1 receding
+horizon two, and L2/L3 temporal strides two, preserving SHSE's 20-step window
+and ten-step midpoint. Push-T retains primitive action-cost weight 0.2 and
+upper-level noise 0.01; FourRoom retains primitive action weight zero.
+Persistent targets retain the original deadline, and refreshed targets use
+the same remaining window. The L2 reference has no L3 subgoal interface, so
+we do not label it an SHSE variant or introduce a new L2 adaptation.
+
+The baseline stage has 450 outcomes; transfer adds 600 (two environments,
+two SHSE variants, three models, 50 tasks). Twelve engineering native-execution
+trajectories exactly match stored L3 baseline actions, states, flags, and
+input hashes. Target transmission, restoration, STOP, and eight workers per
+GPU pass checks totaling 5410 physical steps. Formal evaluation completes
+without errors in 90,000 steps. Including AntMaze, the main tables contain
+2550 distinct outcomes, with reused rows counted once.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Complete transfer results. L2 is H-JEPA's native two-level reference;
+all other configurations use L3. Each model evaluates the same 50 task indices.}
+\label{tab:crosscounts}
+\input{tables/cross_environment_counts.tex}
+\end{table}
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Paired SHSE minus local native L3. Rescue/loss counts refer to the
+same task and checkpoint. All intervals include zero.}
+\label{tab:crosspaired}
+\input{tables/cross_environment_paired.tex}
+\end{table}
+
+The four comparisons in Table~\ref{tab:crosspaired} form a separate Bonferroni
+family: 10,000 ratio-bootstrap draws, analysis seed 20261123, 98.75\% intervals.
+FourRoom resamples 50 tasks; Push-T resamples 21 source episodes, keeping their
+overlapping task windows and all three models together. A prespecified 5 pp
+practical-benefit screen does not imply power to detect that effect. Persistent
+FourRoom gains fall below this screen; refreshed gains exceed it as a point
+estimate, but the interval includes zero. We neither pool the comparison
+families nor choose a variant after observing transfer outcomes.
+
+A separate native-entry evaluation (E044) removes the added environmental seed
+overlay and deterministic overrides and loops over tasks within each model
+process. Its 450 outcomes give FourRoom L3 137/150, Push-T L3 14/150, and Push-T
+L2 56/150, versus 137/150, 16/150, and 61/150 under E043. Neither protocol closes
+the gaps to the published 96.0\%, 17.3\%, and 45.3\% references, respectively.
+These runs change several execution conditions together and do not isolate a
+seed effect. E044 is retained as protocol sensitivity, not pooled into paired
+SHSE comparisons or the 2550-outcome main evidence count.
+
+\section{Target-Release Variants}
+\label{app:feedback}
+At an eligible midpoint, the residual rule compares the observed ten-step
+endpoint with its prediction in the same L2 representation:
+$e=\operatorname{mean}(z_1-\hat z)^2$ and
+$m=\operatorname{mean}(\hat z-z_0)^2$. Repeated release selects the native
+branch when $e>m$ and otherwise follows persistent SHSE. The single-release
+variant permits release only at the first eligible residual opportunity in
+the episode, then uses persistent SHSE for the rest of the episode.
+Progress-gated release also requires that distance to the old L3 target has
+not improved. Accepting or rejecting this first opportunity exhausts the
+decision allowance. No thresholds are fitted to the evaluation outcomes.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Target-release variants on AntMaze. Point differences alone do not
+establish superiority, equivalence, or harm.}
+\input{tables/feedback.tex}
+\end{table}
+Repeated release changes success by $-4.67$ pp relative to persistent SHSE.
+Its first-stage 98.333\% interval is $[-13.33,+3.33]$ pp.
+Single release minus persistent is
+$-6.00$ pp, with a second-stage 99.5\% interval of $[-16.00,+2.67]$ pp;
+progress-gated release minus persistent is $-4.00$ pp, with interval
+$[-11.33,+2.67]$ pp. None of these variants improves aggregate success over
+persistent SHSE, although outcomes vary by model (Table~\ref{tab:complete}).
+These results do not rule out other feedback strategies.
+
+\section{Case Provenance and Computational Accounting}
+\label{app:cases}
+Model 42/tasks 8 and 26 are the first audited rescue/loss identities, sharing
+states through intervention step 10. Their outcome-based selection does not
+estimate population effects. Coordinates and goals are checked against saved
+snapshots. Wall rectangles use the static OGBench medium-maze grid and its
+coordinate transform; all plotted trajectory roots, starts, and goals lie in
+traversable cells. Geometry extraction and plotting require no model or
+simulator calls.
+
+Timings include setup, interaction, logging, and concurrent solves.
+Matched candidate counts do not equalize iterations or FLOPs; branch times
+do not measure deployment latency. Snapshots, hashes, generation scripts,
+and the template accompany the paper; intervals retain their original families.
+
+\section{Same-State Continuation Panel}
+\label{app:mechanism}
+\subsection{Source identities and branch restoration}
+The continuation panel uses historical native B trajectories from the AntMaze
+full-task experiment. A legal source satisfies $t=10\pmod{20}$, has a generated
+L3-to-L2-to-L1 target chain, has not succeeded, and leaves at least twenty
+physical steps in the episode budget. Each model--task pair supplies the first
+legal source and the first legal source at or after step 100. The frozen source
+list contains all 300 expected states, with no structural missingness. The
+source manifest, raw observations, state witnesses, planning records, and
+asset references are fixed before formal execution.
+
+Restoration checks distinguish physical integration state, observation inputs,
+random generators, solver initialization, and planner buffers. The first
+candidate segment of H1 and H2 is identical at initialization; H2's additional
+segment uses a separately specified random stream. L1 initialization is paired
+independently of the L2 horizon shape. Both scientific horizon arms use dense
+upper-space evaluation. The H2R/H2T first segment is executed once; its endpoint
+is restored to compare the two continuations. H2T passes both the original
+second latent request and its associated macro-action to L1, which solves from
+the actual successor observation. It is not a direct replay of the predicted
+physical trajectory.
+
+The added-computation subset is selected by sorting SHA256 hashes of the
+strings \emph{task:\{id\}} for task indices 0--49 and taking the first ten.
+Selection depends only on task identity. The subset includes all three models
+and both source positions for those tasks. H2+ resumes the saved H2 parameters
+and AdamW state for 90 additional actual updates with stagnation stopping
+disabled; L1 and the subsequent refresh budget stay fixed. This is an
+additional-computation diagnostic, not an equal-cost alternative.
+
+\subsection{Path metric and task-cluster calculation}
+Distances use a four-neighbor graph of legal maze-cell centers, with
+collision-checked connections from continuous endpoints. World coordinates are
+scaled by the maze-cell width. The metric is an approximate traversable path
+length; it is neither Euclidean distance through walls nor exact continuous
+geodesic distance. All diagnostic endpoints are finite and available. Success
+has remaining distance zero and is absorbing within the local observation
+window. Local goal absorption occurs in one H1R branch and one H2T branch,
+both on model 42, and in no H2R or H2+ branches. These counts are local events
+and do not estimate 350-step task success.
+
+For each comparison, compute the branch difference within a source state,
+average the two source positions within each checkpoint, average the three
+fixed checkpoints within each task, then average tasks equally. Bootstrap
+10,000 task samples with analysis seed 20261124. The two primary comparisons
+use 97.5\% intervals as a two-comparison Bonferroni family. The ten-step
+comparison and H2+ comparison use descriptive 95\% intervals. H2T minus H1R
+was added during final review and is explicitly post hoc at 95\%. The ten-task
+H2+ comparison is clustered over those same ten tasks, not over all fifty.
+
+The 0.25-cell practical screen was fixed before formal results as one quarter
+of the maze grid scale. It screens local effect size and carries no claim
+about the minimum complete-task benefit. The primary upper bounds of
+0.05250 and 0.06021 cells fall below it. This bounds the observed average
+local effect under the chosen sampling and metric, without ruling out
+longer-term cumulative effects.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Additional-computation control on its matched ten-task subset. Means
+are twenty-step progress in maze cells. All columns use the same sources;
+these H2R means differ from the full-panel means in
+Table~\ref{tab:mechanismmeans}.}
+\label{tab:mechanismsubset}
+\input{tables/continuation_subset.tex}
+\end{table}
+
+\subsection{Execution-time quantities and identification limits}
+Let $C_1$ be the selected one-step plan's model cost, $C_{2,1}$ the cost of
+scoring only the first segment of the selected two-step plan, and $C_{2,2}$
+its full two-step cost. All costs use the same dense upper-space target
+objective at the source state. The saved features are
+\begin{equation}
+ S=C_{2,1}-C_1, \qquad G=C_{2,1}-C_{2,2}.
+\end{equation}
+$S$ describes a model-scored difference between first segments; $G$ describes
+the two-step plan's predicted later cost reduction. Neither is an observed
+physical advantage. The auxiliary features are source distance to the latent
+L3 target and mean squared disagreement between the first latent action
+segments. Their descriptive task-mean correlations with H1R minus H2R are
+$-0.035$ and 0.214, respectively; the corresponding $S/G$ correlations are
+0.127 and $-0.018$. No predictor is fitted or evaluated out of task, and no
+threshold is selected from these outcomes. Low linear association leaves
+nonlinear or conditional information unresolved.
+
+Positive and negative state effects both occur. For example, H1R minus H2R is
++0.90182 cells for model 44/task 44/early and $-0.82380$ for model 43/task
+5/early. H2T minus H2R is +0.92462 for model 42/task 29/early and $-0.74320$
+for model 43/task 5/early. These are outcome-based examples, not estimates of
+case prevalence or evidence that an execution-time selector can find them.
+
+\subsection{Engineering history and accounting}
+All reported local results use the repaired v1.2 implementation. An earlier
+engineering attempt found ordinary-versus-dense cost agreement but gradient
+maximum differences of $3.05\times10^{-5}$ to $4.58\times10^{-5}$, exceeding
+the original $10^{-5}$ equivalence tolerance. That equivalence claim is
+rejected; the older ordinary-projection N2 arm is not substituted for a dense
+H2 branch. The scientific branches are run with dense evaluation. Another
+engineering attempt omitted the fixed goal's evaluator history axis after a
+physical step; the repair reinstates the native per-step goal injection.
+Both failures precede formal results, remain recorded, and are included in
+the engineering budget.
+
+Final engineering checks cover all three checkpoints, archived N1 agreement
+for the short solve, paired initializations, complete observation and state
+restoration, the shared H2 prefix, actual extra update counts, and interruption
+logging. Formal execution completes 300 sources and 960 branch outcomes with
+no missing results or runtime errors. Interaction accounting totals 17,693
+formal physical steps and 1,241 engineering steps, including failed attempts
+and initialization, for 18,934 steps under a 24,000-step cap. Shared H2 prefixes
+are counted once. Final CPU review verifies 300 receipts and 611 saved
+protocol/result hashes, and reproduces the primary reported statistics.
+These checks establish the recorded comparison's engineering scope; they do
+not dynamically replay every saved raw tensor or validate a deployment policy.

@@ -1,0 +1,59 @@
+{
+  "scope": "Snapshot hashes, complete paired identities, task/checkpoint means and historical T/R agreement. Saved CIs checked against prior final audit; no new bootstrap, model or simulator calls.",
+  "sources": 300,
+  "branches": 900,
+  "task_clusters": 50,
+  "historical_replayed_branches": 600,
+  "comparisons": {
+    "H2T-H2R": {
+      "mean": 0.036086278651806504,
+      "ci": [
+        0.015830705824111453,
+        0.05645899049277971
+      ],
+      "primary": false
+    },
+    "H2T-H2F": {
+      "mean": 0.01276246246963162,
+      "ci": [
+        -0.0001945043356334772,
+        0.027052048031017618
+      ],
+      "primary": true
+    },
+    "H2F-H2R": {
+      "mean": 0.02332381618217488,
+      "ci": [
+        0.0055494562057299135,
+        0.041581533631652456
+      ],
+      "primary": false
+    }
+  },
+  "inputs": {
+    "e059_results.csv": {
+      "source": "runs/e059_fixed_goal_continuation_20261128_v1/RESULTS.csv",
+      "sha256": "6821173ca34878c58e2c01d9a0c49f43218711dedaacd3318c8a4bd599c58e7f"
+    },
+    "e059_results.json": {
+      "source": "runs/e059_fixed_goal_continuation_20261128_v1/RESULTS.json",
+      "sha256": "91f454ea5671bd2b2e321e4608725bc2f7086468dbca288c69ae0ca531cba022"
+    },
+    "e059_design.md": {
+      "source": "runs/e059_fixed_goal_continuation_20261128_v1/EXPERIMENT_DESIGN.md",
+      "sha256": "e74c0b0374d6d3555429d2b5301d759c8dbd61e6c49ff46283a04fecf4ed1f2e"
+    },
+    "e059_config.json": {
+      "source": "runs/e059_fixed_goal_continuation_20261128_v1/CONFIG_FROZEN.json",
+      "sha256": "cb9d4a79d885f80db9e8639e0ecfe11ff2d88c0f5be001525acc40ed7de00065"
+    },
+    "e059_final_audit.json": {
+      "source": "runs/e059_fixed_goal_continuation_20261128_v1/analysis_final/AUDIT.json",
+      "sha256": "7018090ee213cfadc187ebcd1f223a771b0e7bc1135e1c96eb850a77f3a1e26f"
+    },
+    "e059_final_review.json": {
+      "source": "runs/e059_fixed_goal_continuation_20261128_v1/FINAL_INDEPENDENT_REVIEW.json",
+      "sha256": "706b1bc5fea5d16f7c93e3de06e472d543b91d75606e5f4bdb93b1fe47acf8b9"
+    }
+  }
+}

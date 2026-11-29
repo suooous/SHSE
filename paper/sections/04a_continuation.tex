@@ -1,0 +1,148 @@
+\section{Diagnostic Analysis: Isolating Continuation-Replacement Mismatch}
+\label{sec:continuation}
+\begingroup
+\setlength{\baselineskip}{11pt}
+\makeatletter
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+ {-8pt plus -2pt minus -2pt}{4pt plus 2pt minus 2pt}%
+ {\normalfont\normalsize\bfseries\boldmath\rightskip=\z@ plus 8em\pretolerance=10000}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}%
+ {-4pt plus -1pt minus -1pt}{-0.5em plus -0.22em minus -0.1em}%
+ {\normalfont\normalsize\itshape}}
+\makeatother
+
+Section~\ref{sec:experiments} shows that aligning intermediate search to the
+next executable segment ($H=k=1$ with dense projection) improves navigation
+over longer planning. However, full-task comparisons alone cannot distinguish
+whether two-step planning degrades because its larger search space is harder to
+optimize, or because closed-loop replanning replaces the planned continuation
+(Eq.~\eqref{eq:mismatch_decomp}). To diagnose this mechanism directly, we
+conduct a controlled shared-state and shared-prefix intervention on AntMaze.
+Here, the continuation-retaining branch (\textbf{H2T}) serves as a
+\emph{counterfactual diagnostic probe} rather than a competing deployment
+policy, testing how subsequent local progress responds when the original
+second-segment request is retained rather than replaced by native refresh.
+
+\subsection{Shared-State and Shared-Prefix Diagnostic Protocol}
+\label{sec:diag_protocol}
+
+Across all 50 AntMaze tasks and checkpoints 42/43/44, we extract two frozen
+eligible states per native trajectory (the first eligible state and the first
+at or after step 100, requiring $t \equiv 10 \pmod{20}$, a generated target
+chain, an unfinished task, and $\ge 20$ remaining steps), yielding 300 states
+nested in 50 task clusters. From each frozen state $s_0$, one-step and two-step
+L2 solvers share the same L3 target, dense stride-one projection, and initial
+first-segment candidates, isolating horizon and continuation effects from
+projection stride:
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\setlength{\parsep}{0pt}
+\setlength{\topsep}{3pt}
+  \item \textbf{H1R} executes the one-step plan ($H=1$) for ten steps, then
+  applies native refresh for steps 10--20.
+
+  \item \textbf{H2R} executes the first ten-step segment of the two-step plan
+  ($H=2$), then applies the same native refresh rule from the resulting state.
+
+  \item \textbf{H2+} (compute control, 60 matched states across 10 tasks)
+  resumes H2's parameters and AdamW state for 90 additional updates without
+  early stopping before applying the same refresh rule as H2R.
+
+  \item \textbf{H2T} (counterfactual probe) shares H2R's exact ten-step
+  physical prefix, then passes the original second-segment predicted state and
+  macro-action request to L1 from the real midpoint observation.
+
+  \item \textbf{H2F} (fixed-target replanning control, 900 branch outcomes
+  across all 300 states and 50 task clusters) shares H2's ten-step prefix,
+  keeps the original L3 target and $t_0+20$ deadline, and re-solves one
+  remaining L2 segment with dense projection initialized from the original H2
+  candidate tails using a fresh AdamW optimizer.
+\end{itemize}
+
+We evaluate twenty-step local traversable progress in maze cells,
+\begin{equation}
+  P_{20} =
+  d(x_0, g_{\mathrm{task}}) - d(x_{20}, g_{\mathrm{task}}),
+  \label{eq:localprogress}
+\end{equation}
+using a collision-checked four-neighbor maze graph (absorbing zero distance
+upon success; physical coordinates enter only this offline metric). Paired
+differences are averaged within each task across states and checkpoints and
+evaluated via 10,000 task-cluster percentile bootstrap draws, alongside a
+prespecified $0.25$-cell geometric reference.
+
+\subsection{Diagnostic Findings}
+\label{sec:diag_results}
+
+Three controlled contrasts examine the mismatch hypothesis in
+Section~\ref{sec:theory} while bounding its empirical scope
+(Figure~\ref{fig:continuation}; Table~\ref{tab:continuation}):
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/continuation95.pdf}
+\caption{Initial continuation panel and paired local effects. H2R/H2T share their
+first ten steps. All intervals are paired 95\% task-cluster intervals.
+The H2+ contrast uses its matched ten-task subset; the other three contrasts
+use the full panel.}
+\label{fig:continuation}
+\end{figure}
+
+
+
+\paragraph{1. Short-horizon planning outperforms refreshed two-step planning,
+and additional optimization on the matched subset does not establish a gain.}
+Under identical dense projection and refresh rules, H1R exceeds H2R by
+$+0.030$ cells (95\% CI $[+0.010, +0.049]$), with positive point estimates on
+all three checkpoints. Additional optimization on the 60-state matched subset
+(H2+) does not establish a gain over matched H2R ($-0.004$ cells, 95\% CI
+$[-0.032, +0.032]$), weakening insufficient optimization as the sole
+explanation for H2R's deficit on this subset.
+
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Mean twenty-step progress (maze cells), rounded to three decimals.
+Each checkpoint contributes 100 full-panel and 20 subset states. H2+ differences
+use matched subset H2R, not full-panel H2R.}
+\label{tab:continuation}
+\input{tables/consolidated_continuation.tex}
+\end{table}
+
+\paragraph{2. Retaining the original continuation improves local progress over
+native refresh.}
+After an identical ten-step physical prefix, retaining the original
+second-segment request in H2T improves twenty-step progress over native refresh
+H2R by $+0.036$ cells (95\% task-cluster CI $[+0.016, +0.056]$ under the
+follow-up resampling with seed~20261128; the corresponding interval in
+Figure~\ref{fig:continuation} is $[+0.017, +0.057]$).
+H2T shows no established difference from H1R ($+0.006$ cells, 95\% CI
+$[-0.013, +0.026]$). At ten steps, H1R already leads H2R by $+0.021$ cells
+(95\% CI $[+0.006, +0.036]$), and in 33 of 300 states the shared H2 prefix
+trails H1R at step 10 before H2T overtakes it at step 20 while H2R remains
+behind---illustrating how a multi-step plan can lose local progress when its
+continuation is replaced.
+
+
+
+\paragraph{3. Calibration against fixed-target replanning and metric bounds.}
+Comparing H2T against the fixed-target replanning control H2F yields $+0.013$
+cells (95\% CI $[-0.0002,\allowbreak +0.0271]$), positive on all three checkpoints (near
+zero on checkpoint~42). Because this interval includes zero, an independent
+advantage of retaining the original request over fixed-target replanning is not
+established (nor is equivalence implied), and the auxiliary H2F minus H2R
+contrast ($+0.023$ cells) jointly varies target handling, remaining horizon,
+projection, and initialization. Post-hoc checks on eight-neighbor
+($+0.030$/\allowbreak$+0.036$ cells) and corner-visibility ($+0.022$/\allowbreak$+0.029$ cells) maze
+graphs preserve positive H1R$-$H2R and H2T$-$H2R effects on every checkpoint.
+Nevertheless, all local effects remain below the $0.25$-cell reference, H2T
+retains predicted-state and macro-action requests jointly, and twenty-step
+local progress does not by itself establish the mechanism of 350-step full-task
+gains.
+
+
+
+
+% Keep diagnostic figures and tables before Discussion.
+\FloatBarrier
+\endgroup

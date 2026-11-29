@@ -1,0 +1,16 @@
+{
+  "experiment": "E042",
+  "workers_per_gpu": 8,
+  "worker_timeout_seconds": 7200,
+  "first_event_seconds": 900,
+  "total_physical_steps_cap": 111500,
+  "engineering_steps_cap": 5000,
+  "max_storage_gib": 64,
+  "reserve_gib": 128,
+  "automatic_retry": false,
+  "automatic_resume": false,
+  "engineering_wall_seconds": 7200,
+  "total_wall_seconds": 43200,
+  "start_epoch": null,
+  "deadline_epoch": null
+}

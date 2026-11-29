@@ -1,0 +1,29 @@
+\begin{abstract}
+In long-horizon tasks, an overarching goal can remain stable while the path
+toward it is revised during execution. An action with limited immediate
+progress may prepare a later step, yet replanning can replace the continuation
+on which its value depends. We study how intermediate planning should
+coordinate its reliance on predicted continuations with selecting the next
+executable action in hierarchical world models. We propose Short-Horizon
+Subgoal Execution (SHSE), a training-free method that focuses intermediate
+search on the next executable segment while preserving upper-level goal
+guidance. SHSE optimizes one latent macro-action, scores its predicted endpoint
+against a high-level subgoal via dense upper-level projection, and delegates
+physical execution to the existing low-level controller. Planning length and
+goal updating are specified separately, supporting persistent and refreshed
+targets within one interface. Using frozen H-JEPA models, SHSE achieves
+positive success-rate gains over the locally reproduced native baseline on
+two visual navigation benchmarks: persistent SHSE improves success by
+4.67 percentage points on Visual AntMaze and 4.00 points on FourRoom, while
+refreshed SHSE improves success by 4.00 and 5.33 points, respectively.
+AntMaze paired intervals include zero, and the contact-rich Push-T
+manipulation task shows no established net benefit. Controlled AntMaze
+comparisons favor the short/dense configuration and distinguish explicit
+intermediate planning from skip routing. A shared-prefix diagnostic further
+shows that retaining the original second-segment request improves twenty-step
+local progress over native refresh, whereas additional optimization on the
+matched compute subset does not establish a gain. These findings provide
+controlled evidence that continuation replacement can be an active source of
+local execution degradation under replanning.
+\keywords{Hierarchical planning \and World models \and JEPA \and Subgoal execution}
+\end{abstract}

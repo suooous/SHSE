@@ -1,0 +1,23 @@
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Variant & L2 & Target & Success (\%) & $\Delta$ (pp) & 95\% CI (pp)\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Core configurations: reference native}}\\
+H-JEPA L3 (native) & 2/O/8 & Native & 74.00 & -- & --\\
+SHSE (persistent) & 1/D/4 & Persist & \textbf{78.67} & $+4.67$ & $[-2.00,+11.33]$\\
+SHSE (refreshed) & 1/D/4 & Refresh & 78.00 & $+4.00$ & $[-4.67,+12.67]$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{(a) Interface controls: reference SHSE-R}}\\
+Midpoint skip & Skip & True goal & 33.33 & $-44.67$ & $[-55.33,-34.00]$\\
+Local waypoint & 1/L2/4 & Native pred. & \textbf{71.33} & $-6.67$ & $[-17.33,+4.00]$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{(b) Combined interface: reference native}}\\
+Long refreshed rerun & 2/O/8 & Refresh & \textbf{72.00} & $-2.00$ & $[-12.00,+8.00]$\\
+Long persistent & 2/O/8 & Persist & 66.00 & $-8.00$ & $[-18.00,+1.33]$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{(c) Target release: reference SHSE-P}}\\
+Residual release & 1/D/4 & Adaptive & 74.00 & $-4.67$ & $[-12.00,+2.00]$\\
+Single release & 1/D/4 & Adaptive & 72.67 & $-6.00$ & $[-12.67,+0.67]$\\
+Progress-gated release & 1/D/4 & Adaptive & \textbf{74.67} & $-4.00$ & $[-9.33,+0.67]$\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,87 @@
+{
+  "e040_subgoal_commitment_20261122_v1": {
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/ant_hjepa_l3_object.ckpt": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/ant_hjepa_l3_object.ckpt": "425d5e06f919c001bbe1ffa13d5e1039bde68f2b0340851342fcc5e44671352b",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/ant_hjepa_l3_object.ckpt": "40e53bf9e8dc6101abf5c606d61597e412c261a82671da86b559fb4a84ce5637",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/tasks.pt": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362"
+  },
+  "e041_fixed_feedback_controls_20261123_v1": {
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/ant_hjepa_l3_object.ckpt": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/ant_hjepa_l3_object.ckpt": "425d5e06f919c001bbe1ffa13d5e1039bde68f2b0340851342fcc5e44671352b",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/ant_hjepa_l3_object.ckpt": "40e53bf9e8dc6101abf5c606d61597e412c261a82671da86b559fb4a84ce5637",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/tasks.pt": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362"
+  },
+  "e042_antmaze_interface_controls_20261123_v1": {
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/ant_hjepa_l3_object.ckpt": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/ant_hjepa_l3_object.ckpt": "425d5e06f919c001bbe1ffa13d5e1039bde68f2b0340851342fcc5e44671352b",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/ant_hjepa_l3_object.ckpt": "40e53bf9e8dc6101abf5c606d61597e412c261a82671da86b559fb4a84ce5637",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/tasks.pt": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362"
+  },
+  "e043_fourroom_pusht_baselines_20261123_v1": {
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/pusht_tasks_seeded.pt": "fcde4fda46d426b3deda625e4ab03ffe7f1d0b17e2d1b2f9f4e66929e2b762f8",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/fourroom_tasks_seeded.pt": "04e52d9bf1f17f126edf89ff013005edf4eb567826f711b12d36773c2e0e360a",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/fourroom_tasks_original.pt": "c2942918f7f6484de3b58f26023a8a49349da8d4bc82bb293e7347699c5f52ba",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/pusht_tasks_original.pt": "588e8db4a6be13e41f00b83332906ac91bc6fda8e3e211a06c8a31431b0d0742",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed42/pusht_hjepa_l3_object.ckpt": "98cc1a3849630ffab96f10fd4cab12ce7e689bcae719a4d76aff8c5cf1958f48",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed42/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed44/pusht_hjepa_l3_object.ckpt": "70511cc73ac0b7315d4e7b3eb40b9a5f93a6108d0693c923533e360173ad2f97",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed44/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed43/pusht_hjepa_l3_object.ckpt": "574282558e714da43a0e9dacd6d62bdaf9c3fdf56c584097b8d178272062f08d",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed43/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed42/pusht_hjepa_l2_object.ckpt": "3fea307b2f86ab5f4097fdd06ecf3c52bbb41355b689cf792606ab70e711bc36",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed42/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed44/pusht_hjepa_l2_object.ckpt": "f8a40c4c7fdb3ba1b2fbae386139ccd1f51ba6d962501b7ea60fa2658dea291e",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed44/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed43/pusht_hjepa_l2_object.ckpt": "1bc73b6f14377c4053f132ceafca25eb5b52009274b9351230ac82a3d4120199",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed43/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/fourroom_hjepa_l3_object.ckpt": "d40d9f06279c4840e92330923dee437e7742df86bffb985285abf78f2f315163",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed44/fourroom_hjepa_l3_object.ckpt": "022432d85ddc12faf1328747a1e7d3cfd399757040c4b4d6788f418dfa28e794",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed44/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed43/fourroom_hjepa_l3_object.ckpt": "0b99116e132f7f738c47be055875dc2dd7040d10f5fc78ffa93c6ff3c6af89c0",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed43/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf"
+  },
+  "e045_shse_cross_environment_20261123_v1": {
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/fourroom_hjepa_l3_object.ckpt": "d40d9f06279c4840e92330923dee437e7742df86bffb985285abf78f2f315163",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed43/fourroom_hjepa_l3_object.ckpt": "0b99116e132f7f738c47be055875dc2dd7040d10f5fc78ffa93c6ff3c6af89c0",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed43/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed44/fourroom_hjepa_l3_object.ckpt": "022432d85ddc12faf1328747a1e7d3cfd399757040c4b4d6788f418dfa28e794",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed44/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed42/pusht_hjepa_l3_object.ckpt": "98cc1a3849630ffab96f10fd4cab12ce7e689bcae719a4d76aff8c5cf1958f48",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed42/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed43/pusht_hjepa_l3_object.ckpt": "574282558e714da43a0e9dacd6d62bdaf9c3fdf56c584097b8d178272062f08d",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed43/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed44/pusht_hjepa_l3_object.ckpt": "70511cc73ac0b7315d4e7b3eb40b9a5f93a6108d0693c923533e360173ad2f97",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed44/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/fourroom_tasks_seeded.pt": "04e52d9bf1f17f126edf89ff013005edf4eb567826f711b12d36773c2e0e360a",
+    "runs/e043_fourroom_pusht_baselines_20261123_v1/assets/pusht_tasks_seeded.pt": "fcde4fda46d426b3deda625e4ab03ffe7f1d0b17e2d1b2f9f4e66929e2b762f8"
+  },
+  "e046_shse_horizon_mechanism_20261124_v1": {
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/ant_hjepa_l3_object.ckpt": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/ant_hjepa_l3_object.ckpt": "425d5e06f919c001bbe1ffa13d5e1039bde68f2b0340851342fcc5e44671352b",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed43/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/ant_hjepa_l3_object.ckpt": "40e53bf9e8dc6101abf5c606d61597e412c261a82671da86b559fb4a84ce5637",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/seed44/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e040_subgoal_commitment_20261122_v1/assets/tasks.pt": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362"
+  },
+  "e049_shse_always_20261126_v1": {
+    "runs/e049_shse_always_20261126_v1/assets/tasks.pt": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362",
+    "runs/e049_shse_always_20261126_v1/assets/seed42/ant_hjepa_l3_object.ckpt": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+    "runs/e049_shse_always_20261126_v1/assets/seed42/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e049_shse_always_20261126_v1/assets/seed43/ant_hjepa_l3_object.ckpt": "425d5e06f919c001bbe1ffa13d5e1039bde68f2b0340851342fcc5e44671352b",
+    "runs/e049_shse_always_20261126_v1/assets/seed43/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "runs/e049_shse_always_20261126_v1/assets/seed44/ant_hjepa_l3_object.ckpt": "40e53bf9e8dc6101abf5c606d61597e412c261a82671da86b559fb4a84ce5637",
+    "runs/e049_shse_always_20261126_v1/assets/seed44/normalizer.pt": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source_script": "scripts/draw_visual_restructure.py",
+  "evidence_sha256": "6fd3f102dfaa4f196a916670668ed1909e54141349bc5e513a7db22c6d4b89f4",
+  "case_inputs_sha256": {
+    "data/case_trajectories.npz": "1d28c5238a158e02242ef84761cb0a57b3d36b6b7efa35242b3622cd1ad92995",
+    "data/case_frames.npz": "4e00e383b68df1ff8e979f1cc4f95260bc1be2360e020b2debce23b2eb36356f",
+    "figures/MAZE_GEOMETRY.json": "ff69e0fc4ee02f4ddb8b20bb84201d44ce34643bed4e082bae01a7b3daea8051",
+    "figures/CASE_FRAME_SELECTION.json": "46270ba46e773a074c1cce9d4019ae216541c40f4b4bd816701764f40e81599d",
+    "notes/visual_restructure_v21_20261126/CASE_INTERVENTIONS.json": "9d8822a2c7d6afc8526942922bbf228c1293dbbad1aa7e7e5edcbf4edf2f6107"
+  },
+  "palette": {
+    "native_or_long": "#245A81",
+    "shse_or_short": "#B55C29",
+    "rescue": "#387E74",
+    "loss": "#737E85"
+  },
+  "outputs": {
+    "figures/framework_v21.pdf": "387fdcca9abdd78ce60a66e5160197a9bfdb2e6c8823c8f8fa76a3a8b3cd74b2",
+    "figures/framework_v21.svg": "0a7e12c949d6e4810e709e0dc393981c1363cec66137e396ec0c58c0f1449478",
+    "figures/framework_v21.png": "a7aa6b70e84a9a006ba0115308bc81fad7975f86d9eb2160b6b89238379efca1",
+    "figures/projection_timing_v21.pdf": "667211780cae79230cd53432d532e1c0dd838f76a7ffca8820d2ae2cbc66adc5",
+    "figures/projection_timing_v21.svg": "7565e7265749b920ff52ec17496c93fc487bc21ebb091bb68a3eb29da3923d6f",
+    "figures/projection_timing_v21.png": "ec9f8b1cae9a38ddfb4954fcade5ff7ee8fea9b8a2aa7b0903ff8c422d57af83",
+    "figures/main_results_v21.pdf": "7501d9c9672a5c8c44128ace9157488f38bd82737444e4039583ccdaa800a782",
+    "figures/main_results_v21.svg": "263c33a29be5b5e07c72fd4a8ed687fab28ad7ebe063d621b42ab389ea731d9a",
+    "figures/main_results_v21.png": "3b69dd028a66ed9253af8dfd24310bd291e39a8c1d4226b1c8523520a8d4d1c9",
+    "figures/ablation_results_v21.pdf": "09de37fbc7a0fe9be22aaceee46c2ad4b43d096af15348153619b8e5e8fffc53",
+    "figures/ablation_results_v21.svg": "1388c71c50c2d7a4b1eaf818770d037f9546ae03526f985fe578944ee4349b7e",
+    "figures/ablation_results_v21.png": "6a297dfaa79887e17b8fc0cf407e1553894fa7e4f8250dfee2ac95cbe657eea7",
+    "figures/execution_diagnostics_v21.pdf": "c889f23dbdb825d28a6eb1b17570db815641b3a517477247d030302a2b5f0a7c",
+    "figures/execution_diagnostics_v21.svg": "0ea6b4e11f1f641e81b3ec14445e345ceba1e6abd4edf67c4aea91673d61e8f6",
+    "figures/execution_diagnostics_v21.png": "52612f83f236a1568d11fa2cc70cb8e1914d83763318e8093267b621bc3d8fbf"
+  },
+  "scope": "Saved data only. All tracking-stratum cases shown. No extra rollout, model forward or simulator rendering.",
+  "v23_polish": {
+    "figures": [
+      "framework_v21",
+      "main_results_v21",
+      "ablation_results_v21"
+    ],
+    "scope": "Frozen L1 cache semantics; footer/title margins; remove duplicated CI column and reduce main figure height."
+  },
+  "evidence_path": "notes/polish_v23_20261126/PLOT_EVIDENCE.json"
+}

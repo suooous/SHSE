@@ -1,0 +1,20 @@
+{
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/fourroom_hjepa_l3_object.ckpt": "d40d9f06279c4840e92330923dee437e7742df86bffb985285abf78f2f315163",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed43/fourroom_hjepa_l3_object.ckpt": "0b99116e132f7f738c47be055875dc2dd7040d10f5fc78ffa93c6ff3c6af89c0",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed43/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed44/fourroom_hjepa_l3_object.ckpt": "022432d85ddc12faf1328747a1e7d3cfd399757040c4b4d6788f418dfa28e794",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed44/normalizer.pt": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed42/pusht_hjepa_l3_object.ckpt": "98cc1a3849630ffab96f10fd4cab12ce7e689bcae719a4d76aff8c5cf1958f48",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed42/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed43/pusht_hjepa_l3_object.ckpt": "574282558e714da43a0e9dacd6d62bdaf9c3fdf56c584097b8d178272062f08d",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed43/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed44/pusht_hjepa_l3_object.ckpt": "70511cc73ac0b7315d4e7b3eb40b9a5f93a6108d0693c923533e360173ad2f97",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l3/seed44/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed42/pusht_hjepa_l2_object.ckpt": "3fea307b2f86ab5f4097fdd06ecf3c52bbb41355b689cf792606ab70e711bc36",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed42/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed43/pusht_hjepa_l2_object.ckpt": "1bc73b6f14377c4053f132ceafca25eb5b52009274b9351230ac82a3d4120199",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed43/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed44/pusht_hjepa_l2_object.ckpt": "f8a40c4c7fdb3ba1b2fbae386139ccd1f51ba6d962501b7ea60fa2658dea291e",
+  "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed44/normalizer.pt": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b"
+}

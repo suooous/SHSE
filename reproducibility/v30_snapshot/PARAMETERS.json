@@ -1,0 +1,88 @@
+{
+  "source_version": {
+    "upstream_commit": null,
+    "identification": "Byte-preserving historical source snapshots with SHA256 manifests. No upstream Git commit recovered."
+  },
+  "optimizer": {
+    "class": "torch.optim.AdamW",
+    "lr_L1_L2_L3": {
+      "AntMaze": [
+        0.06,
+        0.1,
+        0.1
+      ],
+      "FourRoom": [
+        0.08,
+        0.1,
+        0.1
+      ],
+      "Push-T": [
+        0.1,
+        0.075,
+        0.075
+      ]
+    },
+    "maximum_updates": 90,
+    "minimum_updates_before_stopping": 30,
+    "patience": 5,
+    "relative_improvement_threshold": 0.01,
+    "relative_threshold_denominator_floor": 1e-12,
+    "other_optimizer_kwargs": "Inherited from the installed PyTorch AdamW defaults; original exact package version not established by this export.",
+    "H2PLUS_exception": "90 additional actual AdamW updates using existing parameter and optimizer state, stagnation stopping disabled."
+  },
+  "candidate_counts_L1_L2_L3": {
+    "AntMaze": [
+      100,
+      100,
+      400
+    ],
+    "FourRoom": [
+      50,
+      200,
+      200
+    ],
+    "Push-T": [
+      25,
+      50,
+      200
+    ]
+  },
+  "planning": {
+    "checkpoint_seeds": [
+      42,
+      43,
+      44
+    ],
+    "solver_initial_seed": "checkpoint_seed + task_index (full-task panel)",
+    "same_seed_caveat": "Identical initial seeds do not imply identical random-stream advancement between calls.",
+    "E046_second_segment_initialization_seed": "46000000 + checkpoint_seed*10000 + task_index*100 + source_step; first-segment initialization explicitly copied from H1."
+  },
+  "environment_seed": {
+    "AntMaze": "42 + task_index",
+    "Push-T": "42 + task_index",
+    "FourRoom": "Task metadata; see TASK_PROVENANCE.json"
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "initial_AntMaze_seed": 20261122,
+    "remaining_full_task_seed": 20261123,
+    "local_seed": 20261124,
+    "exact_95_percent_estimate_mapping": "paper_data/statistics95_v19.json",
+    "original_cross_environment_family": {
+      "comparisons": 4,
+      "individual_interval_level": 0.9875,
+      "method": "Bonferroni"
+    },
+    "original_primary_local_family": {
+      "comparisons": [
+        "H1R-H2R@20",
+        "H2T-H2R@20"
+      ],
+      "individual_interval_level": 0.975,
+      "method": "Bonferroni"
+    },
+    "current_paper_level": 0.95,
+    "current_paper_scope": "Unadjusted descriptive common reporting level; does not replace original frozen plans."
+  },
+  "execution_scope": "Historical paired wrappers. Standalone behavior, random-stream/cache equivalence, and latency have not been validated."
+}

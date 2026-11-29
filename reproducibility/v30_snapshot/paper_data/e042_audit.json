@@ -1,0 +1,196 @@
+{
+  "audited_at": "2026-11-23T14:47:39.300037+08:00",
+  "complete": true,
+  "new_formal": 300,
+  "reused_context": 450,
+  "counts": {
+    "B": {
+      "success": 111,
+      "n": 150,
+      "by_model": {
+        "42": 38,
+        "43": 38,
+        "44": 35
+      }
+    },
+    "FIXED": {
+      "success": 118,
+      "n": 150,
+      "by_model": {
+        "42": 41,
+        "43": 40,
+        "44": 37
+      }
+    },
+    "N1": {
+      "success": 117,
+      "n": 150,
+      "by_model": {
+        "42": 36,
+        "43": 41,
+        "44": 40
+      }
+    },
+    "A1": {
+      "success": 50,
+      "n": 150,
+      "by_model": {
+        "42": 15,
+        "43": 20,
+        "44": 15
+      }
+    },
+    "A2": {
+      "success": 107,
+      "n": 150,
+      "by_model": {
+        "42": 31,
+        "43": 33,
+        "44": 43
+      }
+    }
+  },
+  "primary98_75": {
+    "N1-A1": {
+      "point_pp": 44.66666666666666,
+      "ci_pp": [
+        30.666666666666664,
+        57.99999999999999
+      ],
+      "confidence": 0.9875,
+      "rescues": 76,
+      "losses": 9,
+      "by_model_net": {
+        "42": 21,
+        "43": 21,
+        "44": 25
+      }
+    },
+    "N1-A2": {
+      "point_pp": 6.666666666666665,
+      "ci_pp": [
+        -6.666666666666667,
+        20.0
+      ],
+      "confidence": 0.9875,
+      "rescues": 26,
+      "losses": 16,
+      "by_model_net": {
+        "42": 5,
+        "43": 8,
+        "44": -3
+      }
+    }
+  },
+  "exploratory95_not_prespecified": {
+    "A1-B": {
+      "point_pp": -40.666666666666664,
+      "ci_pp": [
+        -51.33333333333333,
+        -29.333333333333332
+      ],
+      "confidence": 0.95,
+      "rescues": 7,
+      "losses": 68,
+      "by_model_net": {
+        "42": -23,
+        "43": -18,
+        "44": -20
+      }
+    },
+    "A2-B": {
+      "point_pp": -2.666666666666667,
+      "ci_pp": [
+        -12.666666666666664,
+        7.333333333333333
+      ],
+      "confidence": 0.95,
+      "rescues": 24,
+      "losses": 28,
+      "by_model_net": {
+        "42": -7,
+        "43": -5,
+        "44": 8
+      }
+    },
+    "FIXED-A1": {
+      "point_pp": 45.33333333333333,
+      "ci_pp": [
+        35.33333333333333,
+        55.33333333333332
+      ],
+      "confidence": 0.95,
+      "rescues": 77,
+      "losses": 9,
+      "by_model_net": {
+        "42": 26,
+        "43": 20,
+        "44": 22
+      }
+    },
+    "FIXED-A2": {
+      "point_pp": 7.333333333333332,
+      "ci_pp": [
+        -0.6666666666666664,
+        15.333333333333332
+      ],
+      "confidence": 0.95,
+      "rescues": 25,
+      "losses": 14,
+      "by_model_net": {
+        "42": 10,
+        "43": 7,
+        "44": -6
+      }
+    }
+  },
+  "diagnostics": {
+    "A1": {
+      "episodes": 150,
+      "eligible_midpoints": 2043,
+      "side_calls": 2043,
+      "never_intervened": 0
+    },
+    "A2": {
+      "episodes": 150,
+      "eligible_midpoints": 1813,
+      "side_calls": 1813,
+      "never_intervened": 0
+    }
+  },
+  "costs": {
+    "B": {
+      "mean_recorded_worker_seconds": 471.05753102461495,
+      "mean_native_seconds": 400.0825559041866,
+      "mean_side_seconds": 66.11386800968398
+    },
+    "FIXED": {
+      "mean_recorded_worker_seconds": 470.1049708366394,
+      "mean_native_seconds": 402.4554267588165,
+      "mean_side_seconds": 62.84585219881187
+    },
+    "N1": {
+      "mean_recorded_worker_seconds": 469.44973980267844,
+      "mean_native_seconds": 403.06878644011914,
+      "mean_side_seconds": 61.54133948933023
+    },
+    "A1": {
+      "mean_recorded_worker_seconds": 473.8160062281291,
+      "mean_native_seconds": 406.01360380225196,
+      "mean_side_seconds": 62.981757422278946
+    },
+    "A2": {
+      "mean_recorded_worker_seconds": 478.13931882540385,
+      "mean_native_seconds": 402.12126102782787,
+      "mean_side_seconds": 71.19862092642734
+    }
+  },
+  "formal_start": "2026-11-23T12:06:43.527786+08:00",
+  "formal_end": "2026-11-23T14:44:02.080538+08:00",
+  "formal_hours": 2.621820208888889,
+  "total_physical_steps": 111410,
+  "engineering_physical_steps": 4910,
+  "storage_gib": 15.547799555584788,
+  "source_hashes_rechecked": 2150,
+  "scope": "CPU full 750 receipts and trajectories outcome/identity audit; all300 new event eligibility/target/restore records; independent bootstrap recomputation. Frozen code/protocol manifests checked; no model forward, new environment steps, process controls or polling. Did not reread all candidate tensors/gradients or freshly hash all weight bytes; runtime asset validation and prior engineering retained."
+}

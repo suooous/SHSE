@@ -1,0 +1,43 @@
+{
+  "experiment": "E049",
+  "arms": [
+    "B",
+    "ALT",
+    "ALWAYS"
+  ],
+  "comparisons": [
+    [
+      "ALWAYS",
+      "ALT"
+    ],
+    [
+      "ALWAYS",
+      "B"
+    ],
+    [
+      "ALT",
+      "B"
+    ]
+  ],
+  "formal_episodes": 450,
+  "formal_steps": 157500,
+  "engineering_max_steps": 5000,
+  "total_max_steps": 180000,
+  "workers_per_gpu": 8,
+  "storage_max_bytes": 103079215104,
+  "free_reserve_bytes": 137438953472,
+  "gpu_memory_cap_mib": 28672,
+  "engineering_seconds": 10800,
+  "formal_seconds": 86400,
+  "max_worker_seconds": 7200,
+  "heartbeat_timeout_seconds": 1800,
+  "candidate_counts": {
+    "1": 100,
+    "2": 100,
+    "3": 400
+  },
+  "bootstrap_seed": 20261126,
+  "bootstrap_draws": 10000,
+  "automatic_next_stage": false,
+  "interpretation": "L2 official previously exposed AntMaze50 tasks; task-cluster unadjusted95 intervals; fixed three checkpoints; no independent new-task confirmation; no training; full compute disclosed. ALWAYS vs ALT changes early short prediction endpoint relative to held20step goal; native shadow compute retained, not pure frequency or efficiency."
+}

@@ -1,0 +1,4 @@
+- seed=42
+- policy=/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/fourroom/fourroom_hjepa_l3/seed42/fourroom_hjepa_l3_object.ckpt
+- output.dir=/data/wgh/hjepa-history/runs/e044_native_fourroom_pusht_20261123_v1/attempts/ENG_fourroom_l3_s42/native
+- eval.num_eval=1

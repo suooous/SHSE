@@ -1,0 +1,380 @@
+{
+  "updated": "2026-11-23T14:44:01.060430+08:00",
+  "complete": true,
+  "new_completed": 300,
+  "new_planned": 300,
+  "full_task_clusters": 50,
+  "by_model": {
+    "42": {
+      "B": {
+        "success": 38,
+        "completed": 50
+      },
+      "FIXED": {
+        "success": 41,
+        "completed": 50
+      },
+      "N1": {
+        "success": 36,
+        "completed": 50
+      },
+      "A1": {
+        "success": 15,
+        "completed": 50
+      },
+      "A2": {
+        "success": 31,
+        "completed": 50
+      }
+    },
+    "43": {
+      "B": {
+        "success": 38,
+        "completed": 50
+      },
+      "FIXED": {
+        "success": 40,
+        "completed": 50
+      },
+      "N1": {
+        "success": 41,
+        "completed": 50
+      },
+      "A1": {
+        "success": 20,
+        "completed": 50
+      },
+      "A2": {
+        "success": 33,
+        "completed": 50
+      }
+    },
+    "44": {
+      "B": {
+        "success": 35,
+        "completed": 50
+      },
+      "FIXED": {
+        "success": 37,
+        "completed": 50
+      },
+      "N1": {
+        "success": 40,
+        "completed": 50
+      },
+      "A1": {
+        "success": 15,
+        "completed": 50
+      },
+      "A2": {
+        "success": 43,
+        "completed": 50
+      }
+    }
+  },
+  "overall": {
+    "B": {
+      "success": 111,
+      "completed": 150
+    },
+    "FIXED": {
+      "success": 118,
+      "completed": 150
+    },
+    "N1": {
+      "success": 117,
+      "completed": 150
+    },
+    "A1": {
+      "success": 50,
+      "completed": 150
+    },
+    "A2": {
+      "success": 107,
+      "completed": 150
+    }
+  },
+  "recorded_cost_totals": {
+    "B": {
+      "seconds": 70658.62965369225,
+      "side_calls": 1812,
+      "native_seconds": 60012.383385627996,
+      "side_seconds": 9917.080201452598
+    },
+    "FIXED": {
+      "seconds": 70515.74562549591,
+      "side_calls": 1694,
+      "native_seconds": 60368.31401382247,
+      "side_seconds": 9426.87782982178
+    },
+    "N1": {
+      "seconds": 70417.46097040176,
+      "side_calls": 1679,
+      "native_seconds": 60460.31796601787,
+      "side_seconds": 9231.200923399534
+    },
+    "A1": {
+      "seconds": 71072.40093421936,
+      "side_calls": 2043,
+      "native_seconds": 60902.04057033779,
+      "side_seconds": 9447.263613341842
+    },
+    "A2": {
+      "seconds": 71720.89782381058,
+      "side_calls": 1813,
+      "native_seconds": 60318.18915417418,
+      "side_seconds": 10679.793138964102
+    }
+  },
+  "comparisons": {
+    "N1-A1": {
+      "task98_75": {
+        "mean": 0.44666666666666655,
+        "ci": [
+          0.30666666666666664,
+          0.58
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_bounded_ci": [
+          -0.0038962619119650155,
+          0.8972295952452981
+        ]
+      },
+      "task95": {
+        "mean": 0.44666666666666655,
+        "ci": [
+          0.3399999999999999,
+          0.5533333333333332
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_bounded_ci": [
+          0.06253755013869822,
+          0.8307957831946349
+        ]
+      },
+      "by_model": {
+        "42": {
+          "task98_75": {
+            "mean": 0.42,
+            "ci": [
+              0.2,
+              0.64
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.030562928578631576,
+              0.8705629285786316
+            ]
+          },
+          "task95": {
+            "mean": 0.42,
+            "ci": [
+              0.24,
+              0.6
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              0.035870883472031656,
+              0.8041291165279683
+            ]
+          }
+        },
+        "43": {
+          "task98_75": {
+            "mean": 0.42,
+            "ci": [
+              0.22,
+              0.62
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.030562928578631576,
+              0.8705629285786316
+            ]
+          },
+          "task95": {
+            "mean": 0.42,
+            "ci": [
+              0.26,
+              0.58
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              0.035870883472031656,
+              0.8041291165279683
+            ]
+          }
+        },
+        "44": {
+          "task98_75": {
+            "mean": 0.5,
+            "ci": [
+              0.28,
+              0.7
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              0.04943707142136844,
+              0.9505629285786316
+            ]
+          },
+          "task95": {
+            "mean": 0.5,
+            "ci": [
+              0.32,
+              0.66
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              0.11587088347203167,
+              0.8841291165279683
+            ]
+          }
+        }
+      },
+      "rescues": 76,
+      "losses": 9,
+      "missing_worst_bounds": [
+        0.44666666666666666,
+        0.44666666666666666
+      ]
+    },
+    "N1-A2": {
+      "task98_75": {
+        "mean": 0.06666666666666665,
+        "ci": [
+          -0.06666666666666667,
+          0.2
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_bounded_ci": [
+          -0.3838962619119649,
+          0.5172295952452982
+        ]
+      },
+      "task95": {
+        "mean": 0.06666666666666665,
+        "ci": [
+          -0.04,
+          0.1733333333333333
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_bounded_ci": [
+          -0.3174624498613017,
+          0.450795783194635
+        ]
+      },
+      "by_model": {
+        "42": {
+          "task98_75": {
+            "mean": 0.1,
+            "ci": [
+              -0.08,
+              0.28
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.3505629285786316,
+              0.5505629285786315
+            ]
+          },
+          "task95": {
+            "mean": 0.1,
+            "ci": [
+              -0.04,
+              0.24
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.28412911652796835,
+              0.4841291165279683
+            ]
+          }
+        },
+        "43": {
+          "task98_75": {
+            "mean": 0.16,
+            "ci": [
+              -0.04,
+              0.34
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.29056292857863153,
+              0.6105629285786316
+            ]
+          },
+          "task95": {
+            "mean": 0.16,
+            "ci": [
+              0.02,
+              0.3
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.22412911652796833,
+              0.5441291165279684
+            ]
+          }
+        },
+        "44": {
+          "task98_75": {
+            "mean": -0.06,
+            "ci": [
+              -0.24,
+              0.12
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.5105629285786315,
+              0.39056292857863156
+            ]
+          },
+          "task95": {
+            "mean": -0.06,
+            "ci": [
+              -0.2,
+              0.08
+            ],
+            "clusters": 50,
+            "degenerate": false,
+            "conservative_bounded_ci": [
+              -0.4441291165279683,
+              0.32412911652796833
+            ]
+          }
+        }
+      },
+      "rescues": 26,
+      "losses": 16,
+      "missing_worst_bounds": [
+        0.06666666666666667,
+        0.06666666666666667
+      ]
+    }
+  },
+  "missing": [],
+  "physical_steps": 111410,
+  "decision": "COMPLETE_REQUIRES_SCIENTIFIC_REVIEW_NO_AUTOMATIC_NEXT_STAGE",
+  "limitations": [
+    "same historically exposed official50; not independent-task confirmation",
+    "task is cluster; checkpoints fixed",
+    "route and target-space replacements are composite",
+    "historical timing is not deployment speedup evidence"
+  ]
+}

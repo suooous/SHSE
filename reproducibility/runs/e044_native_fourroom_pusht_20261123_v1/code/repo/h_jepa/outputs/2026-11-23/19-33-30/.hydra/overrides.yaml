@@ -1,0 +1,3 @@
+- seed=44
+- policy=/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/assets/ckpts/pusht/pusht_hjepa_l2/seed44/pusht_hjepa_l2_object.ckpt
+- output.dir=/data/wgh/hjepa-history/runs/e044_native_fourroom_pusht_20261123_v1/attempts/F_pusht_l2_s44/native

@@ -1,0 +1,17 @@
+{
+  "protocol_source": "figures/Figue3_v1.png",
+  "protocol_source_sha256": "429eb14868a962c2d098879dd666ec68163937ca07fd533913c30f2b31470b16",
+  "source_crop": [
+    0,
+    0,
+    1752,
+    414
+  ],
+  "statistics_sha256": "e8dfaa4aecff1a7637080bb4faaaf84a9affff382d0965a7a7d6cb5906fe79b5",
+  "confidence_level": 0.95,
+  "outputs": {
+    "figures/continuation95.pdf": "b79afbaa7dd43146be057190d9b30458f8e1eae45bdfd7950ffcceae51edec34",
+    "figures/continuation95.png": "38f162ae09d367a0e5e66d74028538868fad4f2cf596974c45e00eabceab09f4",
+    "figures/continuation95.svg": "a4fc8348d5bd007f0ece8e0ed90a20a4ea20e8185938622455beff2461040525"
+  }
+}

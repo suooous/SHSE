@@ -1,0 +1,2239 @@
+{
+  "F_s42_t0_early_0010": {
+    "key": "F_s42_t0_early_0010",
+    "source_key": "s42_t0_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t0_late_0110": {
+    "key": "F_s42_t0_late_0110",
+    "source_key": "s42_t0_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t1_early_0010": {
+    "key": "F_s42_t1_early_0010",
+    "source_key": "s42_t1_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t1_late_0110": {
+    "key": "F_s42_t1_late_0110",
+    "source_key": "s42_t1_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t2_early_0010": {
+    "key": "F_s42_t2_early_0010",
+    "source_key": "s42_t2_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t2_late_0110": {
+    "key": "F_s42_t2_late_0110",
+    "source_key": "s42_t2_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t3_early_0010": {
+    "key": "F_s42_t3_early_0010",
+    "source_key": "s42_t3_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t3_late_0110": {
+    "key": "F_s42_t3_late_0110",
+    "source_key": "s42_t3_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t4_early_0010": {
+    "key": "F_s42_t4_early_0010",
+    "source_key": "s42_t4_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t4_late_0110": {
+    "key": "F_s42_t4_late_0110",
+    "source_key": "s42_t4_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t5_early_0010": {
+    "key": "F_s42_t5_early_0010",
+    "source_key": "s42_t5_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t5_late_0110": {
+    "key": "F_s42_t5_late_0110",
+    "source_key": "s42_t5_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t6_early_0010": {
+    "key": "F_s42_t6_early_0010",
+    "source_key": "s42_t6_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t6_late_0110": {
+    "key": "F_s42_t6_late_0110",
+    "source_key": "s42_t6_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t7_early_0010": {
+    "key": "F_s42_t7_early_0010",
+    "source_key": "s42_t7_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t7_late_0110": {
+    "key": "F_s42_t7_late_0110",
+    "source_key": "s42_t7_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t8_early_0010": {
+    "key": "F_s42_t8_early_0010",
+    "source_key": "s42_t8_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t8_late_0110": {
+    "key": "F_s42_t8_late_0110",
+    "source_key": "s42_t8_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t9_early_0010": {
+    "key": "F_s42_t9_early_0010",
+    "source_key": "s42_t9_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t9_late_0110": {
+    "key": "F_s42_t9_late_0110",
+    "source_key": "s42_t9_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t10_early_0010": {
+    "key": "F_s42_t10_early_0010",
+    "source_key": "s42_t10_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t10_late_0110": {
+    "key": "F_s42_t10_late_0110",
+    "source_key": "s42_t10_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t11_early_0010": {
+    "key": "F_s42_t11_early_0010",
+    "source_key": "s42_t11_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t11_late_0110": {
+    "key": "F_s42_t11_late_0110",
+    "source_key": "s42_t11_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t12_early_0010": {
+    "key": "F_s42_t12_early_0010",
+    "source_key": "s42_t12_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t12_late_0110": {
+    "key": "F_s42_t12_late_0110",
+    "source_key": "s42_t12_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t13_early_0010": {
+    "key": "F_s42_t13_early_0010",
+    "source_key": "s42_t13_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t13_late_0110": {
+    "key": "F_s42_t13_late_0110",
+    "source_key": "s42_t13_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t14_early_0010": {
+    "key": "F_s42_t14_early_0010",
+    "source_key": "s42_t14_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t14_late_0110": {
+    "key": "F_s42_t14_late_0110",
+    "source_key": "s42_t14_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t15_early_0010": {
+    "key": "F_s42_t15_early_0010",
+    "source_key": "s42_t15_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t15_late_0110": {
+    "key": "F_s42_t15_late_0110",
+    "source_key": "s42_t15_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t16_early_0010": {
+    "key": "F_s42_t16_early_0010",
+    "source_key": "s42_t16_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t16_late_0110": {
+    "key": "F_s42_t16_late_0110",
+    "source_key": "s42_t16_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t17_early_0010": {
+    "key": "F_s42_t17_early_0010",
+    "source_key": "s42_t17_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t17_late_0110": {
+    "key": "F_s42_t17_late_0110",
+    "source_key": "s42_t17_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t18_early_0010": {
+    "key": "F_s42_t18_early_0010",
+    "source_key": "s42_t18_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t18_late_0110": {
+    "key": "F_s42_t18_late_0110",
+    "source_key": "s42_t18_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t19_early_0010": {
+    "key": "F_s42_t19_early_0010",
+    "source_key": "s42_t19_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t19_late_0110": {
+    "key": "F_s42_t19_late_0110",
+    "source_key": "s42_t19_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t20_early_0010": {
+    "key": "F_s42_t20_early_0010",
+    "source_key": "s42_t20_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t20_late_0110": {
+    "key": "F_s42_t20_late_0110",
+    "source_key": "s42_t20_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t21_early_0010": {
+    "key": "F_s42_t21_early_0010",
+    "source_key": "s42_t21_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t21_late_0110": {
+    "key": "F_s42_t21_late_0110",
+    "source_key": "s42_t21_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t22_early_0010": {
+    "key": "F_s42_t22_early_0010",
+    "source_key": "s42_t22_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t22_late_0110": {
+    "key": "F_s42_t22_late_0110",
+    "source_key": "s42_t22_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t23_early_0010": {
+    "key": "F_s42_t23_early_0010",
+    "source_key": "s42_t23_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t23_late_0110": {
+    "key": "F_s42_t23_late_0110",
+    "source_key": "s42_t23_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t24_early_0010": {
+    "key": "F_s42_t24_early_0010",
+    "source_key": "s42_t24_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t24_late_0110": {
+    "key": "F_s42_t24_late_0110",
+    "source_key": "s42_t24_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t25_early_0010": {
+    "key": "F_s42_t25_early_0010",
+    "source_key": "s42_t25_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t25_late_0110": {
+    "key": "F_s42_t25_late_0110",
+    "source_key": "s42_t25_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t26_early_0010": {
+    "key": "F_s42_t26_early_0010",
+    "source_key": "s42_t26_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t26_late_0110": {
+    "key": "F_s42_t26_late_0110",
+    "source_key": "s42_t26_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t27_early_0010": {
+    "key": "F_s42_t27_early_0010",
+    "source_key": "s42_t27_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t27_late_0110": {
+    "key": "F_s42_t27_late_0110",
+    "source_key": "s42_t27_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t28_early_0010": {
+    "key": "F_s42_t28_early_0010",
+    "source_key": "s42_t28_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t28_late_0110": {
+    "key": "F_s42_t28_late_0110",
+    "source_key": "s42_t28_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t29_early_0010": {
+    "key": "F_s42_t29_early_0010",
+    "source_key": "s42_t29_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t29_late_0110": {
+    "key": "F_s42_t29_late_0110",
+    "source_key": "s42_t29_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t30_early_0010": {
+    "key": "F_s42_t30_early_0010",
+    "source_key": "s42_t30_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t30_late_0110": {
+    "key": "F_s42_t30_late_0110",
+    "source_key": "s42_t30_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t31_early_0010": {
+    "key": "F_s42_t31_early_0010",
+    "source_key": "s42_t31_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t31_late_0110": {
+    "key": "F_s42_t31_late_0110",
+    "source_key": "s42_t31_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t32_early_0010": {
+    "key": "F_s42_t32_early_0010",
+    "source_key": "s42_t32_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t32_late_0110": {
+    "key": "F_s42_t32_late_0110",
+    "source_key": "s42_t32_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t33_early_0010": {
+    "key": "F_s42_t33_early_0010",
+    "source_key": "s42_t33_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t33_late_0110": {
+    "key": "F_s42_t33_late_0110",
+    "source_key": "s42_t33_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t34_early_0010": {
+    "key": "F_s42_t34_early_0010",
+    "source_key": "s42_t34_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t34_late_0110": {
+    "key": "F_s42_t34_late_0110",
+    "source_key": "s42_t34_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t35_early_0010": {
+    "key": "F_s42_t35_early_0010",
+    "source_key": "s42_t35_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t35_late_0110": {
+    "key": "F_s42_t35_late_0110",
+    "source_key": "s42_t35_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t36_early_0010": {
+    "key": "F_s42_t36_early_0010",
+    "source_key": "s42_t36_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t36_late_0110": {
+    "key": "F_s42_t36_late_0110",
+    "source_key": "s42_t36_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t37_early_0010": {
+    "key": "F_s42_t37_early_0010",
+    "source_key": "s42_t37_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t37_late_0110": {
+    "key": "F_s42_t37_late_0110",
+    "source_key": "s42_t37_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t38_early_0010": {
+    "key": "F_s42_t38_early_0010",
+    "source_key": "s42_t38_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t38_late_0110": {
+    "key": "F_s42_t38_late_0110",
+    "source_key": "s42_t38_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t39_early_0010": {
+    "key": "F_s42_t39_early_0010",
+    "source_key": "s42_t39_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t39_late_0110": {
+    "key": "F_s42_t39_late_0110",
+    "source_key": "s42_t39_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t40_early_0010": {
+    "key": "F_s42_t40_early_0010",
+    "source_key": "s42_t40_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t40_late_0110": {
+    "key": "F_s42_t40_late_0110",
+    "source_key": "s42_t40_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t41_early_0010": {
+    "key": "F_s42_t41_early_0010",
+    "source_key": "s42_t41_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t41_late_0110": {
+    "key": "F_s42_t41_late_0110",
+    "source_key": "s42_t41_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t42_early_0010": {
+    "key": "F_s42_t42_early_0010",
+    "source_key": "s42_t42_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t42_late_0110": {
+    "key": "F_s42_t42_late_0110",
+    "source_key": "s42_t42_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t43_early_0010": {
+    "key": "F_s42_t43_early_0010",
+    "source_key": "s42_t43_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t43_late_0110": {
+    "key": "F_s42_t43_late_0110",
+    "source_key": "s42_t43_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t44_early_0010": {
+    "key": "F_s42_t44_early_0010",
+    "source_key": "s42_t44_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t44_late_0110": {
+    "key": "F_s42_t44_late_0110",
+    "source_key": "s42_t44_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t45_early_0010": {
+    "key": "F_s42_t45_early_0010",
+    "source_key": "s42_t45_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t45_late_0110": {
+    "key": "F_s42_t45_late_0110",
+    "source_key": "s42_t45_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t46_early_0010": {
+    "key": "F_s42_t46_early_0010",
+    "source_key": "s42_t46_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t46_late_0110": {
+    "key": "F_s42_t46_late_0110",
+    "source_key": "s42_t46_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t47_early_0010": {
+    "key": "F_s42_t47_early_0010",
+    "source_key": "s42_t47_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t47_late_0110": {
+    "key": "F_s42_t47_late_0110",
+    "source_key": "s42_t47_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t48_early_0010": {
+    "key": "F_s42_t48_early_0010",
+    "source_key": "s42_t48_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t48_late_0110": {
+    "key": "F_s42_t48_late_0110",
+    "source_key": "s42_t48_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t49_early_0010": {
+    "key": "F_s42_t49_early_0010",
+    "source_key": "s42_t49_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s42_t49_late_0110": {
+    "key": "F_s42_t49_late_0110",
+    "source_key": "s42_t49_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t0_early_0010": {
+    "key": "F_s43_t0_early_0010",
+    "source_key": "s43_t0_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t0_late_0110": {
+    "key": "F_s43_t0_late_0110",
+    "source_key": "s43_t0_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t1_early_0010": {
+    "key": "F_s43_t1_early_0010",
+    "source_key": "s43_t1_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t1_late_0110": {
+    "key": "F_s43_t1_late_0110",
+    "source_key": "s43_t1_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t2_early_0010": {
+    "key": "F_s43_t2_early_0010",
+    "source_key": "s43_t2_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t2_late_0110": {
+    "key": "F_s43_t2_late_0110",
+    "source_key": "s43_t2_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t3_early_0010": {
+    "key": "F_s43_t3_early_0010",
+    "source_key": "s43_t3_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t3_late_0110": {
+    "key": "F_s43_t3_late_0110",
+    "source_key": "s43_t3_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t4_early_0010": {
+    "key": "F_s43_t4_early_0010",
+    "source_key": "s43_t4_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t4_late_0110": {
+    "key": "F_s43_t4_late_0110",
+    "source_key": "s43_t4_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t5_early_0010": {
+    "key": "F_s43_t5_early_0010",
+    "source_key": "s43_t5_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t5_late_0110": {
+    "key": "F_s43_t5_late_0110",
+    "source_key": "s43_t5_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t6_early_0010": {
+    "key": "F_s43_t6_early_0010",
+    "source_key": "s43_t6_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t6_late_0110": {
+    "key": "F_s43_t6_late_0110",
+    "source_key": "s43_t6_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t7_early_0010": {
+    "key": "F_s43_t7_early_0010",
+    "source_key": "s43_t7_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t7_late_0110": {
+    "key": "F_s43_t7_late_0110",
+    "source_key": "s43_t7_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t8_early_0010": {
+    "key": "F_s43_t8_early_0010",
+    "source_key": "s43_t8_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t8_late_0110": {
+    "key": "F_s43_t8_late_0110",
+    "source_key": "s43_t8_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t9_early_0010": {
+    "key": "F_s43_t9_early_0010",
+    "source_key": "s43_t9_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t9_late_0110": {
+    "key": "F_s43_t9_late_0110",
+    "source_key": "s43_t9_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t10_early_0010": {
+    "key": "F_s43_t10_early_0010",
+    "source_key": "s43_t10_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t10_late_0110": {
+    "key": "F_s43_t10_late_0110",
+    "source_key": "s43_t10_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t11_early_0010": {
+    "key": "F_s43_t11_early_0010",
+    "source_key": "s43_t11_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t11_late_0110": {
+    "key": "F_s43_t11_late_0110",
+    "source_key": "s43_t11_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t12_early_0010": {
+    "key": "F_s43_t12_early_0010",
+    "source_key": "s43_t12_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t12_late_0110": {
+    "key": "F_s43_t12_late_0110",
+    "source_key": "s43_t12_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t13_early_0010": {
+    "key": "F_s43_t13_early_0010",
+    "source_key": "s43_t13_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t13_late_0110": {
+    "key": "F_s43_t13_late_0110",
+    "source_key": "s43_t13_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t14_early_0010": {
+    "key": "F_s43_t14_early_0010",
+    "source_key": "s43_t14_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t14_late_0110": {
+    "key": "F_s43_t14_late_0110",
+    "source_key": "s43_t14_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t15_early_0010": {
+    "key": "F_s43_t15_early_0010",
+    "source_key": "s43_t15_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t15_late_0110": {
+    "key": "F_s43_t15_late_0110",
+    "source_key": "s43_t15_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t16_early_0010": {
+    "key": "F_s43_t16_early_0010",
+    "source_key": "s43_t16_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t16_late_0110": {
+    "key": "F_s43_t16_late_0110",
+    "source_key": "s43_t16_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t17_early_0010": {
+    "key": "F_s43_t17_early_0010",
+    "source_key": "s43_t17_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t17_late_0110": {
+    "key": "F_s43_t17_late_0110",
+    "source_key": "s43_t17_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t18_early_0010": {
+    "key": "F_s43_t18_early_0010",
+    "source_key": "s43_t18_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t18_late_0110": {
+    "key": "F_s43_t18_late_0110",
+    "source_key": "s43_t18_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t19_early_0010": {
+    "key": "F_s43_t19_early_0010",
+    "source_key": "s43_t19_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t19_late_0110": {
+    "key": "F_s43_t19_late_0110",
+    "source_key": "s43_t19_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t20_early_0010": {
+    "key": "F_s43_t20_early_0010",
+    "source_key": "s43_t20_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t20_late_0110": {
+    "key": "F_s43_t20_late_0110",
+    "source_key": "s43_t20_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t21_early_0010": {
+    "key": "F_s43_t21_early_0010",
+    "source_key": "s43_t21_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t21_late_0110": {
+    "key": "F_s43_t21_late_0110",
+    "source_key": "s43_t21_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t22_early_0010": {
+    "key": "F_s43_t22_early_0010",
+    "source_key": "s43_t22_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t22_late_0110": {
+    "key": "F_s43_t22_late_0110",
+    "source_key": "s43_t22_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t23_early_0010": {
+    "key": "F_s43_t23_early_0010",
+    "source_key": "s43_t23_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t23_late_0110": {
+    "key": "F_s43_t23_late_0110",
+    "source_key": "s43_t23_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t24_early_0010": {
+    "key": "F_s43_t24_early_0010",
+    "source_key": "s43_t24_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t24_late_0110": {
+    "key": "F_s43_t24_late_0110",
+    "source_key": "s43_t24_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t25_early_0010": {
+    "key": "F_s43_t25_early_0010",
+    "source_key": "s43_t25_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t25_late_0110": {
+    "key": "F_s43_t25_late_0110",
+    "source_key": "s43_t25_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t26_early_0010": {
+    "key": "F_s43_t26_early_0010",
+    "source_key": "s43_t26_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t26_late_0110": {
+    "key": "F_s43_t26_late_0110",
+    "source_key": "s43_t26_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t27_early_0010": {
+    "key": "F_s43_t27_early_0010",
+    "source_key": "s43_t27_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t27_late_0110": {
+    "key": "F_s43_t27_late_0110",
+    "source_key": "s43_t27_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t28_early_0010": {
+    "key": "F_s43_t28_early_0010",
+    "source_key": "s43_t28_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t28_late_0110": {
+    "key": "F_s43_t28_late_0110",
+    "source_key": "s43_t28_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t29_early_0010": {
+    "key": "F_s43_t29_early_0010",
+    "source_key": "s43_t29_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t29_late_0110": {
+    "key": "F_s43_t29_late_0110",
+    "source_key": "s43_t29_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t30_early_0010": {
+    "key": "F_s43_t30_early_0010",
+    "source_key": "s43_t30_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t30_late_0110": {
+    "key": "F_s43_t30_late_0110",
+    "source_key": "s43_t30_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t31_early_0010": {
+    "key": "F_s43_t31_early_0010",
+    "source_key": "s43_t31_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t31_late_0110": {
+    "key": "F_s43_t31_late_0110",
+    "source_key": "s43_t31_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t32_early_0010": {
+    "key": "F_s43_t32_early_0010",
+    "source_key": "s43_t32_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t32_late_0110": {
+    "key": "F_s43_t32_late_0110",
+    "source_key": "s43_t32_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t33_early_0010": {
+    "key": "F_s43_t33_early_0010",
+    "source_key": "s43_t33_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t33_late_0110": {
+    "key": "F_s43_t33_late_0110",
+    "source_key": "s43_t33_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t34_early_0010": {
+    "key": "F_s43_t34_early_0010",
+    "source_key": "s43_t34_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t34_late_0110": {
+    "key": "F_s43_t34_late_0110",
+    "source_key": "s43_t34_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t35_early_0010": {
+    "key": "F_s43_t35_early_0010",
+    "source_key": "s43_t35_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t35_late_0110": {
+    "key": "F_s43_t35_late_0110",
+    "source_key": "s43_t35_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t36_early_0010": {
+    "key": "F_s43_t36_early_0010",
+    "source_key": "s43_t36_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t36_late_0110": {
+    "key": "F_s43_t36_late_0110",
+    "source_key": "s43_t36_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t37_early_0010": {
+    "key": "F_s43_t37_early_0010",
+    "source_key": "s43_t37_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t37_late_0110": {
+    "key": "F_s43_t37_late_0110",
+    "source_key": "s43_t37_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t38_early_0010": {
+    "key": "F_s43_t38_early_0010",
+    "source_key": "s43_t38_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t38_late_0110": {
+    "key": "F_s43_t38_late_0110",
+    "source_key": "s43_t38_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t39_early_0010": {
+    "key": "F_s43_t39_early_0010",
+    "source_key": "s43_t39_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t39_late_0110": {
+    "key": "F_s43_t39_late_0110",
+    "source_key": "s43_t39_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t40_early_0010": {
+    "key": "F_s43_t40_early_0010",
+    "source_key": "s43_t40_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t40_late_0110": {
+    "key": "F_s43_t40_late_0110",
+    "source_key": "s43_t40_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t41_early_0010": {
+    "key": "F_s43_t41_early_0010",
+    "source_key": "s43_t41_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t41_late_0110": {
+    "key": "F_s43_t41_late_0110",
+    "source_key": "s43_t41_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t42_early_0010": {
+    "key": "F_s43_t42_early_0010",
+    "source_key": "s43_t42_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t42_late_0110": {
+    "key": "F_s43_t42_late_0110",
+    "source_key": "s43_t42_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t43_early_0010": {
+    "key": "F_s43_t43_early_0010",
+    "source_key": "s43_t43_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t43_late_0110": {
+    "key": "F_s43_t43_late_0110",
+    "source_key": "s43_t43_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t44_early_0010": {
+    "key": "F_s43_t44_early_0010",
+    "source_key": "s43_t44_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t44_late_0110": {
+    "key": "F_s43_t44_late_0110",
+    "source_key": "s43_t44_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t45_early_0010": {
+    "key": "F_s43_t45_early_0010",
+    "source_key": "s43_t45_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t45_late_0110": {
+    "key": "F_s43_t45_late_0110",
+    "source_key": "s43_t45_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t46_early_0010": {
+    "key": "F_s43_t46_early_0010",
+    "source_key": "s43_t46_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t46_late_0110": {
+    "key": "F_s43_t46_late_0110",
+    "source_key": "s43_t46_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t47_early_0010": {
+    "key": "F_s43_t47_early_0010",
+    "source_key": "s43_t47_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t47_late_0110": {
+    "key": "F_s43_t47_late_0110",
+    "source_key": "s43_t47_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t48_early_0010": {
+    "key": "F_s43_t48_early_0010",
+    "source_key": "s43_t48_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t48_late_0110": {
+    "key": "F_s43_t48_late_0110",
+    "source_key": "s43_t48_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t49_early_0010": {
+    "key": "F_s43_t49_early_0010",
+    "source_key": "s43_t49_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s43_t49_late_0110": {
+    "key": "F_s43_t49_late_0110",
+    "source_key": "s43_t49_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t0_early_0010": {
+    "key": "F_s44_t0_early_0010",
+    "source_key": "s44_t0_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t0_late_0110": {
+    "key": "F_s44_t0_late_0110",
+    "source_key": "s44_t0_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t1_early_0010": {
+    "key": "F_s44_t1_early_0010",
+    "source_key": "s44_t1_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t1_late_0110": {
+    "key": "F_s44_t1_late_0110",
+    "source_key": "s44_t1_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t2_early_0010": {
+    "key": "F_s44_t2_early_0010",
+    "source_key": "s44_t2_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t2_late_0110": {
+    "key": "F_s44_t2_late_0110",
+    "source_key": "s44_t2_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t3_early_0010": {
+    "key": "F_s44_t3_early_0010",
+    "source_key": "s44_t3_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t3_late_0110": {
+    "key": "F_s44_t3_late_0110",
+    "source_key": "s44_t3_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t4_early_0010": {
+    "key": "F_s44_t4_early_0010",
+    "source_key": "s44_t4_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t4_late_0110": {
+    "key": "F_s44_t4_late_0110",
+    "source_key": "s44_t4_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t5_early_0010": {
+    "key": "F_s44_t5_early_0010",
+    "source_key": "s44_t5_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t5_late_0110": {
+    "key": "F_s44_t5_late_0110",
+    "source_key": "s44_t5_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t6_early_0010": {
+    "key": "F_s44_t6_early_0010",
+    "source_key": "s44_t6_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t6_late_0110": {
+    "key": "F_s44_t6_late_0110",
+    "source_key": "s44_t6_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t7_early_0010": {
+    "key": "F_s44_t7_early_0010",
+    "source_key": "s44_t7_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t7_late_0110": {
+    "key": "F_s44_t7_late_0110",
+    "source_key": "s44_t7_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t8_early_0010": {
+    "key": "F_s44_t8_early_0010",
+    "source_key": "s44_t8_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t8_late_0110": {
+    "key": "F_s44_t8_late_0110",
+    "source_key": "s44_t8_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t9_early_0010": {
+    "key": "F_s44_t9_early_0010",
+    "source_key": "s44_t9_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t9_late_0110": {
+    "key": "F_s44_t9_late_0110",
+    "source_key": "s44_t9_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t10_early_0010": {
+    "key": "F_s44_t10_early_0010",
+    "source_key": "s44_t10_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t10_late_0110": {
+    "key": "F_s44_t10_late_0110",
+    "source_key": "s44_t10_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t11_early_0010": {
+    "key": "F_s44_t11_early_0010",
+    "source_key": "s44_t11_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t11_late_0110": {
+    "key": "F_s44_t11_late_0110",
+    "source_key": "s44_t11_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t12_early_0010": {
+    "key": "F_s44_t12_early_0010",
+    "source_key": "s44_t12_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t12_late_0110": {
+    "key": "F_s44_t12_late_0110",
+    "source_key": "s44_t12_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t13_early_0010": {
+    "key": "F_s44_t13_early_0010",
+    "source_key": "s44_t13_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t13_late_0110": {
+    "key": "F_s44_t13_late_0110",
+    "source_key": "s44_t13_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t14_early_0010": {
+    "key": "F_s44_t14_early_0010",
+    "source_key": "s44_t14_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t14_late_0110": {
+    "key": "F_s44_t14_late_0110",
+    "source_key": "s44_t14_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t15_early_0010": {
+    "key": "F_s44_t15_early_0010",
+    "source_key": "s44_t15_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t15_late_0110": {
+    "key": "F_s44_t15_late_0110",
+    "source_key": "s44_t15_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t16_early_0010": {
+    "key": "F_s44_t16_early_0010",
+    "source_key": "s44_t16_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t16_late_0110": {
+    "key": "F_s44_t16_late_0110",
+    "source_key": "s44_t16_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t17_early_0010": {
+    "key": "F_s44_t17_early_0010",
+    "source_key": "s44_t17_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t17_late_0110": {
+    "key": "F_s44_t17_late_0110",
+    "source_key": "s44_t17_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t18_early_0010": {
+    "key": "F_s44_t18_early_0010",
+    "source_key": "s44_t18_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t18_late_0110": {
+    "key": "F_s44_t18_late_0110",
+    "source_key": "s44_t18_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t19_early_0010": {
+    "key": "F_s44_t19_early_0010",
+    "source_key": "s44_t19_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t19_late_0110": {
+    "key": "F_s44_t19_late_0110",
+    "source_key": "s44_t19_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t20_early_0010": {
+    "key": "F_s44_t20_early_0010",
+    "source_key": "s44_t20_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t20_late_0110": {
+    "key": "F_s44_t20_late_0110",
+    "source_key": "s44_t20_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t21_early_0010": {
+    "key": "F_s44_t21_early_0010",
+    "source_key": "s44_t21_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t21_late_0110": {
+    "key": "F_s44_t21_late_0110",
+    "source_key": "s44_t21_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t22_early_0010": {
+    "key": "F_s44_t22_early_0010",
+    "source_key": "s44_t22_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t22_late_0110": {
+    "key": "F_s44_t22_late_0110",
+    "source_key": "s44_t22_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t23_early_0010": {
+    "key": "F_s44_t23_early_0010",
+    "source_key": "s44_t23_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t23_late_0110": {
+    "key": "F_s44_t23_late_0110",
+    "source_key": "s44_t23_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t24_early_0010": {
+    "key": "F_s44_t24_early_0010",
+    "source_key": "s44_t24_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t24_late_0110": {
+    "key": "F_s44_t24_late_0110",
+    "source_key": "s44_t24_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t25_early_0010": {
+    "key": "F_s44_t25_early_0010",
+    "source_key": "s44_t25_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t25_late_0110": {
+    "key": "F_s44_t25_late_0110",
+    "source_key": "s44_t25_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t26_early_0010": {
+    "key": "F_s44_t26_early_0010",
+    "source_key": "s44_t26_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t26_late_0110": {
+    "key": "F_s44_t26_late_0110",
+    "source_key": "s44_t26_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t27_early_0010": {
+    "key": "F_s44_t27_early_0010",
+    "source_key": "s44_t27_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t27_late_0110": {
+    "key": "F_s44_t27_late_0110",
+    "source_key": "s44_t27_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t28_early_0010": {
+    "key": "F_s44_t28_early_0010",
+    "source_key": "s44_t28_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t28_late_0110": {
+    "key": "F_s44_t28_late_0110",
+    "source_key": "s44_t28_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t29_early_0010": {
+    "key": "F_s44_t29_early_0010",
+    "source_key": "s44_t29_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t29_late_0110": {
+    "key": "F_s44_t29_late_0110",
+    "source_key": "s44_t29_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t30_early_0010": {
+    "key": "F_s44_t30_early_0010",
+    "source_key": "s44_t30_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t30_late_0110": {
+    "key": "F_s44_t30_late_0110",
+    "source_key": "s44_t30_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t31_early_0010": {
+    "key": "F_s44_t31_early_0010",
+    "source_key": "s44_t31_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t31_late_0110": {
+    "key": "F_s44_t31_late_0110",
+    "source_key": "s44_t31_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t32_early_0010": {
+    "key": "F_s44_t32_early_0010",
+    "source_key": "s44_t32_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t32_late_0110": {
+    "key": "F_s44_t32_late_0110",
+    "source_key": "s44_t32_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t33_early_0010": {
+    "key": "F_s44_t33_early_0010",
+    "source_key": "s44_t33_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t33_late_0110": {
+    "key": "F_s44_t33_late_0110",
+    "source_key": "s44_t33_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t34_early_0010": {
+    "key": "F_s44_t34_early_0010",
+    "source_key": "s44_t34_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t34_late_0110": {
+    "key": "F_s44_t34_late_0110",
+    "source_key": "s44_t34_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t35_early_0010": {
+    "key": "F_s44_t35_early_0010",
+    "source_key": "s44_t35_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t35_late_0110": {
+    "key": "F_s44_t35_late_0110",
+    "source_key": "s44_t35_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t36_early_0010": {
+    "key": "F_s44_t36_early_0010",
+    "source_key": "s44_t36_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t36_late_0110": {
+    "key": "F_s44_t36_late_0110",
+    "source_key": "s44_t36_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t37_early_0010": {
+    "key": "F_s44_t37_early_0010",
+    "source_key": "s44_t37_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t37_late_0110": {
+    "key": "F_s44_t37_late_0110",
+    "source_key": "s44_t37_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t38_early_0010": {
+    "key": "F_s44_t38_early_0010",
+    "source_key": "s44_t38_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t38_late_0110": {
+    "key": "F_s44_t38_late_0110",
+    "source_key": "s44_t38_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t39_early_0010": {
+    "key": "F_s44_t39_early_0010",
+    "source_key": "s44_t39_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t39_late_0110": {
+    "key": "F_s44_t39_late_0110",
+    "source_key": "s44_t39_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t40_early_0010": {
+    "key": "F_s44_t40_early_0010",
+    "source_key": "s44_t40_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t40_late_0110": {
+    "key": "F_s44_t40_late_0110",
+    "source_key": "s44_t40_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t41_early_0010": {
+    "key": "F_s44_t41_early_0010",
+    "source_key": "s44_t41_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t41_late_0110": {
+    "key": "F_s44_t41_late_0110",
+    "source_key": "s44_t41_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t42_early_0010": {
+    "key": "F_s44_t42_early_0010",
+    "source_key": "s44_t42_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t42_late_0110": {
+    "key": "F_s44_t42_late_0110",
+    "source_key": "s44_t42_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t43_early_0010": {
+    "key": "F_s44_t43_early_0010",
+    "source_key": "s44_t43_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t43_late_0110": {
+    "key": "F_s44_t43_late_0110",
+    "source_key": "s44_t43_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t44_early_0010": {
+    "key": "F_s44_t44_early_0010",
+    "source_key": "s44_t44_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t44_late_0110": {
+    "key": "F_s44_t44_late_0110",
+    "source_key": "s44_t44_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t45_early_0010": {
+    "key": "F_s44_t45_early_0010",
+    "source_key": "s44_t45_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t45_late_0110": {
+    "key": "F_s44_t45_late_0110",
+    "source_key": "s44_t45_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t46_early_0010": {
+    "key": "F_s44_t46_early_0010",
+    "source_key": "s44_t46_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t46_late_0110": {
+    "key": "F_s44_t46_late_0110",
+    "source_key": "s44_t46_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t47_early_0010": {
+    "key": "F_s44_t47_early_0010",
+    "source_key": "s44_t47_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t47_late_0110": {
+    "key": "F_s44_t47_late_0110",
+    "source_key": "s44_t47_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t48_early_0010": {
+    "key": "F_s44_t48_early_0010",
+    "source_key": "s44_t48_early_0010",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t48_late_0110": {
+    "key": "F_s44_t48_late_0110",
+    "source_key": "s44_t48_late_0110",
+    "phase": "formal",
+    "gpu": 0,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t49_early_0010": {
+    "key": "F_s44_t49_early_0010",
+    "source_key": "s44_t49_early_0010",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "F_s44_t49_late_0110": {
+    "key": "F_s44_t49_late_0110",
+    "source_key": "s44_t49_late_0110",
+    "phase": "formal",
+    "gpu": 1,
+    "interaction_steps_cap": 45
+  },
+  "E_g0_0": {
+    "key": "E_g0_0",
+    "source_key": "s42_t0_early_0010",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 65,
+    "repeat": true
+  },
+  "E_g0_1": {
+    "key": "E_g0_1",
+    "source_key": "s42_t0_late_0110",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 65,
+    "repeat": true
+  },
+  "E_g0_2": {
+    "key": "E_g0_2",
+    "source_key": "s43_t0_early_0010",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 65,
+    "repeat": true
+  },
+  "E_g0_3": {
+    "key": "E_g0_3",
+    "source_key": "s43_t0_late_0110",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g0_4": {
+    "key": "E_g0_4",
+    "source_key": "s44_t0_early_0010",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g0_5": {
+    "key": "E_g0_5",
+    "source_key": "s44_t0_late_0110",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g0_6": {
+    "key": "E_g0_6",
+    "source_key": "s42_t2_early_0010",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g0_7": {
+    "key": "E_g0_7",
+    "source_key": "s42_t2_late_0110",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g1_0": {
+    "key": "E_g1_0",
+    "source_key": "s42_t1_early_0010",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 65,
+    "repeat": true
+  },
+  "E_g1_1": {
+    "key": "E_g1_1",
+    "source_key": "s42_t1_late_0110",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 65,
+    "repeat": true
+  },
+  "E_g1_2": {
+    "key": "E_g1_2",
+    "source_key": "s43_t1_early_0010",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 65,
+    "repeat": true
+  },
+  "E_g1_3": {
+    "key": "E_g1_3",
+    "source_key": "s43_t1_late_0110",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g1_4": {
+    "key": "E_g1_4",
+    "source_key": "s44_t1_early_0010",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g1_5": {
+    "key": "E_g1_5",
+    "source_key": "s44_t1_late_0110",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g1_6": {
+    "key": "E_g1_6",
+    "source_key": "s42_t3_early_0010",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_g1_7": {
+    "key": "E_g1_7",
+    "source_key": "s42_t3_late_0110",
+    "phase": "engineering",
+    "gpu": 1,
+    "interaction_steps_cap": 45,
+    "repeat": false
+  },
+  "E_STOP": {
+    "key": "E_STOP",
+    "source_key": "s42_t0_early_0010",
+    "phase": "engineering",
+    "gpu": 0,
+    "interaction_steps_cap": 6,
+    "stop_gate": true,
+    "stop_at_interactions": 6
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "updated": "2026-11-23T23:38:39.229620+08:00",
+  "passed": true,
+  "formal_complete": 600,
+  "formal_steps": 90000,
+  "engineering_steps": 5410,
+  "groups": {
+    "fourroom_l3": {
+      "FIXED": {
+        "success": 143,
+        "completed": 150,
+        "delta_pp": 4.0,
+        "ci9875": [
+          0.0,
+          8.666666666666666
+        ],
+        "gains": 7,
+        "losses": 1,
+        "per_seed_net": {
+          "42": 2,
+          "43": 1,
+          "44": 3
+        },
+        "n_clusters": 50,
+        "side_calls": 1176,
+        "mean_native_seconds": 173.49168259477864,
+        "mean_side_seconds": 32.047999574337155,
+        "side_to_native_time_ratio": 0.18472355040322644
+      },
+      "N1": {
+        "success": 145,
+        "completed": 150,
+        "delta_pp": 5.333333333333333,
+        "ci9875": [
+          0.0,
+          10.666666666666666
+        ],
+        "gains": 10,
+        "losses": 2,
+        "per_seed_net": {
+          "42": 4,
+          "43": 0,
+          "44": 4
+        },
+        "n_clusters": 50,
+        "side_calls": 1150,
+        "mean_native_seconds": 173.2611874997926,
+        "mean_side_seconds": 31.259672351734093,
+        "side_to_native_time_ratio": 0.18041935878900467
+      }
+    },
+    "pusht_l3": {
+      "FIXED": {
+        "success": 17,
+        "completed": 150,
+        "delta_pp": 0.6666666666666666,
+        "ci9875": [
+          -10.062893081761006,
+          9.25925925925926
+        ],
+        "gains": 12,
+        "losses": 11,
+        "per_seed_net": {
+          "42": 1,
+          "43": -2,
+          "44": 2
+        },
+        "n_clusters": 21,
+        "side_calls": 450,
+        "mean_native_seconds": 88.63118392791289,
+        "mean_side_seconds": 15.709259018640344,
+        "side_to_native_time_ratio": 0.17724302353240912
+      },
+      "N1": {
+        "success": 15,
+        "completed": 150,
+        "delta_pp": -0.6666666666666666,
+        "ci9875": [
+          -9.722222222222221,
+          6.382978723404255
+        ],
+        "gains": 13,
+        "losses": 14,
+        "per_seed_net": {
+          "42": 1,
+          "43": 0,
+          "44": -2
+        },
+        "n_clusters": 21,
+        "side_calls": 449,
+        "mean_native_seconds": 88.45370121787613,
+        "mean_side_seconds": 15.683786457236856,
+        "side_to_native_time_ratio": 0.17731068617021564
+      }
+    }
+  },
+  "formal_started": "2026-11-23T21:15:13.751650+08:00",
+  "formal_ended": "2026-11-23T23:06:24.965052+08:00",
+  "formal_elapsed_seconds": 6671.213402,
+  "storage_bytes": 96615757267,
+  "peak_gpu_memory_mib": [
+    8422,
+    8422
+  ],
+  "verified": "600 receipts vs attempt RESULT and CSV; unique frozen jobs; metrics/steps/side-restored flags; receipt SHA and trace SHA references; current code/asset/protocol manifests; independently recomputed all four frozen cluster intervals and paired effects.",
+  "limitations": "No fresh hashing of all trajectory tensor files or all E043 baseline-source files, no complete tensor/physical-trajectory mechanism audit, no new forward or simulation. Logged worker times reflect concurrency, not deployment speed.",
+  "source_shas": {
+    "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/RESULTS.json": "34a622f95b72035bd461f7f335088a18962cac3cdd320ea333ed3a71d8f7c571",
+    "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/RESULTS.csv": "2ccbbbaf50ea08a089b453053c4577696d816b4ca474f00aab269662a7974163",
+    "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/FORMAL_EXITED.json": "d87f6fdf02dc0ed67d7b101d6fca55846960b040b6dd5057abc2316f5528458c",
+    "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/EXPERIMENT_DESIGN.md": "fe8f57b266299e37d9a3a05af8333bf10b82be17d69cdaf64279aec9f9c715e2"
+  }
+}

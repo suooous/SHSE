@@ -1,0 +1,11 @@
+{
+  "scope": "Post-hoc offline audit of original endpoints; no new empirical branch or replacement primary metric.",
+  "artifact_sha256": {
+    "data/e046_distance_sensitivity.json": "dace7b886ce029546dc6f1ea670726a8b176d342bfaaabf8333e56cf8149d705",
+    "data/e046_results.csv": "e91eabda7205bcea2dd9cc8718ec519e79bf602f38d4cce1fcb9a1a29c16ae3e",
+    "notes/interface_revision_v16_20261124/DISTANCE_SENSITIVITY.json": "b05309907a880020232f9d2be717c16f679fa8d3fd0196031a46e90011072b3d",
+    "notes/interface_revision_v16_20261124/DISTANCE_ENDPOINTS.csv": "b650cfa86c85500f69a7a562eac44a7fba9e13f1655d4e618d052c7bdd43269e",
+    "scripts/audit_local_distance.py": "c256d52f30d9b15869ba8739fe752c013fb733d931ad6f071c318ae2c4cd8814",
+    "notes/interface_revision_v16_20261124/OFFLINE_REVIEW_PLAN_zh.md": "90dcc86c85e77d843d64bd7993ac2ba2fa30d8f57c6c310ba4e29ef703e53c21"
+  }
+}

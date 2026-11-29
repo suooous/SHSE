@@ -1,0 +1,347 @@
+{
+  "updated": "2026-11-23T23:06:24.928759+08:00",
+  "complete": true,
+  "completed": 600,
+  "planned": 600,
+  "groups": {
+    "fourroom_l3": {
+      "B": {
+        "per_seed": {
+          "42": {
+            "success": 45,
+            "completed": 50,
+            "planned": 50
+          },
+          "43": {
+            "success": 47,
+            "completed": 50,
+            "planned": 50
+          },
+          "44": {
+            "success": 45,
+            "completed": 50,
+            "planned": 50
+          }
+        },
+        "completed": 150,
+        "planned": 150,
+        "paper_reference": {
+          "mean": 96.0,
+          "se": 1.1
+        },
+        "success": 137,
+        "ci95": [
+          86.0,
+          96.0
+        ],
+        "rate": 91.33333333333333,
+        "seed_mean": 91.33333333333333,
+        "seed_se": 1.3333333333333335,
+        "n_clusters": 50,
+        "cluster_sizes": {
+          "0": 3,
+          "1": 3,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 3,
+          "7": 3,
+          "8": 3,
+          "9": 3,
+          "10": 3,
+          "11": 3,
+          "12": 3,
+          "13": 3,
+          "14": 3,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "18": 3,
+          "19": 3,
+          "20": 3,
+          "21": 3,
+          "22": 3,
+          "23": 3,
+          "24": 3,
+          "25": 3,
+          "26": 3,
+          "27": 3,
+          "28": 3,
+          "29": 3,
+          "30": 3,
+          "31": 3,
+          "32": 3,
+          "33": 3,
+          "34": 3,
+          "35": 3,
+          "36": 3,
+          "37": 3,
+          "38": 3,
+          "39": 3,
+          "40": 3,
+          "41": 3,
+          "42": 3,
+          "43": 3,
+          "44": 3,
+          "45": 3,
+          "46": 3,
+          "47": 3,
+          "48": 3,
+          "49": 3
+        }
+      },
+      "FIXED": {
+        "success": 143,
+        "completed": 150,
+        "planned": 150,
+        "rate": 95.33333333333333,
+        "per_seed": {
+          "42": {
+            "success": 47,
+            "completed": 50
+          },
+          "43": {
+            "success": 48,
+            "completed": 50
+          },
+          "44": {
+            "success": 48,
+            "completed": 50
+          }
+        },
+        "delta_pp": 4.0,
+        "ci9875": [
+          0.0,
+          8.666666666666666
+        ],
+        "gains": 7,
+        "losses": 1,
+        "per_seed_net": {
+          "42": 2,
+          "43": 1,
+          "44": 3
+        },
+        "side_calls": 1176
+      },
+      "N1": {
+        "success": 145,
+        "completed": 150,
+        "planned": 150,
+        "rate": 96.66666666666667,
+        "per_seed": {
+          "42": {
+            "success": 49,
+            "completed": 50
+          },
+          "43": {
+            "success": 47,
+            "completed": 50
+          },
+          "44": {
+            "success": 49,
+            "completed": 50
+          }
+        },
+        "delta_pp": 5.333333333333333,
+        "ci9875": [
+          0.0,
+          10.666666666666666
+        ],
+        "gains": 10,
+        "losses": 2,
+        "per_seed_net": {
+          "42": 4,
+          "43": 0,
+          "44": 4
+        },
+        "side_calls": 1150
+      }
+    },
+    "pusht_l3": {
+      "B": {
+        "per_seed": {
+          "42": {
+            "success": 7,
+            "completed": 50,
+            "planned": 50
+          },
+          "43": {
+            "success": 4,
+            "completed": 50,
+            "planned": 50
+          },
+          "44": {
+            "success": 5,
+            "completed": 50,
+            "planned": 50
+          }
+        },
+        "completed": 150,
+        "planned": 150,
+        "paper_reference": {
+          "mean": 17.3,
+          "se": 3.5
+        },
+        "success": 16,
+        "ci95": [
+          4.0,
+          18.93976530005941
+        ],
+        "rate": 10.666666666666666,
+        "seed_mean": 10.666666666666666,
+        "seed_se": 1.7638342073763937,
+        "n_clusters": 21,
+        "cluster_sizes": {
+          "0": 6,
+          "1": 6,
+          "2": 6,
+          "3": 9,
+          "4": 6,
+          "5": 6,
+          "6": 9,
+          "7": 9,
+          "8": 6,
+          "9": 9,
+          "10": 3,
+          "11": 6,
+          "12": 9,
+          "13": 6,
+          "14": 9,
+          "15": 9,
+          "16": 9,
+          "17": 6,
+          "18": 6,
+          "19": 6,
+          "20": 9
+        }
+      },
+      "FIXED": {
+        "success": 17,
+        "completed": 150,
+        "planned": 150,
+        "rate": 11.333333333333334,
+        "per_seed": {
+          "42": {
+            "success": 8,
+            "completed": 50
+          },
+          "43": {
+            "success": 2,
+            "completed": 50
+          },
+          "44": {
+            "success": 7,
+            "completed": 50
+          }
+        },
+        "delta_pp": 0.6666666666666666,
+        "ci9875": [
+          -10.062893081761006,
+          9.25925925925926
+        ],
+        "gains": 12,
+        "losses": 11,
+        "per_seed_net": {
+          "42": 1,
+          "43": -2,
+          "44": 2
+        },
+        "side_calls": 450
+      },
+      "N1": {
+        "success": 15,
+        "completed": 150,
+        "planned": 150,
+        "rate": 10.0,
+        "per_seed": {
+          "42": {
+            "success": 8,
+            "completed": 50
+          },
+          "43": {
+            "success": 4,
+            "completed": 50
+          },
+          "44": {
+            "success": 3,
+            "completed": 50
+          }
+        },
+        "delta_pp": -0.6666666666666666,
+        "ci9875": [
+          -9.722222222222221,
+          6.382978723404255
+        ],
+        "gains": 13,
+        "losses": 14,
+        "per_seed_net": {
+          "42": 1,
+          "43": 0,
+          "44": -2
+        },
+        "side_calls": 449
+      }
+    }
+  },
+  "pusht_l2_strong_reference": {
+    "per_seed": {
+      "42": {
+        "success": 19,
+        "completed": 50,
+        "planned": 50
+      },
+      "43": {
+        "success": 24,
+        "completed": 50,
+        "planned": 50
+      },
+      "44": {
+        "success": 18,
+        "completed": 50,
+        "planned": 50
+      }
+    },
+    "completed": 150,
+    "planned": 150,
+    "paper_reference": {
+      "mean": 45.3,
+      "se": 1.3
+    },
+    "success": 61,
+    "ci95": [
+      29.71014492753623,
+      51.23456790123457
+    ],
+    "rate": 40.666666666666664,
+    "seed_mean": 40.666666666666664,
+    "seed_se": 3.7118429085533484,
+    "n_clusters": 21,
+    "cluster_sizes": {
+      "0": 6,
+      "1": 6,
+      "2": 6,
+      "3": 9,
+      "4": 6,
+      "5": 6,
+      "6": 9,
+      "7": 9,
+      "8": 6,
+      "9": 9,
+      "10": 3,
+      "11": 6,
+      "12": 9,
+      "13": 6,
+      "14": 9,
+      "15": 9,
+      "16": 9,
+      "17": 6,
+      "18": 6,
+      "19": 6,
+      "20": 9
+    }
+  },
+  "statistics": "4 primary comparisons Bonferroni98.75%;10000 source-cluster ratio bootstrap seed20261123",
+  "new_training": 0,
+  "automatic_next_stage": false
+}

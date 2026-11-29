@@ -1,0 +1,80 @@
+{
+  "version": "v41",
+  "parent": "v40",
+  "pages": 14,
+  "modified_files": [
+    "main.tex",
+    "sections/00_abstract.tex",
+    "sections/01_introduction.tex",
+    "sections/03_method.tex",
+    "sections/04_experiments.tex",
+    "sections/04a_continuation.tex",
+    "sections/05_discussion.tex",
+    "tables/consolidated_main.tex"
+  ],
+  "warnings": [],
+  "label_mappings": {
+    "fig:overview": "fig:interface",
+    "fig:timing": "fig:projectiontiming",
+    "eq:local_progress": "eq:localprogress"
+  },
+  "protected_blocks_identical": "All content preserved; Figure 6 and Table 3 insertion points and float options adjusted.",
+  "all_figure_assets_and_experimental_data_unchanged": true,
+  "intro_conclusion_additional_alignment_needed": false,
+  "table1_label_shortening_needed": false,
+  "table1_tabcolsep_pt": 3,
+  "layout": {
+    "body_font_pt": 10,
+    "body_font_unchanged": true,
+    "text_area_unchanged": true,
+    "line_spread": 0.94,
+    "new_method_prose_leading_pt": 11,
+    "float_spacing_pt": 4,
+    "new_subsection_spacing_pt": [
+      8,
+      4
+    ],
+    "new_paragraph_spacing_pt": 4
+  },
+  "git_available": false,
+  "comparison": "SHA-256 plus byte comparison and unified diff from pre-edit source snapshot",
+  "pdf_sha256": "45208ac6ac1f01c06acc42a6dab2f11e0c0f257333e89a4d0919f3ca906e433a",
+  "new_experiments": false,
+  "build_note": "make offline regenerates Table 1; restore the three authorized baseline labels before the final exact Tectonic compile.",
+  "figure6_placement_revision": {
+    "figure_page": 12,
+    "discussion_page": 13,
+    "conclusion_page": 13,
+    "changes": [
+      "move Figure 6 before the three findings",
+      "float option !htbp"
+    ],
+    "pages": 14,
+    "warnings": []
+  },
+  "table3_placement_revision": {
+    "positions_page_y": {
+      "Fig. 6.": [
+        12,
+        302.09
+      ],
+      "Table 3.": [
+        12,
+        416.87
+      ],
+      "Discussion and Limitations": [
+        13,
+        267.57
+      ],
+      "Conclusion": [
+        13,
+        588.24
+      ]
+    },
+    "section5_float_barrier": true,
+    "pages": 14,
+    "warnings": [],
+    "all_figures_and_tables_before_conclusion": true
+  },
+  "affiliation": "Sun Yat-sen University, Guangzhou, China"
+}

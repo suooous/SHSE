@@ -1,0 +1,878 @@
+{
+  "updated": "2026-11-23T08:18:40.199546+08:00",
+  "complete": true,
+  "new_completed": 750,
+  "new_planned": 750,
+  "all_rows": 1200,
+  "full_task_clusters": 50,
+  "missing": [],
+  "by_model": {
+    "42": {
+      "B": {
+        "success": 38,
+        "completed": 50
+      },
+      "FIXED": {
+        "success": 41,
+        "completed": 50
+      },
+      "FEEDBACK": {
+        "success": 33,
+        "completed": 50
+      },
+      "N2": {
+        "success": 37,
+        "completed": 50
+      },
+      "N1": {
+        "success": 36,
+        "completed": 50
+      },
+      "O2": {
+        "success": 29,
+        "completed": 50
+      },
+      "R1": {
+        "success": 35,
+        "completed": 50
+      },
+      "P1": {
+        "success": 36,
+        "completed": 50
+      }
+    },
+    "43": {
+      "B": {
+        "success": 38,
+        "completed": 50
+      },
+      "FIXED": {
+        "success": 40,
+        "completed": 50
+      },
+      "FEEDBACK": {
+        "success": 38,
+        "completed": 50
+      },
+      "N2": {
+        "success": 36,
+        "completed": 50
+      },
+      "N1": {
+        "success": 41,
+        "completed": 50
+      },
+      "O2": {
+        "success": 37,
+        "completed": 50
+      },
+      "R1": {
+        "success": 37,
+        "completed": 50
+      },
+      "P1": {
+        "success": 38,
+        "completed": 50
+      }
+    },
+    "44": {
+      "B": {
+        "success": 35,
+        "completed": 50
+      },
+      "FIXED": {
+        "success": 37,
+        "completed": 50
+      },
+      "FEEDBACK": {
+        "success": 40,
+        "completed": 50
+      },
+      "N2": {
+        "success": 35,
+        "completed": 50
+      },
+      "N1": {
+        "success": 40,
+        "completed": 50
+      },
+      "O2": {
+        "success": 33,
+        "completed": 50
+      },
+      "R1": {
+        "success": 37,
+        "completed": 50
+      },
+      "P1": {
+        "success": 38,
+        "completed": 50
+      }
+    }
+  },
+  "comparisons": {
+    "N2-B": {
+      "task99_5": {
+        "mean": -0.020000000000000007,
+        "ci": [
+          -0.16,
+          0.11333333333333334
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": -0.020000000000000007,
+        "ci": [
+          -0.12,
+          0.07999999999999999
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": -0.02,
+          "ci": [
+            -0.22,
+            0.18
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": -0.04,
+          "ci": [
+            -0.24004999999999996,
+            0.18
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": 0.0,
+          "ci": [
+            -0.22,
+            0.22
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        -0.020000000000000007,
+        -0.020000000000000007
+      ]
+    },
+    "target_effect": {
+      "task99_5": {
+        "mean": -0.026666666666666658,
+        "ci": [
+          -0.11333333333333333,
+          0.06000000000000001
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": -0.026666666666666658,
+        "ci": [
+          -0.08666666666666668,
+          0.03666666666666666
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": -0.03,
+          "ci": [
+            -0.17,
+            0.1
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": 0.0,
+          "ci": [
+            -0.12,
+            0.12
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": -0.05,
+          "ci": [
+            -0.2,
+            0.09
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        -0.026666666666666665,
+        -0.026666666666666665
+      ]
+    },
+    "short_horizon_effect": {
+      "task99_5": {
+        "mean": 0.09333333333333334,
+        "ci": [
+          0.0033250000000000046,
+          0.19666666666666666
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": 0.09333333333333334,
+        "ci": [
+          0.029999999999999992,
+          0.16666666666666663
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": 0.11,
+          "ci": [
+            -0.02,
+            0.26
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": 0.08,
+          "ci": [
+            -0.05,
+            0.23
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": 0.09,
+          "ci": [
+            -0.06,
+            0.24
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        0.09333333333333331,
+        0.09333333333333331
+      ]
+    },
+    "interaction": {
+      "task99_5": {
+        "mean": 0.06666666666666667,
+        "ci": [
+          -0.08666666666666666,
+          0.22666666666666668
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": 0.06666666666666667,
+        "ci": [
+          -0.04,
+          0.18
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": 0.26,
+          "ci": [
+            0.02,
+            0.52
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": -0.04,
+          "ci": [
+            -0.32,
+            0.22
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": -0.02,
+          "ci": [
+            -0.34,
+            0.28
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        0.06666666666666667,
+        0.06666666666666667
+      ]
+    },
+    "R1-FIXED": {
+      "task99_5": {
+        "mean": -0.06,
+        "ci": [
+          -0.15999999999999998,
+          0.026666666666666665
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": -0.06,
+        "ci": [
+          -0.12666666666666665,
+          0.0066666666666666645
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": -0.12,
+          "ci": [
+            -0.3,
+            0.04
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": -0.06,
+          "ci": [
+            -0.22,
+            0.08
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": 0.0,
+          "ci": [
+            -0.16,
+            0.16
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        -0.06,
+        -0.06
+      ]
+    },
+    "R1-FEEDBACK": {
+      "task99_5": {
+        "mean": -0.013333333333333334,
+        "ci": [
+          -0.08666666666666666,
+          0.06666666666666667
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": -0.013333333333333334,
+        "ci": [
+          -0.06666666666666667,
+          0.04
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": 0.04,
+          "ci": [
+            -0.12004999999999995,
+            0.22
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": -0.02,
+          "ci": [
+            -0.14,
+            0.1
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": -0.06,
+          "ci": [
+            -0.18,
+            0.0
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        -0.013333333333333332,
+        -0.013333333333333332
+      ]
+    },
+    "P1-FIXED": {
+      "task99_5": {
+        "mean": -0.04,
+        "ci": [
+          -0.11333333333333333,
+          0.026666666666666665
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": -0.04,
+        "ci": [
+          -0.09333333333333332,
+          0.006666666666666669
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": -0.1,
+          "ci": [
+            -0.26004999999999995,
+            0.06
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": -0.04,
+          "ci": [
+            -0.16,
+            0.06
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": 0.02,
+          "ci": [
+            -0.08,
+            0.12
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        -0.039999999999999994,
+        -0.039999999999999994
+      ]
+    },
+    "P1-R1": {
+      "task99_5": {
+        "mean": 0.02,
+        "ci": [
+          -0.03333333333333333,
+          0.08666666666666666
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": 0.02,
+        "ci": [
+          -0.02,
+          0.06666666666666667
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": 0.02,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": 0.02,
+          "ci": [
+            -0.08,
+            0.12
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": 0.02,
+          "ci": [
+            -0.1,
+            0.16
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        0.02,
+        0.02
+      ]
+    },
+    "N1-B": {
+      "task99_5": {
+        "mean": 0.039999999999999994,
+        "ci": [
+          -0.08666666666666666,
+          0.16666666666666663
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": 0.039999999999999994,
+        "ci": [
+          -0.04666666666666667,
+          0.12666666666666665
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": -0.04,
+          "ci": [
+            -0.26,
+            0.16
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": 0.06,
+          "ci": [
+            -0.16,
+            0.28
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": 0.1,
+          "ci": [
+            -0.1,
+            0.3
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        0.039999999999999994,
+        0.039999999999999994
+      ]
+    },
+    "O2-B": {
+      "task99_5": {
+        "mean": -0.07999999999999999,
+        "ci": [
+          -0.22666666666666666,
+          0.05333333333333334
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "task95": {
+        "mean": -0.07999999999999999,
+        "ci": [
+          -0.18,
+          0.013333333333333338
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      },
+      "by_model": {
+        "42": {
+          "mean": -0.18,
+          "ci": [
+            -0.4,
+            0.04
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "43": {
+          "mean": -0.02,
+          "ci": [
+            -0.24,
+            0.2
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        },
+        "44": {
+          "mean": -0.04,
+          "ci": [
+            -0.28,
+            0.18005000000001017
+          ],
+          "clusters": 50,
+          "degenerate": false,
+          "conservative_if_degenerate": null
+        }
+      },
+      "missing_worst_bounds": [
+        -0.08000000000000002,
+        -0.08000000000000002
+      ]
+    },
+    "N2-FIXED_descriptive": {
+      "task95": {
+        "mean": -0.06666666666666667,
+        "ci": [
+          -0.15333333333333335,
+          0.01999999999999999
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      }
+    },
+    "N1-FIXED_descriptive": {
+      "task95": {
+        "mean": -0.006666666666666666,
+        "ci": [
+          -0.08666666666666668,
+          0.07333333333333332
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      }
+    },
+    "O2-FIXED_descriptive": {
+      "task95": {
+        "mean": -0.12666666666666665,
+        "ci": [
+          -0.21333333333333332,
+          -0.04666666666666666
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      }
+    },
+    "R1-FIXED_descriptive": {
+      "task95": {
+        "mean": -0.06,
+        "ci": [
+          -0.12666666666666665,
+          0.0066666666666666645
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      }
+    },
+    "P1-FIXED_descriptive": {
+      "task95": {
+        "mean": -0.04,
+        "ci": [
+          -0.09333333333333332,
+          0.006666666666666669
+        ],
+        "clusters": 50,
+        "degenerate": false,
+        "conservative_if_degenerate": null
+      }
+    }
+  },
+  "rescues": {
+    "N2-B": {
+      "rescues": 20,
+      "losses": 23
+    },
+    "N2-FIXED": {
+      "rescues": 11,
+      "losses": 21
+    },
+    "N2-FEEDBACK": {
+      "rescues": 16,
+      "losses": 19
+    },
+    "N1-B": {
+      "rescues": 24,
+      "losses": 18
+    },
+    "N1-FIXED": {
+      "rescues": 14,
+      "losses": 15
+    },
+    "N1-FEEDBACK": {
+      "rescues": 20,
+      "losses": 14
+    },
+    "O2-B": {
+      "rescues": 19,
+      "losses": 31
+    },
+    "O2-FIXED": {
+      "rescues": 13,
+      "losses": 32
+    },
+    "O2-FEEDBACK": {
+      "rescues": 16,
+      "losses": 28
+    },
+    "R1-B": {
+      "rescues": 21,
+      "losses": 23
+    },
+    "R1-FIXED": {
+      "rescues": 8,
+      "losses": 17
+    },
+    "R1-FEEDBACK": {
+      "rescues": 8,
+      "losses": 10
+    },
+    "P1-B": {
+      "rescues": 21,
+      "losses": 20
+    },
+    "P1-FIXED": {
+      "rescues": 5,
+      "losses": 11
+    },
+    "P1-FEEDBACK": {
+      "rescues": 13,
+      "losses": 12
+    }
+  },
+  "costs": {
+    "B": {
+      "seconds": 70658.62965369225,
+      "side_calls": 1812,
+      "native_seconds": 60012.383385627996,
+      "side_seconds": 9917.080201452598
+    },
+    "FIXED": {
+      "seconds": 70515.74562549591,
+      "side_calls": 1694,
+      "native_seconds": 60368.31401382247,
+      "side_seconds": 9426.87782982178
+    },
+    "FEEDBACK": {
+      "seconds": 70302.82878303528,
+      "side_calls": 1702,
+      "native_seconds": 60276.584726112895,
+      "side_seconds": 9299.53421469871
+    },
+    "N2": {
+      "seconds": 73066.23259735107,
+      "side_calls": 1845,
+      "native_seconds": 59581.9262286243,
+      "side_seconds": 12753.04821146559
+    },
+    "N1": {
+      "seconds": 70417.46097040176,
+      "side_calls": 1679,
+      "native_seconds": 60460.31796601787,
+      "side_seconds": 9231.200923399534
+    },
+    "O2": {
+      "seconds": 75291.38046526909,
+      "side_calls": 1991,
+      "native_seconds": 59788.41980899684,
+      "side_seconds": 14769.80854047928
+    },
+    "R1": {
+      "seconds": 69835.9181292057,
+      "side_calls": 1696,
+      "native_seconds": 59814.874366215896,
+      "side_seconds": 9291.334814439993
+    },
+    "P1": {
+      "seconds": 70350.69597530365,
+      "side_calls": 1698,
+      "native_seconds": 60201.93607503967,
+      "side_seconds": 9421.13559692353
+    }
+  },
+  "p1_exact_complete_branch_checks": 150,
+  "physical_steps": 269791,
+  "decision": "COMPLETE_FROZEN_COMPARISON_REQUIRES_SCIENTIFIC_REVIEW_NO_AUTOMATIC_NEXT_STAGE",
+  "limitations": [
+    "official50 historically exposed benchmark; not independent confirmation",
+    "fixed checkpoints nested in tasks",
+    "horizon includes dense projection and optimization dimensions",
+    "equal solve opportunities not equal FLOPs",
+    "historical timing is not a concurrent cost control",
+    "P1 information contribution confounded by release frequency"
+  ]
+}

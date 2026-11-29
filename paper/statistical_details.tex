@@ -1,0 +1,336 @@
+\documentclass[runningheads,orivec]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\raggedbottom
+\title{SHSE: Statistical and Evaluation Details}
+\author{Companion material}
+\institute{Preserved evaluation protocols and statistics}
+\maketitle
+This companion provides the evaluation protocols, complete paired statistical
+results, and diagnostic analyses for SHSE. It includes all comparison families
+and clustering rules. Figure references refer to the main paper; tables use
+the same evaluation outcomes.
+\section{Full-task protocols and statistical results}
+
+We examine task performance (RQ1), execution-interface alternatives and target
+management (RQ2), and continuation's role in horizon comparisons
+(RQ3, Section~5).
+
+\subsection{Experimental setup}
+Each environment uses all 50 official tasks and frozen checkpoints 42/43/44.
+Episode budgets are 350 physical steps for Visual AntMaze medium-stitch, 210
+for FourRoom, and 90 for Push-T. We report persistent and refreshed SHSE in
+every environment. AntMaze method design and evaluation share
+the official task panel. FourRoom and Push-T evaluate the fixed interface
+without environment-specific tuning or outcome-based variant selection.
+
+Methods share task snapshots, normalizers, solver settings, and planner seeds
+(checkpoint seed plus task index). L1/L2/L3 use 100/100/400 candidates and at
+most 90 AdamW updates with native early stopping, FP32, deterministic operations,
+and MATH attention. AntMaze snapshots use root seed 42 and environment seed
+$42+\mathrm{task}$; transfer uses FourRoom task metadata and the same Push-T
+seed rule. Weights, task goals, success criteria, and feedback remain fixed.
+
+Intervals use 10,000 paired cluster-bootstrap draws with comparison families
+specified per experiment. AntMaze uses 98.333\% intervals for three initial
+comparisons, 99.5\% for ten design contrasts, and conservative 98.75\% for
+interface alternatives. Transfer has a separate four-comparison 98.75\% family.
+FourRoom resamples 50 tasks; Push-T resamples 21 source episodes with overlapping
+windows. All retain the three fixed models within clusters. Analysis seeds are
+20261122 initially and 20261123 thereafter; models and planner streams do not
+create independent tasks.
+
+The 2,550 distinct full-task outcomes comprise 1,500 AntMaze and 1,050
+FourRoom/Push-T evaluations, counting references once. All formal outcomes
+are retained; 450 protocol-sensitivity outcomes and 960 local branches are
+accounted for separately.
+
+\subsection{RQ1: Overall task performance}
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{5pt}
+\caption{Full-task success (\%) and differences from paired native L3 (pp).
+Each configuration uses 50 tasks and three fixed models per environment.
+The Push-T L2 reference changes depth and weights; dashes denote unevaluated
+configurations.}
+
+\input{tables/coverage_results.tex}
+\end{table}
+Persistent SHSE reaches 78.67\% on AntMaze versus native planning's 74.00\%
+(Table~1): 19 rescues and 12 losses, a +4.67 percentage-point (pp)
+difference with 98.333\% interval $[-3.33,+13.33]$ pp. All three checkpoints
+have positive point differences (Table~3). Refreshed SHSE
+reaches 78.00\%; its +4.00 pp difference has a 99.5\% interval
+$[-8.67,+16.67]$. H-JEPA's published
+73.3\% AntMaze result is an external reference, not our paired
+baseline (H-JEPA).
+
+FourRoom shows positive point differences without retuning. Push-T shows
+little net change; both variants remain below the native two-level reference
+at 40.67\%. Table~2 gives the paired transfer estimates,
+all including zero. The observed gains concentrate in navigation. The L2
+reference uses a different architecture and weights, providing context for
+the manipulation results.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Transfer differences from paired native L3. Rescue/loss counts use
+matched checkpoint--task identities; intervals are 98.75\%.}
+
+\input{tables/cross_environment_paired.tex}
+\end{table}
+To check protocol sensitivity, a separate native-entry evaluation removes the
+added environmental seed overlay and deterministic overrides, processing tasks
+within each model process. FourRoom L3, Push-T L3, and Push-T L2 then reach
+137/150, 14/150, and 56/150, versus 137/150, 16/150, and 61/150 locally.
+Published references are 96.0\%, 17.3\%, and 45.3\%,
+respectively (H-JEPA). This protocol check changes several execution
+conditions together; its 450 outcomes are kept separate from the paired
+SHSE comparisons.
+
+\subsection{RQ2: Execution interface and target management}
+
+AntMaze compares native routing, local waypoints, horizon/projection, and
+target management. Table~3 reports all ten configurations.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{All ten AntMaze configurations by frozen checkpoint. Each column uses
+the same 50 tasks; model seeds are not independent task sets.}
+
+\input{tables/main_results.tex}
+\end{table}
+
+\paragraph{Explicit intermediate solving versus native routing.}
+The native horizon-one replacement skips L2 at eligible midpoints, clears
+generated targets, and gives L1 the true task goal in L2 space for dense
+evaluation. Other calls remain native;
+this is not a full-episode horizon-one configuration. The
+local-waypoint control instead optimizes one L2 step toward index 1 of the
+current native L2 prediction, excluding its context state. It uses an L2-space
+terminal cost, no upper projection, and zero L2 action weight, retaining
+indirect guidance from the upper plan. Both use SHSE's eligibility and native
+post-solve restoration. Refreshed SHSE is the common reference because the
+waypoint comes from the current plan.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Interface controls, each with 150 model--task outcomes. Differences
+are refreshed SHSE minus the alternative, with 98.75\% paired intervals.}
+
+\input{tables/interface.tex}
+\end{table}
+Refreshed SHSE reaches 78.00\% versus 33.33\% for the midpoint native skip
+replacement: +44.67 pp, with 76 rescues and nine losses
+(Table~4). The contrast distinguishes the explicit short
+L2 interface from this tested skip route. It changes routing, goal source,
+and solve opportunities together.
+Against the closer waypoint control, the difference is +6.67 pp with 26 rescues
+and 16 losses; its interval crosses zero. Checkpoint differences are +10, +16,
+and $-6$ pp. The waypoint's 43/50 successes on checkpoint 44 exceed refreshed
+SHSE's 40/50, leaving the incremental value of direct upper-level evaluation
+unresolved. Every formal alternative episode invokes the replacement; recorded
+routing and waypoint calls total 2,043 and 1,813.
+
+\paragraph{Horizon/projection configuration.}
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\caption{Factorial design. Short combines one-step L2 search and dense
+projection; long uses two steps and ordinary projection. Horizon, projection,
+and optimization dimension change together.}
+
+\input{tables/factorial.tex}
+\end{table}
+Short exceeds long by +9.33 pp on average, 99.5\% interval $[+0.33,+19.67]$
+(Table~5). This comparison supports the short/dense
+configuration: its horizon, projection, and search dimension vary jointly.
+The +9.33 pp contrast averages short--long differences across both target
+policies; its reference is the long configuration.
+Long/refreshed reruns an isolated branch; its difference from native planning
+is $-2.00$ pp with interval $[-16.00,+11.33]$.
+
+\paragraph{Persistent versus refreshed targets.}
+The persistence main effect is $-2.67$ pp with interval $[-11.33,+6.00]$;
+the interaction is +6.67 pp, $[-8.67,+22.67]$. Persistence has no established
+positive main effect. The variants differ by one aggregate success but disagree
+on 29 model--task outcomes (14 rescues and 15 losses for refresh).
+
+\paragraph{Residual-based target release.}
+At a midpoint, a residual rule compares observed L2 tracking error
+$e=\operatorname{mean}(z_1-\hat z)^2$ with predicted movement
+$m=\operatorname{mean}(\hat z-z_0)^2$. Repeated release selects native actions
+when $e>m$, otherwise persistent SHSE. Single release allows this decision
+only at the first opportunity; progress-gated release additionally requires
+no improvement toward the old L3 target. Accepting or rejecting that opportunity
+exhausts the allowance; no thresholds are fitted to the outcomes.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\caption{Target-release controls using the same short-solve infrastructure.
+Differences are relative to persistent SHSE.}
+
+\input{tables/feedback.tex}
+\end{table}
+None exceeds persistent SHSE in aggregate (Table~6). Repeated
+release's $-4.67$ pp difference has a 98.333\% interval $[-13.33,+3.33]$;
+single and progress-gated release have 99.5\% intervals $[-16.00,+2.67]$ and
+$[-11.33,+2.67]$. Other feedback rules remain possible.
+
+\subsection{Execution behavior and recorded computation}
+\paragraph{A successful rescue.}
+
+Figure~2 illustrates one of the 19 matched rescues.
+Saved-event audits confirm that both SHSE variants select the short branch
+and differ from native actions in all 150 episodes per environment. Mean
+selected calls per episode are 11.29/11.19 in AntMaze, 7.84/7.67 in FourRoom,
+and 3.00/2.99 in Push-T (persistent/refreshed). Push-T's small net difference
+combines 12 rescues with 11 losses for persistence, and 13 with 14 for refresh.
+The source index includes the full paired counts, recorded success-time
+curves, and per-level computation ledger.
+
+At the original target deadline, persistent SHSE has lower latent error in
+16 of 19 rescues and 10 of 12 losses. A separate audited loss case has error
+0.0056 versus native's 0.1378 despite failing the task. Accurate local target
+tracking alone therefore cannot select useful guidance.
+
+\paragraph{Recorded computation.}
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\caption{Mean AntMaze worker time per episode. Every row computes both branches;
+the native-policy row discards the persistent alternative. Total includes setup
+and overhead. These are concurrent-wrapper timings, not deployment latencies.}
+
+\input{tables/recorded_cost.tex}
+\end{table}
+Episode times are similar (Table~7). Candidate counts match,
+but iterations, dimensions, and FLOPs can differ. Removing discarded solves
+can affect later planner state, so subtracting branch time is not standalone
+latency. Transfer's alternative branch is about 18\% of logged native time.
+Deployment timing requires a separate implementation check.
+
+\section{Local intervention protocols and statistical results}
+
+RQ3 asks whether the local value of planning horizon depends on subsequent
+execution. The full-task factorial changes horizon, projection, and search
+dimension along diverging trajectories. Here we compare short and long solves
+from common states with dense projection in both arms, then intervene on the
+continuation. This tests continuation from matched source states.
+
+\subsection{Same-state branch design}
+All 50 AntMaze tasks and checkpoints 42/43/44 contribute the first eligible
+early state and the first eligible state at or after step 100 from historical
+native trajectories: 300 states nested in 150 model--task pairs. Eligibility
+requires $t=10\pmod{20}$, a generated target chain, an unfinished task, and
+at least twenty remaining steps. Identities and source hashes are frozen before
+branch outcomes. Late states are sampled from native trajectories that have
+not yet succeeded. The resulting panel compares execution choices within
+matched source states.
+
+One- and two-step L2 solves share the L3 target, dense projection, and first
+candidate-segment initialization. The native L1 solver executes ten physical
+steps. Three branches compare twenty-step consequences:
+\begin{itemize}
+\item \textbf{H1R:} execute the one-step plan's first segment, then use native
+refresh for the next ten steps.
+\item \textbf{H2R:} execute the two-step plan's first segment, then use the
+same refresh rule from its actual successor state.
+\item \textbf{H2T:} share H2R's entire first segment, then give L1 the original
+second predicted state and macro-action, solving from the real observation.
+\end{itemize}
+H2R/H2T share a physical prefix and branch only at its endpoint. Their contrast
+tests a continuation package, not primitive-action replay. H1R/H2R share a
+subsequent rule but can reach different states and regenerated targets.
+An additional-computation arm, H2+, resumes H2's parameters and AdamW state
+for 90 actual extra updates with stagnation stopping disabled, then refreshes.
+It uses 60 matched states from ten tasks selected by sorting SHA256 hashes
+of task IDs, independently of outcomes. The panel has 960 branch outcomes.
+
+\subsection{Endpoint, inference, and results}
+We measure traversable progress in maze cells:
+\begin{equation}
+ P_{20}=d(x_0,g_{\rm task})-d(x_{20},g_{\rm task}).
+\end{equation}
+The distance connects continuous endpoints to a four-neighbor maze-center
+graph with collision checks; it approximates traversable distance rather than
+exact continuous geodesics. Success is absorbing with zero remaining distance.
+Physical coordinates enter this offline endpoint only, not the latent planner
+objective. Twenty-step progress does not replace full-task success.
+
+
+Within each task, we average paired differences over its two states and three
+fixed checkpoints, then weight tasks equally. We bootstrap 10,000 task samples
+with seed 20261124. H1R$-$H2R and H2T$-$H2R use a two-comparison Bonferroni
+family (97.5\% intervals); other comparisons are descriptive at 95\%.
+A prespecified practical screen is 0.25 cells, not a deployment-benefit threshold.
+All 300 states and 50 task clusters complete without missing outcomes.
+
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Mean twenty-step progress (maze cells), with all three branches from
+the same 300 source states. Checkpoints share the 50 task identities.}
+
+\input{tables/continuation_means.tex}
+\end{table}
+Under common refresh, H1R exceeds H2R by 0.02983 cells, 97.5\% interval
+$[0.00729,0.05250]$. Retaining original continuation improves H2R by 0.03609
+cells, $[0.01379,0.06021]$. Both effects have positive checkpoint means
+(Table~8), but their upper bounds remain below the
+0.25-cell screen: these are small average local effects. H2T$-$H1R is 0.00626
+cells, descriptive interval $[-0.01272,0.02606]$, leaving their ordering open.
+H1R$-$H2R is positive in 169 states, negative in 129, and tied in two;
+H2T$-$H2R is positive in 186 and negative in 114.
+
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Additional optimization on the matched ten-task subset. All means
+use the same 60 states; they must not be compared with full-panel H2R means.}
+
+\input{tables/continuation_subset.tex}
+\end{table}
+H2+ changes progress by $-0.00374$ cells relative to matched H2R,
+95\% interval $[-0.03229,0.03209]$ (Table~9). Thus the
+extra updates show no clear average gain on this subset. Model-scored
+first-segment advantage and predicted later cost reduction have descriptive
+task-mean correlations of 0.127 and $-0.018$ with H1R$-$H2R, respectively.
+
+\input{tables/distance_sensitivity_text.tex}
+
+Preserving planned continuation improves the local outcome. Horizon comparisons
+depend on subsequent execution; these native-source, twenty-step effects are
+distinct from persistent SHSE's full-task results.
+
+\section{Discussion and Limitations}
+\paragraph{Execution interface and continuation.}
+The short/dense interface retains upper-level guidance during intermediate
+execution. Shared-prefix interventions identify a local benefit of planned
+continuation. Target objectives and schedules remain open: the waypoint
+increment is uncertain and persistence has no established positive main effect.
+The continuation intervention changes both target and macro-action; its small
+local effects do not uniquely explain the full-task difference.
+
+\paragraph{Evaluation scope and implementation.}
+The method-versus-native intervals include zero; AntMaze design and evaluation
+share the task panel. Late mechanism states condition on native survival.
+Push-T retains its source-episode clustering and stronger L2 reference with
+different weights and depth. Success-time curves describe recorded episodes,
+without rerunning shorter budgets.
+
+Checks cover native-trajectory agreement, state/input restoration, paired
+initialization, shared prefixes, target transmission, and extra updates.
+For the E046 continuation panel only, formal execution uses 17,693 primitive
+environment steps, including 1,500 initialization steps; engineering checks
+use another 1,241. Shared H2 prefixes are counted once. These counts refer to
+control steps, rather than internal integration substeps. Timings include
+discarded branches and concurrent-worker overhead. The accompanying source
+index maps methods, frozen protocols, results, and analysis scripts.
+\end{document}

@@ -1,0 +1,9 @@
+{
+  "formal_episodes": 600,
+  "formal_steps": 90000,
+  "engineering_max_steps": 6000,
+  "workers_per_gpu": 8,
+  "storage_max_bytes": 171798691840,
+  "free_reserve_bytes": 137438953472,
+  "automatic_next_stage": false
+}

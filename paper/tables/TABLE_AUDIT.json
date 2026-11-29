@@ -1,0 +1,131 @@
+{
+  "checked_at": "2026-11-29T11:40:39.180110+08:00",
+  "source": "/data/wgh/hjepa-history/runtime/repo/papers/shse/data/e041_results.csv",
+  "source_sha256": "1184e363f7d628fa670b58372725f12cabb5eb17a49a92bf093cc1834b6574d4",
+  "rows": 1500,
+  "unique_model_task_arm_identities": 1500,
+  "totals": {
+    "B": 111,
+    "FIXED": 118,
+    "N1": 117,
+    "N2": 108,
+    "O2": 99,
+    "FEEDBACK": 111,
+    "R1": 109,
+    "P1": 112,
+    "A1": 50,
+    "A2": 107
+  },
+  "short_implementation_effect_pp": 9.333333333333334,
+  "scope": "Published counts and identity audit only; intervals inherited from cited final audits, not recomputed.",
+  "unique_new_formal_episodes": 2550,
+  "antmaze_unique_formal_episodes": 1500,
+  "rows_scope": "The rows and method totals above describe AntMaze; all-environment counts are below.",
+  "e040_reused_rows_in_e041_table": 450,
+  "e041_snapshot_rows": 1200,
+  "e042_snapshot_rows": 750,
+  "e042_new_rows": 300,
+  "e042_reused_rows_deduplicated": 450,
+  "additional_source_sha256": {
+    "e042_results.csv": "d28cd674323480a47e3c70b4d8cae8acbc291cff05c757421274300fff427cbe",
+    "e042_results.json": "dec0345c585aa6d8f23e08e915c91365d20032fdce8be1dd6fdfa2102e8f947c",
+    "e042_audit.json": "d2a1dae83a48f34d9430616918c553e52cbf354d344847bdbc948dc04288aca8",
+    "e043_results.csv": "baa8d5ac38f4bd8b24a5c752f73431fc70ac930df6190594c60f77004ddbe3d2",
+    "e043_results.json": "239d159f385c5c3bcd028b0528ec8ba3c0ce24ec1cdf3744ebc1f7c2be8df88c",
+    "e044_results.json": "8243b1c4f56305d489cbdca8f00b24c66fdb854dffc25dd88f3ebb518df307fb",
+    "e045_results.csv": "2ccbbbaf50ea08a089b453053c4577696d816b4ca474f00aab269662a7974163",
+    "e045_results.json": "34a622f95b72035bd461f7f335088a18962cac3cdd320ea333ed3a71d8f7c571",
+    "e045_audit.json": "a87d985f20eed7b54b35cade15d6a3965f687eda4d8c55bd186c88cd074de5aa",
+    "e045_design.md": "fe8f57b266299e37d9a3a05af8333bf10b82be17d69cdaf64279aec9f9c715e2",
+    "e045_task_provenance.json": "1a4c90d1750cd47c473f6cb05c14fcea606346d454765c6126a36dd3732c633b",
+    "e046_results.csv": "e91eabda7205bcea2dd9cc8718ec519e79bf602f38d4cce1fcb9a1a29c16ae3e",
+    "e046_results.json": "97009fa59934f6e828eeca087cb92222bcebbecb3d3dbdd51ded52d1438fdf4f",
+    "e046_audit.json": "3f7e63fc1ae0dd37f2945971ab0afc900fcc8a8c6d578d7adc6f8f2397b93b50",
+    "e046_design.md": "f98f72a8af957b35bdcab5d300f386919b69d594c13ea1912f3944fcb3c2f2fe",
+    "e046_config.json": "f85cd9b4ae0f9a18ba6114614e22c6b5bdcc4478cf36c2f56c918d7f3a5531f9",
+    "e046_final_review.md": "0c1489119fa73bef64fe0b347faf6fc47c01e954c21d9a5b5d31dacd4aee2353"
+  },
+  "independent_clustering_unit": "50 tasks; three fixed model checkpoints nested within each task",
+  "cross_environment_baseline_rows": 450,
+  "cross_environment_new_shse_rows": 600,
+  "all_environments_unique_main_outcomes": 2550,
+  "cross_environment_counts": {
+    "fourroom_l3": {
+      "B": {
+        "42": 45,
+        "43": 47,
+        "44": 45
+      },
+      "FIXED": {
+        "42": 47,
+        "43": 48,
+        "44": 48
+      },
+      "N1": {
+        "42": 49,
+        "43": 47,
+        "44": 49
+      }
+    },
+    "pusht_l3": {
+      "B": {
+        "42": 7,
+        "43": 4,
+        "44": 5
+      },
+      "FIXED": {
+        "42": 8,
+        "43": 2,
+        "44": 7
+      },
+      "N1": {
+        "42": 8,
+        "43": 4,
+        "44": 3
+      }
+    },
+    "pusht_l2": {
+      "B": {
+        "42": 19,
+        "43": 24,
+        "44": 18
+      }
+    }
+  },
+  "main_table_success_counts": {
+    "B": [
+      111,
+      137,
+      16
+    ],
+    "FIXED": [
+      118,
+      143,
+      17
+    ],
+    "N1": [
+      117,
+      145,
+      15
+    ]
+  },
+  "main_table_delta_pp_from_counts": {
+    "FIXED": [
+      4.666666666666667,
+      4.0,
+      0.6666666666666666
+    ],
+    "N1": [
+      4.0,
+      5.333333333333333,
+      -0.6666666666666666
+    ]
+  },
+  "cross_environment_intervals": "Four frozen comparisons; audited source-cluster ratio bootstrap, 50 FourRoom task clusters or21 Push-T source episodes; three fixed models nested.",
+  "separate_native_protocol_sensitivity_outcomes": 450,
+  "native_protocol_sensitivity_successes": {
+    "fourroom_l3": 137,
+    "pusht_l3": 14,
+    "pusht_l2": 56
+  }
+}

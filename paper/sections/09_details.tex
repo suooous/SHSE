@@ -1,0 +1,218 @@
+\section{Supplementary Full-Task Estimates and Diagnostics}
+\label{app:estimates}
+This appendix retains the detailed estimates and auxiliary analyses summarized
+in the main text. Evaluation settings and interval families are specified in
+Appendices~\ref{app:protocol} and~\ref{app:cross}.
+
+\subsection{Additional protocol accounting}
+We evaluate all 50 official AntMaze medium-stitch tasks with three frozen
+checkpoints and a 350-physical-step endpoint. Methods share initialized task
+snapshots, model normalization, solver settings, and paired planner seeds.
+Each method has 150 model--task evaluations, clustered by task. We report paired
+task-cluster intervals under the original comparison families: 98.333\%
+intervals for the first-stage three comparisons and 99.5\% intervals for the
+second-stage ten comparisons. A third stage tests two interface alternatives
+with prespecified 98.75\% intervals.
+FourRoom and Push-T use their own public L3 checkpoints, normalizers, and all
+50 official tasks, with 210- and 90-physical-step budgets. Their four paired
+SHSE--native comparisons use a separate prespecified family of 98.75\% cluster
+intervals: 50 task clusters in FourRoom and 21 source-episode clusters in Push-T,
+retaining all windows and model outcomes. Appendix~\ref{app:cross} documents
+the deterministic local protocol, its differences from the public native entry
+point, and model-wise counts. These benchmarks do not provide independent
+confirmation on new task sets.
+
+All full-task arms retain failures as well as successes. Rescue and loss count
+opposite outcome changes on the same task and checkpoint, so their difference
+equals the net change in success count. Reused reference outcomes are counted
+once. The main evaluation contains 1,500 AntMaze outcomes and 1,050 FourRoom /
+Push-T outcomes, for 2,550 distinct full-task evaluations. A separate 450-outcome
+native-entry sensitivity check is reported without pooling its baseline into
+the method comparisons. The 960 local continuation branches are a third
+evidence unit and do not increase the full-task sample size.
+
+\subsection{AntMaze method comparisons}
+On AntMaze, persistent SHSE reaches 78.67\% success, compared with 74.00\% for native H-JEPA.
+It recovers 19 native failures and loses 12 native successes, yielding a paired
+improvement of +4.67 percentage points (pp), with a 98.333\% interval of
+$[-3.33,+13.33]$ pp. All three checkpoints have positive point estimates, while
+the interval leaves overall superiority unresolved. Refreshed SHSE reaches
+78.00\%; its +4.00 pp comparison with the native planner has a 99.5\% interval
+of $[-8.67,+16.67]$ pp.
+
+We measure improvement against the paired local native evaluation. The
+73.3\% mean success reported for three-level AntMaze in the H-JEPA
+paper~\cite{hjepa} is an external reference, not that paired baseline. Persistent
+and refreshed SHSE are fixed variants; we do not select between them by task
+or checkpoint.
+
+\subsection{FourRoom and Push-T paired estimates}
+Persistent SHSE succeeds on 143/150 FourRoom evaluations, versus 137/150 for
+the native planner: seven rescues and one loss, a +4.00 pp difference with
+98.75\% interval $[0.00,+8.67]$. Refreshed SHSE reaches 145/150, with ten rescues
+and two losses: +5.33 pp, interval $[0.00,+10.67]$. Persistent gains are positive
+on all three checkpoints; refreshed gains are positive on two and zero on one.
+Both intervals include zero. The high native success rate also leaves limited
+headroom; neither variant establishes reliable overall superiority.
+
+Push-T shows little net change: persistent SHSE reaches 17/150 versus native
+L3's 16/150, with 12 rescues and 11 losses (+0.67 pp, $[-10.06,+9.26]$).
+Refreshed SHSE reaches 15/150, with 13 rescues and 14 losses
+($-0.67$ pp, $[-9.72,+6.38]$). Checkpoint directions vary. Both remain far below
+H-JEPA's native two-level configuration at 61/150 (40.67\%), which is stronger
+than L3 in the original paper as well~\cite{hjepa}. This is a different
+checkpoint architecture and a reference rather than a pure interface control.
+Thus the transfer results show positive navigation estimates, but do not
+establish a general manipulation benefit or a need to preserve old subgoals.
+
+\subsection{Factorial estimates and target-management differences}
+Table~\ref{tab:factorial} varies target management and the horizon/projection
+configuration separately. The average short-minus-long difference is +9.33 pp.
+Its prespecified 99.5\% task-cluster interval is $[+0.33,+19.67]$ pp.
+The average persistence effect is
+$-2.67$ pp, with interval $[-11.33,+6.00]$ pp; the interaction is +6.67 pp, with
+interval $[-8.67,+22.67]$ pp. The short-horizon/dense-projection configuration performs better than its
+matched two-step/ordinary-projection counterpart on average. The results do not establish that target
+persistence is necessary.
+
+The long/refreshed alternative reruns a solve in a separate branch and is not
+identical to the native planner. Its difference from native H-JEPA is $-2.00$
+pp, with interval $[-16.00,+11.33]$ pp. Persistent and refreshed SHSE differ by
+only one aggregate success, yet have 29 discordant model--task outcomes:
+refreshed SHSE rescues 14 and loses 15 relative to the persistent version.
+Their similar totals establish neither behavioral nor statistical equivalence.
+
+Dense projection and shorter optimization remain coupled in this factorial
+study. We next compare two interface replacements to examine the execution
+path more closely, without treating the factor as a pure horizon intervention.
+
+\subsection{Interface estimates and checkpoint-specific behavior}
+Refreshed SHSE exceeds native horizon-one routing by +44.67 pp
+(Table~\ref{tab:interface}), with interval $[+30.67,+58.00]$ pp, 76 rescues,
+and nine losses. All three checkpoints favor SHSE. The replacement changes
+goal routing, planning level, and solve opportunities together. The difference
+therefore applies to this interface comparison; it cannot isolate a horizon or
+projection effect, or support a conclusion about routing policies in general.
+
+Against the local waypoint, refreshed SHSE has a +6.67 pp point difference,
+with interval $[-6.67,+20.00]$ pp, 26 rescues, and 16 losses. Checkpoint-wise
+differences are +10, +16, and $-6$ pp. On checkpoint 44, the waypoint reaches
+43/50 successes, compared with 40/50 for refreshed SHSE and 37/50 for persistent
+SHSE. This counterexample and the interval crossing zero leave the incremental
+value of direct upper-level evaluation unresolved. Neither its necessity nor
+equivalence to the local objective is established. Complete counts and
+implementation details are in Appendix~\ref{app:protocol}.
+
+\subsection{Case interpretation and latent tracking audit}
+In Figure~\ref{fig:cases}, SHSE and the native planner start from the same
+condition and share a native prefix, yet reach opposite outcomes in the two
+cases. These post-hoc examples illustrate behavior; they neither estimate
+overall efficacy nor prove that one early decision determines the final outcome.
+
+An earlier audit compared error to the shared old latent target at its original
+deadline. Persistent SHSE had lower error in 16 of 19 rescues and in 10 of 12
+losses. In the displayed loss case, its error is approximately 0.0056, versus
+0.1378 for the native branch, despite opposite final task outcomes. Lower local
+target-tracking error alone is therefore insufficient for choosing a target.
+
+Residual-based release and its single-release variants do not exceed persistent
+SHSE in aggregate success, although some checkpoint-specific comparisons are
+positive. Appendix~\ref{app:feedback} gives the full results and uncertainty
+for these release rules.
+
+\subsection{Additional computation accounting}
+Recorded episode times are similar (Table~\ref{tab:cost}). Every row includes
+both the native hierarchy and an alternative branch, with computations along
+that policy's own trajectory. Candidate counts match where applicable;
+horizon dimensions and actual iterations can differ. Subtracting discarded
+branch times does not measure standalone latency, because removing the solves
+may change later planner state. Speedup and equal-FLOP comparisons require
+separate validation. In FourRoom and Push-T, the additional branch accounts
+for approximately 18\% of logged native-branch time; concurrent-worker timing
+also limits its interpretation as deployment overhead.
+
+The two plotted cases use checkpoint 42, tasks 8 and 26. Each is the first
+ordered model--task pair in its audited rescue/loss stratum; selection does not
+depend on visual quality or effect magnitude. Coordinates are used only for
+offline display, and Euclidean distance is not the planner cost or maze
+geodesic distance.
+
+\FloatBarrier
+\section{Supplementary Continuation Results}
+\label{app:continuationdetails}
+\suppressfloats[t]
+The following tables and diagnostics use the same frozen same-state panel as
+Section~\ref{sec:continuation}. Additional computation and model-cost summaries
+are reported separately from the prespecified primary comparisons.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Same-state AntMaze panel. Mean twenty-step progress is in maze cells;
+larger is better. Checkpoints share the 50 task identities. H2+ is restricted
+to a prespecified subset and is reported separately in the paired contrasts.}
+\label{tab:mechanismmeans}
+\input{tables/continuation_means.tex}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Paired local-progress contrasts. The first two rows are prespecified
+primary comparisons with 97.5\% intervals. The last two are descriptive with
+95\% intervals; H2T minus H1R is post hoc. State counts are paired observations,
+not independent tasks.}
+\label{tab:mechanismcontrasts}
+\input{tables/continuation_contrasts.tex}
+\end{table}
+
+\subsection{Additional-computation control}
+An additional computation control, H2+, continues the original two-step
+optimization for 90 actual AdamW updates from its saved parameters and optimizer
+state, then executes with refresh. It is evaluated on a prespecified
+hash-selected subset of ten tasks, comprising 60 states. Together, the three
+main branches and this subset yield 960 local branch outcomes. Shared prefixes
+are executed once and counted once in the interaction budget.
+
+\subsection{Detailed local effects}
+Under common refresh, H1R exceeds H2R by 0.02983 maze cells, with a 97.5\%
+interval of [0.00729,0.05250]. At ten steps the auxiliary difference is 0.02116
+cells (95\% interval [0.00582,0.03645]). The advantage therefore persists
+through the second segment under this refresh policy. All three checkpoint
+means favor H1R over H2R (Table~\ref{tab:mechanismmeans}).
+
+Retaining the original continuation improves progress over H2R by 0.03609
+cells (97.5\% interval [0.01379,0.06021]). Again all three checkpoint
+directions are positive. A post-hoc H2T minus H1R comparison is 0.00626 cells
+(95\% interval [$-0.01272$,0.02606]), leaving their ordering unresolved.
+Consequently, the evidence supports continuation-dependent value in the
+tested two-step plans. It weakens an explanation in which their second segment
+is generally useless. The continuation intervention changes both the requested
+target and its associated macro-action; it does not isolate target persistence
+as the unique mechanism.
+
+
+
+Both primary intervals exclude zero, but their upper bounds remain below the
+prespecified 0.25-cell screen. The panel therefore supports small average
+local effects. It neither establishes nor rules out an important cumulative
+effect in full-task control. At the state level, H1R minus H2R is positive in
+169 states, negative in 129, and tied in two; H2T minus H2R is positive in 186
+and negative in 114. These reversals leave room for conditional behavior, but
+do not by themselves supply a rule that can identify the better branch before
+execution.
+
+\subsection{Computation and execution-time information}
+On the matched 60-state subset, H2+ minus H2R is $-0.00374$ cells, with a 95\%
+interval of [$-0.03229$,0.03209]. Additional optimization does not show an
+average repair in this control. The subset's H2+ mean cannot be compared with
+the full 300-state H2R mean, and the result does not certify global convergence.
+
+The saved searches also expose two execution-time model quantities: the
+one-step cost difference between the first segments of the two plans, and the
+two-step plan's predicted cost reduction from its first to second segment.
+Their task-mean correlations with H1R minus H2R are 0.127 and $-0.018$,
+respectively. These are descriptive associations. No task-isolated selector,
+incremental prediction result, or full-task adaptive policy is validated.
+Appendix~\ref{app:mechanism} gives their definitions and the restoration,
+source-selection, and inference details.

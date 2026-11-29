@@ -1,0 +1,562 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 2504,
+   "blob_id": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+  },
+  "README.md": {
+   "size": 7748,
+   "blob_id": "7274fc5505c586e051f0baf021b9744e99e91d8e"
+  },
+  "SHA256SUMS": {
+   "size": 877,
+   "blob_id": "89d78bfec270da9d94554a6ab3e9bb51b694e38d"
+  },
+  "droid/SHA256SUMS": {
+   "size": 5760,
+   "blob_id": "b52f8cc7f9127bf48405dd9b4b0e52b0b40ac445"
+  },
+  "droid/droid_256p/shard-00000.tar": {
+   "size": 1510246400,
+   "blob_id": "3e82acb5e91dd33bb34ee58eb8658dc88b941375",
+   "lfs_sha256": "c7f87960e476d9fbf104c6a7c09d7a2875b8373ae4a0dfe8bbd91f14c2adbc2d",
+   "lfs_size": 1510246400,
+   "xet_hash": "9f81686fc767b60c3a0435fa6d43c6acd97dd68c0e597be4e76ebb2f09835136"
+  },
+  "droid/droid_256p/shard-00001.tar": {
+   "size": 1510543360,
+   "blob_id": "2bba3131414b41f715ef3c7e7668458b1e8f86cb",
+   "lfs_sha256": "3ee15725e364fc8b4d243a3f224a14450b8c3e1e1dc4f588ca52f356dddcd058",
+   "lfs_size": 1510543360,
+   "xet_hash": "1f8be11738f4ec21ef09e0e46f57ebbf74eb4c765f4ce1111d0c4c9fc6185540"
+  },
+  "droid/droid_256p/shard-00002.tar": {
+   "size": 1505361920,
+   "blob_id": "5b5e608a6fa5259254281cb47f915e802f9d207f",
+   "lfs_sha256": "93f3c44d19ea5a00e6b4a62ad63318ed453901de0e7f8630b67b12ab77da4b64",
+   "lfs_size": 1505361920,
+   "xet_hash": "c4c091c21ddb45abf01ff05f39f3e5206a9693f8efc728121675e63ba75bf0b7"
+  },
+  "droid/droid_256p/shard-00003.tar": {
+   "size": 1509928960,
+   "blob_id": "697ca03e6189bd5e8a009e840ade68fb7b1b249c",
+   "lfs_sha256": "7dfacecd953371e5ae3e2c539784d0a84ecb7fcbac0ccb1a3e0752ea1def0964",
+   "lfs_size": 1509928960,
+   "xet_hash": "711cba0935dd72e9342b54f783f5f0ee892497abd19725861c4e6894d8fa87a4"
+  },
+  "droid/droid_256p/shard-00004.tar": {
+   "size": 1497968640,
+   "blob_id": "cc3404b6878a9370cbc032d5e9886da31859db9b",
+   "lfs_sha256": "b14886f174202ea43a1cb10cbebe0a23ed634e57ffec697cb93ee0ce4dcf49d4",
+   "lfs_size": 1497968640,
+   "xet_hash": "ea0281032ba65d1b4d975174a339fc685c2ec7b999664733edda518adc87d62c"
+  },
+  "droid/droid_256p/shard-00005.tar": {
+   "size": 1503508480,
+   "blob_id": "c9673da62adeb1e1edaf5a48b71961f236abf483",
+   "lfs_sha256": "1c72660435f2324e25f64ca1d6f5b429b27ad526f3e232dafadcf4ec00422b06",
+   "lfs_size": 1503508480,
+   "xet_hash": "e3b822dbcbc6c613bfb51d9bfd9d75d851810d339d5f1caa005f7112f412cd86"
+  },
+  "droid/droid_256p/shard-00006.tar": {
+   "size": 1504194560,
+   "blob_id": "ca5c6cf6af4442da8d38f1bc00cb78aa6f7c39cb",
+   "lfs_sha256": "fe3fef0b9cfd27bffe4d473f4aa02d9d93431e4371aa96ad7c3711db523c2316",
+   "lfs_size": 1504194560,
+   "xet_hash": "5161fb36cfc6772945ce72039a81e34eac997434c9afc188ac0890d7a520e7f1"
+  },
+  "droid/droid_256p/shard-00007.tar": {
+   "size": 1503180800,
+   "blob_id": "6fc81c0a52a8637c67a360fbd20755610bc5d176",
+   "lfs_sha256": "fdd4b56c3bc3554cd4a33f6ec01a92a08cf9f886aeec87cc903d81551d1b903f",
+   "lfs_size": 1503180800,
+   "xet_hash": "025f105334ef3e0c716b2cb08f4b8b8ea2fef9c826487f26139ca1e53dde8b51"
+  },
+  "droid/droid_256p/shard-00008.tar": {
+   "size": 1507440640,
+   "blob_id": "5357a6ea0763451d5915300818616d4b5ce2a37a",
+   "lfs_sha256": "7c8f270f3b95bfb11b5578fbd7c2e066da9fba8a34669d8988fcf0067f425c12",
+   "lfs_size": 1507440640,
+   "xet_hash": "a319a581894b4c8abe8aaf0c17c85dc385585f208fdbc82db67d4819e804e84f"
+  },
+  "droid/droid_256p/shard-00009.tar": {
+   "size": 1507092480,
+   "blob_id": "393a0ad6404aca61d7566d59aa0dcc19448b0d66",
+   "lfs_sha256": "7e43fb1f761c85f52c7f2934dd81d8a01ef92b70d65c5bfe3aa74bc13d4a4e9c",
+   "lfs_size": 1507092480,
+   "xet_hash": "da064db891acdb0dff6e1b51f0a500a0dad974174b00c1ffc83d643c3cd93027"
+  },
+  "droid/droid_256p/shard-00010.tar": {
+   "size": 1516718080,
+   "blob_id": "a1f84fb09405b5b4134669a1bad9117d10c5efcf",
+   "lfs_sha256": "c4667483329eac0167506688d9c280020477325737994e3f716b802e4f81088a",
+   "lfs_size": 1516718080,
+   "xet_hash": "4bf4649d11ede133169f1648696cc41c838124fdde76ea085588a152f0368024"
+  },
+  "droid/droid_256p/shard-00011.tar": {
+   "size": 1516943360,
+   "blob_id": "10311b9bd5daddfd37579391f19b9021a5b5779c",
+   "lfs_sha256": "9aa5f446a1322509cacd7bc747a7a542eddc0a4a70bc6d73ae9e87e2ced49fcd",
+   "lfs_size": 1516943360,
+   "xet_hash": "7f3a8bd60ffc0f84a5ce7486029a4d3a07c85ce9782a15ea33faea63c1e48130"
+  },
+  "droid/droid_256p/shard-00012.tar": {
+   "size": 1512140800,
+   "blob_id": "9c6adbcec304080da6c4226728a2dc5a594421dc",
+   "lfs_sha256": "99b09a7452080d839397161f210ee8fe9f3c0588bacf0670adb653b522f8cc6a",
+   "lfs_size": 1512140800,
+   "xet_hash": "dfb780c88ee9bfd21ca696d324808a0a8f0edc9fcd7d43e3ef183b1e79399201"
+  },
+  "droid/droid_256p/shard-00013.tar": {
+   "size": 1508485120,
+   "blob_id": "acc7080ca087a3c843db62d36e859f6a8bf60d48",
+   "lfs_sha256": "2d64a2933621c88928111d9d850755d2e2b6f83bfd747d11e978e9a5ca005252",
+   "lfs_size": 1508485120,
+   "xet_hash": "e37deb6009a20a80853c05c51cd5367ac74a5eb09ada92615dd5ac94b535df76"
+  },
+  "droid/droid_256p/shard-00014.tar": {
+   "size": 1508730880,
+   "blob_id": "1c39a0a0a986f4320b20164d11470c3b411cf557",
+   "lfs_sha256": "5b7be226fbd030387e73676c680d3bfced3ea413de2d7a27e73d8aa567fe3258",
+   "lfs_size": 1508730880,
+   "xet_hash": "a1e51534841831161bd14d42de83136af1a1fabac76d25720fdc9ed7b53f6b36"
+  },
+  "droid/droid_256p/shard-00015.tar": {
+   "size": 1509632000,
+   "blob_id": "7eba8bfd8140201846de9425d572cd8d98cb05ad",
+   "lfs_sha256": "0aa84ce981d3663e942b5ff3751c3bff14b1344e095921579d5112383b4376bb",
+   "lfs_size": 1509632000,
+   "xet_hash": "21d3bdf1700769a4b9326998a786cfbe446ad40ffd692c55b5701e516edbe498"
+  },
+  "droid/droid_256p/shard-00016.tar": {
+   "size": 1509160960,
+   "blob_id": "d96fddbeec205c0a47490e235abf30e047fe7e12",
+   "lfs_sha256": "6b334a95f3c411f7d38fc9b574f48d00b4381fbc752e2270f95ba9635df3d68e",
+   "lfs_size": 1509160960,
+   "xet_hash": "d06ac02d4897a28e836a514c0fa1610e4ab1216e6231f10bfb5a5e11b3890ee3"
+  },
+  "droid/droid_256p/shard-00017.tar": {
+   "size": 1506304000,
+   "blob_id": "f032d2e09d03342d217fa39277f0fc18ac33dc0a",
+   "lfs_sha256": "6cc0f254fd23bfa383255636e3c0afaf7967aa7321ef04b7fb61c1c8152a5005",
+   "lfs_size": 1506304000,
+   "xet_hash": "546d449c511628f7c8ebbe93dc28fbc674e5bf143136919a666a162153979f1f"
+  },
+  "droid/droid_256p/shard-00018.tar": {
+   "size": 1505802240,
+   "blob_id": "1343275b1faa4897e96777b922d5ebf56e6a85b0",
+   "lfs_sha256": "85b6bc47ef1b3363eff5bb76e948b6e2f3f2c483a97fb3b51b86b6766b1b827b",
+   "lfs_size": 1505802240,
+   "xet_hash": "b80701a128231232ec9bee349c68ec9ab43632268ccb96d53e226b9853b5e5e0"
+  },
+  "droid/droid_256p/shard-00019.tar": {
+   "size": 1494138880,
+   "blob_id": "4a6c6ba931d8561a4bf874a54e887f0186be71f8",
+   "lfs_sha256": "d0f1c75fce261009f80979b1f9a812c4e975b13bd30cd7f30c6ab09ddbd2bc91",
+   "lfs_size": 1494138880,
+   "xet_hash": "9a517b1015ce3ae10f55474b1e20cc58c08853fa757b3418da9a6b74f6b5a520"
+  },
+  "droid/droid_256p/shard-00020.tar": {
+   "size": 1513318400,
+   "blob_id": "32216773d23a186b333aba8be4eaa400b82a02ff",
+   "lfs_sha256": "7d7fc12471f15fc83a575435acb03d7de2e23f1b6c03fa7abab736bad327087f",
+   "lfs_size": 1513318400,
+   "xet_hash": "f1a5919e24c97d69920b40b2076ec386207a7bbbe439732fc731f2b526c18d35"
+  },
+  "droid/droid_256p/shard-00021.tar": {
+   "size": 1512663040,
+   "blob_id": "b4caac7842207b1b5c5f862304f693110f709894",
+   "lfs_sha256": "a17b268de28114c34051e3913a8c925d2c6f9b9705a8f14e0ac9808fcea09b8b",
+   "lfs_size": 1512663040,
+   "xet_hash": "c76bebbfe19a27ce7cf4c284bab65d929bc4011f1f5e25c75e28500c90fa4847"
+  },
+  "droid/droid_256p/shard-00022.tar": {
+   "size": 1510318080,
+   "blob_id": "e0cecfd45ab195545ab92d31769fb6b6d090c2e8",
+   "lfs_sha256": "724b30be277cde50906dcb6cc210619217f1089137dcf72a4ff2e762a3e8d76f",
+   "lfs_size": 1510318080,
+   "xet_hash": "3a026396a6cd35b55b1cfdd69bd2083d5a6900aa4c5b3cd6d9f3007fa51e5393"
+  },
+  "droid/droid_256p/shard-00023.tar": {
+   "size": 1508526080,
+   "blob_id": "5446301615dad216e4d25c069d4c024e3f09ecc7",
+   "lfs_sha256": "dd9529db78e9f3ed6902511240072a84b20e0e4fad5bec0385905e1b8c325248",
+   "lfs_size": 1508526080,
+   "xet_hash": "a6c2b4ce29e20121b9bf3089b88e2680cb87df2ab2c868dbf968aea569b07631"
+  },
+  "droid/droid_256p/shard-00024.tar": {
+   "size": 1507706880,
+   "blob_id": "af7a1d5abe3a1d3edb71d0f0fd8335d7431eb754",
+   "lfs_sha256": "48854ca2e139225c710f0d545ffb3406d34832b968200407bc1619bc4d7985b8",
+   "lfs_size": 1507706880,
+   "xet_hash": "dab2ef4ba17bbebc9f850ff94029544355713989382d6b7e15c60e4139386162"
+  },
+  "droid/droid_256p/shard-00025.tar": {
+   "size": 1506406400,
+   "blob_id": "a6b04a733d91b5a12f089eb319ebef500aafe9d6",
+   "lfs_sha256": "ac58b4495a5e5713a95eef52d42bd8ae2ccf2730ba3b44dc517a8cb50ffbe6ae",
+   "lfs_size": 1506406400,
+   "xet_hash": "0983d8af43912c975b0a6fc061d618de7ac17c984e5cfcd6b3540762fdc77cbe"
+  },
+  "droid/droid_256p/shard-00026.tar": {
+   "size": 1510031360,
+   "blob_id": "db9fbff58aa9ae7898783e6daaccaf3b7b39a794",
+   "lfs_sha256": "2d1452503198d716f456e383e79762c21a7a4afff260ce678a851eef9c200d06",
+   "lfs_size": 1510031360,
+   "xet_hash": "f98a42479fb156a634372440992da4e719c33ad44ea511a063e610d943d97f02"
+  },
+  "droid/droid_256p/shard-00027.tar": {
+   "size": 1515683840,
+   "blob_id": "9a95a56d53a3cdb467f7179de337fe5d4dd683a2",
+   "lfs_sha256": "4db2e2032de80ece0d03dcf89708838e47dd96791d53cb1e491d9773317b705b",
+   "lfs_size": 1515683840,
+   "xet_hash": "ceffc5dab1ab1f1b3980c2a57354f3d2b936ea8dac57146e3fa42456949b516d"
+  },
+  "droid/droid_256p/shard-00028.tar": {
+   "size": 1513543680,
+   "blob_id": "6c6e782271d071bb0270c7aa1d8bce08fe990044",
+   "lfs_sha256": "f96d74aa5d29b039d6aaf41f07ef3dca297ac964a8e762b6d73970566b92eebe",
+   "lfs_size": 1513543680,
+   "xet_hash": "9be77b9bcd2c10fcbd376c7fad45bb06b82fa92a53eee26d58dd0b05959140c1"
+  },
+  "droid/droid_256p/shard-00029.tar": {
+   "size": 1507850240,
+   "blob_id": "ca702d8c62be7782ce08375920256021916d497f",
+   "lfs_sha256": "4da03bad8720f6bf4d43fe2faa51123c55d11b147c774b737e60f9edd04e6ca6",
+   "lfs_size": 1507850240,
+   "xet_hash": "2173c341ef537b929ccc175b1715da690cd275ba32516ea4daf56eb47ff2a770"
+  },
+  "droid/droid_256p/shard-00030.tar": {
+   "size": 1513512960,
+   "blob_id": "adfc3a6192a5d39516c3063db663e2dadbbbda32",
+   "lfs_sha256": "7b38247c074c42c214c9cfe0fb4118007e3cee97987181c2a60c932ade283a48",
+   "lfs_size": 1513512960,
+   "xet_hash": "917ef5ea6b4e96ac8e0c9ac8e4a858121e9b2bb8879159ae922b01183ab000e7"
+  },
+  "droid/droid_256p/shard-00031.tar": {
+   "size": 1512519680,
+   "blob_id": "3c3d88c366f0d249f86d0d5002389bc4b31a7fdd",
+   "lfs_sha256": "d7275b600d420a78225b9b202b2bc797832cab6acbc3d3e5ce630a4a7f7f5bd9",
+   "lfs_size": 1512519680,
+   "xet_hash": "d9a556db63c5824e6dbf76a1cd72d34f10fa2529f138a6b7f11a6167dccc237a"
+  },
+  "droid/droid_256p/shard-00032.tar": {
+   "size": 1508925440,
+   "blob_id": "9953cbba296a893bb047f1f468ffa2dd789b103a",
+   "lfs_sha256": "0876e95884084f8469e5c342eabf5e7c66cc8c8efb1f47950e9f7fb5e30db481",
+   "lfs_size": 1508925440,
+   "xet_hash": "3f7567d114fbab3e2234b3dba2126149415742f61fd6b9a6f850b443a0cf2f4e"
+  },
+  "droid/droid_256p/shard-00033.tar": {
+   "size": 1512529920,
+   "blob_id": "a8abb3db7437e7a56e7adae69e327739195748ce",
+   "lfs_sha256": "d907a6333261884a908d0fb9bcfbedc44fa274fa5b93c12e5cb2c66a481cc475",
+   "lfs_size": 1512529920,
+   "xet_hash": "551f5d3accef66ed5913f0e7929c87bfd7bcf6032a8d7a21e746fce6863fc816"
+  },
+  "droid/droid_256p/shard-00034.tar": {
+   "size": 1511731200,
+   "blob_id": "6ed1f82cf714280c60e2bf4ef02598dd70e23007",
+   "lfs_sha256": "d74bde01f821a11b2c6ca855251960922b4b3226d6cb5e1e56fb911cb9f8d74b",
+   "lfs_size": 1511731200,
+   "xet_hash": "1361729a7aeb6be87ce0d1c880cdca8f2b3e5e6f0d15784e3a66710efffd13be"
+  },
+  "droid/droid_256p/shard-00035.tar": {
+   "size": 1503283200,
+   "blob_id": "3960cc74062fe02a47c87df0420b7eefe1f30332",
+   "lfs_sha256": "3dcf0137ab5deba6fdb6cb917244600955e9ad0e05a4b641ee6130c7fb092f68",
+   "lfs_size": 1503283200,
+   "xet_hash": "baccc880315bab1fe88a64a404b6116ebac8c0cdfae6cb302ff410cb9a311785"
+  },
+  "droid/droid_256p/shard-00036.tar": {
+   "size": 1504051200,
+   "blob_id": "794b9e92bd6f2e02b1166a5cdd49e6e84aea4b09",
+   "lfs_sha256": "f7465d9e0c768a819decd0dea8cf6f08b0a489120da5b2ac380b3dcd4e0eac1f",
+   "lfs_size": 1504051200,
+   "xet_hash": "e708b807ccbb8b146ae389c6f0f1ec8b20512919f1dd63a882cdf3989ab2b46e"
+  },
+  "droid/droid_256p/shard-00037.tar": {
+   "size": 1508771840,
+   "blob_id": "b7190b22994968034c29951a6ec9283ab4e0c7da",
+   "lfs_sha256": "5a8f129d0338d97715636f3fab659a8370ca9454a6ee9c03e15faabc9c083cc6",
+   "lfs_size": 1508771840,
+   "xet_hash": "37e11022ea4c205e623915add3816dee832f900c5e3d85a9f848c8a1d41f274f"
+  },
+  "droid/droid_256p/shard-00038.tar": {
+   "size": 1513113600,
+   "blob_id": "9e58283c1975571352226837aa9d4b4e205b0c9e",
+   "lfs_sha256": "7b3581d07dc556fa4771a26e304cdc93f4cca63e9e709d75e45112c05c50f92e",
+   "lfs_size": 1513113600,
+   "xet_hash": "a97b77e005531d754e48aa0d58c20ee2dcdae1596beb8b81445786063cad2959"
+  },
+  "droid/droid_256p/shard-00039.tar": {
+   "size": 1507799040,
+   "blob_id": "372f9c04d4ea7dfa3c81b75b0bbeaa341b4f613d",
+   "lfs_sha256": "ca4583b12e427098e497f42b7efcbb4556f5d2be77a18cff792f91714bfa0f7d",
+   "lfs_size": 1507799040,
+   "xet_hash": "774881bbdfb4cc408753acb1d8f633883eb221b8d16a6797f9dbbf14c4e89955"
+  },
+  "droid/droid_256p/shard-00040.tar": {
+   "size": 1506160640,
+   "blob_id": "e8fe156042121f133000c1871bf7eecc93c3b415",
+   "lfs_sha256": "1a2ecfd8b418f737d1074293378d37ee0dbe2427234d31ebb65329dd3a8af7c0",
+   "lfs_size": 1506160640,
+   "xet_hash": "63e792dea98e0f2692081e3bc9277b36ee25d8cd4539a6af7b7ea769c54765f1"
+  },
+  "droid/droid_256p/shard-00041.tar": {
+   "size": 1506283520,
+   "blob_id": "8a422907fcefe4cb24c7fb827728c06aee9f1ff8",
+   "lfs_sha256": "c465599efc1b2e3d064493d2cac8f064019645a8749c3bbb72c62b263597728f",
+   "lfs_size": 1506283520,
+   "xet_hash": "49ad03cb25189ffdfc2626ca9f4637266aba8a5b1b08a5d7b036d1c719281d0e"
+  },
+  "droid/droid_256p/shard-00042.tar": {
+   "size": 1506426880,
+   "blob_id": "6ded0847d73b017aac27fb3fe265f6d166efd447",
+   "lfs_sha256": "507e9d0a3a5dc5561418e32b0acba34c0326aaef755a3c6628d727253759795d",
+   "lfs_size": 1506426880,
+   "xet_hash": "a97184ab4ee4ae33f39ed8dff056d1eb7f678d186116d58832a54df86c3cac76"
+  },
+  "droid/droid_256p/shard-00043.tar": {
+   "size": 1506969600,
+   "blob_id": "9a06395ce5fdeb633201e96ff29f9def1b258ff2",
+   "lfs_sha256": "1663557a4c4df78f158edf648b54cb107e33588f87a3294004d7fbd999ef7f39",
+   "lfs_size": 1506969600,
+   "xet_hash": "264ba9b90ae280474f12f0fa15c6ac2f5eae34c0d6e63b4f6fab728a5602d392"
+  },
+  "droid/droid_256p/shard-00044.tar": {
+   "size": 1509263360,
+   "blob_id": "eac90dfb18b9ee60ff69e343e0f39a941e7dd655",
+   "lfs_sha256": "1e11d8054805bfe461e87066f68d73f463f11b3cb7e50f73fc3fc7db79f53ddf",
+   "lfs_size": 1509263360,
+   "xet_hash": "35cea8c81e0643d9264e7574df741c6001aaa9175d3e369e74f30882f7ab380b"
+  },
+  "droid/droid_256p/shard-00045.tar": {
+   "size": 1508526080,
+   "blob_id": "a683a4d2637adcf87ecfcfb85a30bc22c18381cf",
+   "lfs_sha256": "b35a5e2338ad54dc7e16957a87fd83313c1f3daf68882478b92bbf501b656e92",
+   "lfs_size": 1508526080,
+   "xet_hash": "30d8654353300aa3b128bf96cef097ac952f0738881b31f5d71d400f068b307c"
+  },
+  "droid/droid_256p/shard-00046.tar": {
+   "size": 1507194880,
+   "blob_id": "80706e165d4be795d3ea54231f2bb39064f32769",
+   "lfs_sha256": "1be4af8738a343ee20d380182676bcd1db80e1ac313212b8b8b66c1c00c30fc6",
+   "lfs_size": 1507194880,
+   "xet_hash": "573b5fccf96748c13e3a02a03eebf2d18c8685ea67b0754b254e261afc5f7032"
+  },
+  "droid/droid_256p/shard-00047.tar": {
+   "size": 1508280320,
+   "blob_id": "d649b16ca8e25bfbcb8ad6babf5e332e9d621ee8",
+   "lfs_sha256": "b7aa9787050ed847fdc2e7c7a17e77ddc318cb1f05aeb4f6a9a12f9ed59878e1",
+   "lfs_size": 1508280320,
+   "xet_hash": "0c3eda96ae19d04235d062c2eff8e4fb01e8720fae64db4e5c38657a87830dae"
+  },
+  "droid/droid_256p/shard-00048.tar": {
+   "size": 1510328320,
+   "blob_id": "8c0f4a2294afd0035dea216dd75b96a1994a557b",
+   "lfs_sha256": "e422b30e74e670a74e5465ec546d93ec510bf64c8d90a03f2ba419bb3d791f0f",
+   "lfs_size": 1510328320,
+   "xet_hash": "f7ee138e25db6758f837cb439d54aaa531fe21e907bbe73db2d2897d63337556"
+  },
+  "droid/droid_256p/shard-00049.tar": {
+   "size": 1510809600,
+   "blob_id": "da6855be930d11e3b29d41e892dca49e92dddad4",
+   "lfs_sha256": "af96da110fbb0c30f621db7a97197b2361519a9b127e5722e71c3683be3aeb67",
+   "lfs_size": 1510809600,
+   "xet_hash": "f4eef4847d035e6e2400ee5dd6edbd047810a5ee726972bd31219e3f593f3110"
+  },
+  "droid/droid_256p/shard-00050.tar": {
+   "size": 1510092800,
+   "blob_id": "ab693a002e7148c187dacc5b50228da392581a55",
+   "lfs_sha256": "3e61a0483ebc1d6acd1e4ed6756ffd62a39f92de9ca0a2a6347aa8eb20163317",
+   "lfs_size": 1510092800,
+   "xet_hash": "928c9a3c1f7b6eb6f6fe875b82e7043ed00e628305bff5125ca3706ef8fa92fb"
+  },
+  "droid/droid_256p/shard-00051.tar": {
+   "size": 1511034880,
+   "blob_id": "a9510ff30337430f82d6c387304f44ff266bda04",
+   "lfs_sha256": "5f69a550185bd8d854cfd143f9dcf29aa2191f85a31056c34fe0f4b08d2ff309",
+   "lfs_size": 1511034880,
+   "xet_hash": "2507a7701d1fdaeb13b2d3b5cee12c9662c5de3fdfdb0da4b6d61546b895455b"
+  },
+  "droid/droid_256p/shard-00052.tar": {
+   "size": 1505136640,
+   "blob_id": "237525edc50feb95715abd4fa3afd42ae0aae736",
+   "lfs_sha256": "3f8c637d056def8a8da6fd15ca5a0636121a1b6cdd3561590d1f856dc5ef04e8",
+   "lfs_size": 1505136640,
+   "xet_hash": "c91d400b19555f77398bd266cbc5654b434956f1760004ed92c1c400d3693864"
+  },
+  "droid/droid_256p/shard-00053.tar": {
+   "size": 1502289920,
+   "blob_id": "f8b359f8d0820b9252e2843eed5422d9baec63f8",
+   "lfs_sha256": "c0cbf7783017d26f42d14d354a4193c519d05da8d76b5598eb5d0aaa4570b9e2",
+   "lfs_size": 1502289920,
+   "xet_hash": "a0cb5113d1950507a10b5086c58fa573706077eebaf82100ca76b04585bb8713"
+  },
+  "droid/droid_256p/shard-00054.tar": {
+   "size": 1482649600,
+   "blob_id": "6d44210d1aa7e2dd3de370802a239f34c77a7efb",
+   "lfs_sha256": "16e012e81e917cfb8b97794663dc8bdd9560e08add6f24f97224addbae20da0d",
+   "lfs_size": 1482649600,
+   "xet_hash": "bdeae375ac3fe7c02ca0a5c469cc1d33cd5b0ccd78f7d61ec5179bf5c384d391"
+  },
+  "droid/droid_256p/shard-00055.tar": {
+   "size": 1502156800,
+   "blob_id": "e794175a15de919aa928fa16edae54d5c3805d22",
+   "lfs_sha256": "61680023b7ddd93384c7dc46d871ad7e3a62b954a0a36296bb5fb8960af30701",
+   "lfs_size": 1502156800,
+   "xet_hash": "a648a928d99c2cfda6cca810e1663e6a7517ca008824a63db789409d6309b07f"
+  },
+  "droid/droid_256p/shard-00056.tar": {
+   "size": 1491077120,
+   "blob_id": "e964a0cae06cb8fcd20fb9b2f832f031828c7413",
+   "lfs_sha256": "e18914bdea9964729852e7a8f424c3c581744db3dec5c962cff3be593b756f86",
+   "lfs_size": 1491077120,
+   "xet_hash": "1df3a29edf86007ecab1113ea1f225a2847a86cb37159a99dbadf49d2f1669a3"
+  },
+  "droid/droid_256p/shard-00057.tar": {
+   "size": 1497466880,
+   "blob_id": "0cbf900af8203d4e907d7addca062db61a42ed52",
+   "lfs_sha256": "4da691033d716282c14eb9c548da21be8f8f3564f027b0de98433eb9ea5377dd",
+   "lfs_size": 1497466880,
+   "xet_hash": "e7aa5c7e0af519b8f7a204c47a0b9e231d740c95fdbe93ab59fff4ff8943c850"
+  },
+  "droid/droid_256p/shard-00058.tar": {
+   "size": 1494579200,
+   "blob_id": "32f942a5a84a79ada116748bd4d4dc4217c03432",
+   "lfs_sha256": "f2c4f0f6682a283095cdc6706d1a06827debf1b59232f7f18005ab23ae02fc9a",
+   "lfs_size": 1494579200,
+   "xet_hash": "28e078a47e419fdcb8f8af6149b96e030634cfd2bdc24bb0a0bb10d72d10e033"
+  },
+  "droid/droid_256p/shard-00059.tar": {
+   "size": 1417687040,
+   "blob_id": "e3a81759b9aeb26d4be0e747025520eca753e1b9",
+   "lfs_sha256": "930323542765438d8e792387d7916168a53ea38c31e8d2fff2ea3752083cff25",
+   "lfs_size": 1417687040,
+   "xet_hash": "e9d3f6169731a72fab86837f15764272fcdc8f454a333dcb43017ddcb1718e10"
+  },
+  "droid/droid_256p/shard-00060.tar": {
+   "size": 558991360,
+   "blob_id": "050fef5a7d8c7c4286f042565ecfa36067a7c27f",
+   "lfs_sha256": "7bab8e08ac2e737ffd7a5095eb3dea9989257e7b3dba85ec0dcd1508b297836a",
+   "lfs_size": 558991360,
+   "xet_hash": "381e2b43fccd8e0c85e6641fcb09f8e22a42c183f7cb15db81b6822113d01970"
+  },
+  "droid/droid_paths_minus16_256p.csv": {
+   "size": 5410419,
+   "blob_id": "65f3efaedf28816e67c939befc25df2e6deadc4e"
+  },
+  "droid/droid_raw_eval16.tar": {
+   "size": 252037120,
+   "blob_id": "5dff4308e1b3c6339c6295e373b9e216491a81b0",
+   "lfs_sha256": "3f77463d316b325b0827b8acc75095db46feac9e0c3d3637cae2c8b740c6074b",
+   "lfs_size": 252037120,
+   "xet_hash": "12951bcacc73ab22a2e3eb2c6790fa0924b07a4cdf4cc5517eeb172473dcee8f"
+  },
+  "droid/droid_val_indist_256p.csv": {
+   "size": 4435,
+   "blob_id": "87162e9bc2e343f0324424337a9ae1cf0e5226a3"
+  },
+  "droid/extract.sh": {
+   "size": 387,
+   "blob_id": "d72ca4709f6829ab0d1ddc74b8f62332aff7fda8"
+  },
+  "eval_trajs/SHA256SUMS": {
+   "size": 402,
+   "blob_id": "a622ea39887cf21cca9683aac33dfe376df3c4e4"
+  },
+  "eval_trajs/ant/expert_grid_d3_n50.pt": {
+   "size": 155119789,
+   "blob_id": "2f3ad4ab0d0bf3f0a880f9b794323e3c421609de",
+   "lfs_sha256": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362",
+   "lfs_size": 155119789,
+   "xet_hash": "0e8dcb9c000b8a06f32e36763309400cce33fff6c7b11cb99ac7b05be1e41705"
+  },
+  "eval_trajs/fourroom/fourroom_tp35_cross2_goal75_n50_d1.pt": {
+   "size": 573644209,
+   "blob_id": "f4a5c6f70fd5fcf23ef17b823fe07e64c43c72d3",
+   "lfs_sha256": "c2942918f7f6484de3b58f26023a8a49349da8d4bc82bb293e7347699c5f52ba",
+   "lfs_size": 573644209,
+   "xet_hash": "3a78b47fd06a67411a0a5e4334ef3d66726eef6b8c078c26dfc871de82f3b8f6"
+  },
+  "eval_trajs/ogbench/goal_offset_20_pickup_val.pt": {
+   "size": 152425457,
+   "blob_id": "be20d43f9b5ea6c9fdaeea283296d23350a98935",
+   "lfs_sha256": "8880d7d72f0d044dcc3df0deab162f2488ff603a4cb01d472c5272d80a01a5e7",
+   "lfs_size": 152425457,
+   "xet_hash": "1b25171bcf4157dea98cc510ac9aa4049d8fc6a3f537e3e62ac06c1fe4b987af"
+  },
+  "eval_trajs/pusht/goal_offset_75_val.pt": {
+   "size": 564814221,
+   "blob_id": "c15921a203f1a3f2e682ea226e9c21ec244aec1e",
+   "lfs_sha256": "588e8db4a6be13e41f00b83332906ac91bc6fda8e3e211a06c8a31431b0d0742",
+   "lfs_size": 564814221,
+   "xet_hash": "0c03649e8ff4ebc61cc8135ebdc82f3b891bfd60a8fa9cf40085a63e9acd6f8c"
+  },
+  "fourroom_tp35_d1.h5": {
+   "size": 4060791442,
+   "blob_id": "0231dcdd08659dd0224fd031921f8430c2007be4",
+   "lfs_sha256": "d1cf66088259164229df6db1cc04a795476b546db33d6772785414343867134c",
+   "lfs_size": 4060791442,
+   "xet_hash": "d7c1b1e80d220ab1caeee667f0aeb220ad0fca1dc7a91b5212820366436d18ce"
+  },
+  "fourroom_tp35_d1_probing.h5": {
+   "size": 648794116,
+   "blob_id": "05f66c3615ad73128de9fdb3c6603bd96cee7e3e",
+   "lfs_sha256": "43574c13934ed44a115cee2feb057d508153ce511321511f588b521e775edf13",
+   "lfs_size": 648794116,
+   "xet_hash": "3065083f66663da006ecf4cdd3d1a04f930a1be8b54f4e0b744111828f075903"
+  },
+  "fourroom_tp35_d1_probing_val.h5": {
+   "size": 162604262,
+   "blob_id": "b68f9c49b7a16c59559932a68bfdcde96b110379",
+   "lfs_sha256": "c0c19620e05fd0d87c5fd797584dfc1d654c768cfa6def7e55449487686bbe03",
+   "lfs_size": 162604262,
+   "xet_hash": "b1648b933cc64d7dec11a817a0356bade7a2890073abd797bc7b84847460fcd6"
+  },
+  "fourroom_tp35_d1_val.h5": {
+   "size": 162604262,
+   "blob_id": "69297a1d2ad264edb4c984b01ca1ccdd54c31cdc",
+   "lfs_sha256": "48101b0a660a14cb49ab33210f54e6e0d1fc8692fbd47240fa457fad091df6fa",
+   "lfs_size": 162604262,
+   "xet_hash": "3133b2550f224ebb16dc0e2eb45f2dfd4bd33c10e8213a896cb0fce469abf457"
+  },
+  "pusht_expert_val.h5": {
+   "size": 16237932,
+   "blob_id": "fc75ae7df7c2d79cca934bfa151c2b04ff717189",
+   "lfs_sha256": "0e64020b207031cb35682c3859500efcb267919db43faca1d7be6ac685922e51",
+   "lfs_size": 16237932,
+   "xet_hash": "d88269fa748af316927506cf6aa91f670d2b7976498371b33a6f366646dcd290"
+  },
+  "visual_antmaze_medium_explore_stitch_train.h5": {
+   "size": 21977637109,
+   "blob_id": "b6cd14125d84d08f92b0f3ed13da2d8a763d8ccc",
+   "lfs_sha256": "75f583348e76546136e6c9d5caf7319df5dc55fdd4aee07c25a5b525e3357419",
+   "lfs_size": 21977637109,
+   "xet_hash": "06767e09e8448159c6a0f96e9c2f273fdf791e935aa884ace99e1d45ec0c49bf"
+  },
+  "visual_antmaze_medium_probing_eval.h5": {
+   "size": 336701660,
+   "blob_id": "6c84f788cb4fa900e2046665051549ca5559d7b7",
+   "lfs_sha256": "8e7f9f666e2a2239426699198fcdd0bf289f4e14aa1bc3dca7d55baf522f9994",
+   "lfs_size": 336701660,
+   "xet_hash": "f0422867910ac9b0ed0d589100b13c5ff99ff28377fbe481b81dfd1b8b3f529b"
+  },
+  "visual_antmaze_medium_probing_train.h5": {
+   "size": 3373634511,
+   "blob_id": "f9021622c3e0295b97ac84c7c70104c34e9c7056",
+   "lfs_sha256": "1b19662de200d03f8cf62909b4b7e288a3af984fbecb91f687f40cc9e124a867",
+   "lfs_size": 3373634511,
+   "xet_hash": "a004cfe7a73df7207623b28695128d786bcd5e81596e94570e74dcc82a5daa59"
+  },
+  "visual_antmaze_medium_stitch_val.h5": {
+   "size": 1385783183,
+   "blob_id": "2dc826643dc6759fd8f48175f8d95c4a38230419",
+   "lfs_sha256": "f51764ffbf431b946f10013d9e08d77badf70015e721295a0af4af43122824af",
+   "lfs_size": 1385783183,
+   "xet_hash": "5be4de8ba912a07bee4dd7452e9c34f04d864fac1df2a23f17c3e80598b9c694"
+  }
+ }
+}

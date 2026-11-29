@@ -1,0 +1,66 @@
+{
+  "source_script": "scripts/draw_figures.py",
+  "algorithm_reference": "runs/e041_fixed_feedback_controls_20261123_v1/code/commitment.py",
+  "routing_reference": "runs/e042_antmaze_interface_controls_20261123_v1/code/commitment.py",
+  "case_provenance": "data/CASE_PROVENANCE.json",
+  "maze_geometry": "figures/MAZE_GEOMETRY.json",
+  "figures": {
+    "figures/shse_interface.pdf": "dc2a3275eb40523cc772a9b49be025b41e1cefcfb40ead0524d6d3e6218db8bd",
+    "figures/execution_cases.pdf": "2724124c9d40b7336096f52575976a5e714af179eb46bf65430f28bd32f9302b",
+    "figures/Figue1.png": "83e298baad0a2688bef03481106a6e44fd8d603e445bbfbde638c53d61d572b6",
+    "figures/continuation_effects.pdf": "f4de9bd98eaf4d207df5ed3322e99c1c04de52ee214cfd33d7ebe6f38b6c8be3",
+    "figures/Figue3_v1.png": "429eb14868a962c2d098879dd666ec68163937ca07fd533913c30f2b31470b16"
+  },
+  "scope": "User-supplied Figure 1 preserved byte for byte; Figure 2 shows the same original task where H-JEPA fails and SHSE succeeds, using saved observations and paths without new model or simulator execution.",
+  "figure1_source": {
+    "source": "User-provided original PNG attachment, 2026-11-24",
+    "original_user_path": "E:/desktop/\u8bba\u6587\u521d\u7a3f/Figue1.png",
+    "file": "figures/Figue1.png",
+    "source_record": "notes/figure1_replacement_20261124/IMAGE_SOURCE.json",
+    "transformation": "None; original PNG bytes preserved",
+    "previous_figure": "figures/shse_interface.pdf (retained as historical source)"
+  },
+  "case_frames_provenance": "data/CASE_FRAMES_PROVENANCE.json",
+  "continuation_source_script": "scripts/draw_continuation.py",
+  "figure2_display": {
+    "checkpoint": 42,
+    "task": 8,
+    "case": "Existing first audited rescue identity",
+    "methods": [
+      "B",
+      "FIXED"
+    ],
+    "original_frames_shown": 6,
+    "outcomes": {
+      "B": "failure at 350",
+      "FIXED": "success at 222"
+    },
+    "frame_times": {
+      "B": [
+        10,
+        100,
+        345
+      ],
+      "FIXED": [
+        10,
+        100,
+        160
+      ]
+    },
+    "frame_selection": "figures/CASE_FRAME_SELECTION.json",
+    "note": "Qualitative outcome-selected example; unchanged aggregate rescue/loss evidence remains in the manuscript."
+  },
+  "figure3_source": {
+    "source": "Original image attached by the user in this chat",
+    "original_user_path": "E:/desktop/\u8bba\u6587\u521d\u7a3f/Figue3 v1.png",
+    "file": "figures/Figue3_v1.png",
+    "sha256": "429eb14868a962c2d098879dd666ec68163937ca07fd533913c30f2b31470b16",
+    "bytes": 1404511,
+    "width_px": 1752,
+    "height_px": 897,
+    "transformation": "None; attached PNG bytes preserved",
+    "attachment_thread_id": "01a20ccc-7c3e-7c02-aae8-a597b76eca5e",
+    "source_record": "notes/figure3_replacement_20261124/IMAGE_SOURCE.json",
+    "previous_figure": "figures/continuation_effects.pdf (retained)"
+  }
+}

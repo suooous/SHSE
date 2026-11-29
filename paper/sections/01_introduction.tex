@@ -1,0 +1,55 @@
+\section{Introduction}
+
+In long-horizon tasks, an overarching goal can remain stable while the path
+toward it must be continually revised during execution~\cite{hjepa,hwm}.
+Hierarchical planning uses high-level subgoals to provide direction, yet
+knowing the direction does not make the immediate next action obvious. An
+action that yields little immediate progress may be preparing a critical later
+step; however, if new observations prompt replanning and alter the
+continuation, the intended value of such preparation may be undermined. When
+future plans remain subject to change, how should intermediate planning
+coordinate its reliance on predicted continuations with the need to select the
+next executable action?
+
+In the frozen H-JEPA framework, native intermediate planning optimizes two
+macro-actions, executes the first, and replans after receiving environmental
+feedback. \mbox{Consequently}, the current action choice hinges on a predicted
+continuation that may be discarded even under a fixed high-level goal. To
+address this issue without retraining, we propose \emph{Short-Horizon Subgoal
+Execution} (SHSE), which preserves upper-level goal guidance while constraining
+intermediate search to the next executable segment and decoupling target
+updating from the planning horizon.
+
+Within H-JEPA~\cite{hjepa}, the native stride-two projection omits the
+short-range endpoint, whereas horizon-one routing skips the L2 layer and clears
+generated subgoals. By contrast, SHSE maintains an explicit one-step solve at
+the L2 (intermediate planning) layer and exposes its predicted endpoint via
+dense stride-one projection at the L3 (high-level projection) layer, scoring
+this segment directly against high-level guidance without optimizing a trailing
+continuation. All encoder, predictor, and controller weights remain frozen
+throughout.
+
+We conduct full-task evaluations on Visual AntMaze, FourRoom, and Push-T,
+reporting positive point gains in navigation. Performance patterns differ
+across environments: paired intervals in AntMaze include zero, unadjusted
+intervals in FourRoom exclude zero, and Push-T shows no established net
+benefit. We further design controlled experiments on AntMaze to investigate the
+planning interface and execution schedule. Shared-state and shared-prefix
+interventions quantify the local effect of retaining continuations relative to
+native refresh, while a fixed-target replanning control tests its additional
+value over the same remaining execution window.
+
+Our main contributions are summarized as follows:
+\begin{enumerate}
+  \item A one-step L2 interface built upon frozen H-JEPA that retains L3
+  endpoint scoring via dense stride-one projection and supports persistent or
+  refreshed targets independently of the planning horizon
+  (Section~\ref{sec:method}).
+  \item Full-task evaluations across three environments and controlled
+  comparisons on AntMaze characterizing SHSE's behavior and applicable scope
+  (Section~\ref{sec:experiments}).
+  \item Controlled shared-state and shared-prefix diagnostics characterize how
+  continuation replacement affects local execution progress, evaluating it
+  against additional optimization and fixed-target replanning controls
+  (Section~\ref{sec:continuation}).
+\end{enumerate}

@@ -1,0 +1,5 @@
+- seed=44
+- eval.num_eval=50
+- +eval.chunk_size=1
+- output.dir=repro_l3_project
+- policy=/data/wgh/hjepa-history/legacy/home_data/ckpts/ant/ant_hjepa_l3/seed44/ant_hjepa_l3_object.ckpt

@@ -1,0 +1,241 @@
+\section{Short-Horizon Subgoal Execution}
+\label{sec:method}
+
+% Local spacing for the expanded v41 method; LNCS fonts and text area unchanged.
+\begingroup
+\setlength{\baselineskip}{11pt}
+\makeatletter
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+ {-8pt plus -2pt minus -2pt}{4pt plus 2pt minus 2pt}%
+ {\normalfont\normalsize\bfseries\boldmath\rightskip=\z@ plus 8em\pretolerance=10000}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}%
+ {-4pt plus -1pt minus -1pt}{-0.5em plus -0.22em minus -0.1em}%
+ {\normalfont\normalsize\itshape}}
+\makeatother
+\setlength{\abovedisplayskip}{2pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{2pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{0pt}
+\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
+In hierarchical world models, intermediate planning under receding-horizon
+control is governed by three coupled design parameters: the \emph{planning
+horizon} $H$ (number of macro-actions jointly optimized), the \emph{execution
+commitment} $k \le H$ (number of macro-actions executed before feedback-driven
+replanning), and the \emph{upper-level target refresh interval} $T_g$ (interval
+between high-level subgoal updates, distinct from a subgoal's nominal
+prediction horizon). Here, $H$ and $k$ are measured in intermediate
+macro-actions, whereas $T_g$ is measured in physical environment steps. When
+$H > k$, the intermediate planner selects the immediate executable segment by
+relying on a predicted continuation that subsequent replanning may replace.
+
+\subsection{Objective--Execution Mismatch under Replanning}
+\label{sec:theory}
+
+Consider a frozen predictive hierarchy with an intermediate dynamics predictor
+$F_2$ operating on latent states $z_t^{(2)}$ and macro-actions $u$, and a
+frozen cross-level encoder $E_3$ that maps intermediate states into the
+high-level goal space where a subgoal $g_t^{(3)}$ is specified. Under
+receding-horizon execution with $H > k$, an intermediate planner optimizes a
+multi-segment sequence $\mathbf{u} = (u_t, \tilde{\mathbf{u}}_{\mathrm{tail}})$
+by minimizing a general horizon-$H$ upper-level trajectory cost:
+\begin{equation}
+  (u_t^{\mathrm{multi}}, \tilde{\mathbf{u}}_{\mathrm{tail}})
+  \approx \mathop{\arg\min}_{u_t,\, \tilde{\mathbf{u}}_{\mathrm{tail}}}
+  \mathcal{L}_H\!\left(
+  u_t, \tilde{\mathbf{u}}_{\mathrm{tail}};
+  z_t^{(2)}, g_t^{(3)}
+  \right),
+  \label{eq:multi_obj}
+\end{equation}
+where $u_t$ denotes the leading $k$-segment block actually executed and
+$\tilde{\mathbf{u}}_{\mathrm{tail}}$ is the remaining $(H-k)$-segment imagined
+continuation. After executing $u_t$, the agent observes the realized state
+$z_{t+k}^{(2)} = \hat{z}_{t+k}^{(2)}(u_t) + \epsilon_{t,k}$ and replans a new
+continuation $\mathbf{u}'_{\mathrm{tail}}$ that generally differs from
+$\tilde{\mathbf{u}}_{\mathrm{tail}}$.
+
+We use the terminal embedding discrepancy below to illustrate the structural
+divergence between the planned and realized continuations; it is not intended
+as an exact decomposition of every possible trajectory-level planning
+objective. Denote the $m$-step recursive latent rollout by $F_2^{(m)}$. Let
+$\hat{y}_{\mathrm{plan}} = E_3(F_2^{(H-k)}(\hat{z}_{t+k}^{(2)}, \tilde{\mathbf{u}}_{\mathrm{tail}}))$ be the planned embedding,
+$y_{\mathrm{real}} = E_3(z_{t+H}^{(2)})$ the realized embedding under
+closed-loop execution, $\tilde{y}_{\mathrm{obs}} = E_3(F_2^{(H-k)}(z_{t+k}^{(2)}, \tilde{\mathbf{u}}_{\mathrm{tail}}))$ the open-loop continuation from the
+observed midpoint, and
+$\hat{y}_{\mathrm{replan}} = E_3(F_2^{(H-k)}(z_{t+k}^{(2)}, \mathbf{u}'_{\mathrm{tail}}))$ the replanned prediction. By the triangle
+inequality, the planning--execution discrepancy admits the following upper
+bound:
+\begin{equation}
+  \begin{aligned}
+  \|y_{\mathrm{real}} - \hat{y}_{\mathrm{plan}}\|_2
+  \le {}&
+  \underbrace{
+  \|y_{\mathrm{real}} - \hat{y}_{\mathrm{replan}}\|_2
+  + \|\tilde{y}_{\mathrm{obs}} - \hat{y}_{\mathrm{plan}}\|_2
+  }_{\text{(i) prediction and rollout error}}
+  \\
+  &+
+  \underbrace{
+  \|\hat{y}_{\mathrm{replan}} - \tilde{y}_{\mathrm{obs}}\|_2
+  }_{\text{(ii) continuation-replacement mismatch}}.
+  \end{aligned}
+  \label{eq:mismatch_decomp}
+\end{equation}
+
+Equation~\eqref{eq:mismatch_decomp} highlights two sources of divergence when
+$H > k$ in a frozen world model:
+\begin{enumerate}
+\setlength{\topsep}{3pt}
+\setlength{\itemsep}{0pt}
+\setlength{\parsep}{0pt}
+  \item \textbf{Prediction and rollout error:} Term~(i) combines post-replanning
+  prediction error with how the initial state residual $\epsilon_{t,k}$
+  propagates through the frozen tail rollout
+  $E_3 \circ F_2^{(H-k)}$. Under local Lipschitz sensitivity of the composed
+  predictor and encoder, latent mismatch can propagate through successive
+  predictions, with its magnitude depending on the local sensitivity of the
+  rollout.
+
+  \item \textbf{Continuation-replacement mismatch:} When replanning substitutes
+  a continuation $\mathbf{u}'_{\mathrm{tail}} \neq \tilde{\mathbf{u}}_{\mathrm{tail}}$ that leads to a different predicted
+  upper-level embedding, term~(ii) becomes non-zero. This captures the
+  resulting continuation-replacement mismatch: the continuation assumed
+  when selecting $u_t^{\mathrm{multi}}$ in Eq.~\eqref{eq:multi_obj} is no
+  longer executed.
+\end{enumerate}
+
+\paragraph{Executable-segment alignment ($H = k$).}
+When subsequent replanning replaces unexecuted predicted continuations,
+aligning the intermediate planning horizon with the execution commitment
+($H = k$) eliminates explicit reliance on the unexecuted tail
+$\tilde{\mathbf{u}}_{\mathrm{tail}}$ in the current intermediate optimization,
+so term~(ii) vanishes identically while prediction remains confined to the
+executed segment. Crucially, this does not claim that short-horizon planning is
+universally optimal across all models or tasks; rather, it provides a
+structural alignment principle whenever the executable endpoint
+$\hat{z}_{t+k}^{(2)}(u_t)$ can still be scored directly against the long-range
+subgoal $g_t^{(3)}$.
+
+\subsection{Instantiation in Frozen H-JEPA: Dense Projection and Target Timing}
+\label{sec:instantiation}
+
+We instantiate this principle as \emph{Short-Horizon Subgoal Execution} (SHSE)
+within a frozen three-level H-JEPA hierarchy (Figure~\ref{fig:interface}), where
+L3 provides long-horizon latent subgoals, L2 performs intermediate macro-action
+search, and L1 executes physical control with all pretrained weights frozen.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/framework_v28.pdf}
+\caption{Coordinating intermediate planning with execution in frozen H-JEPA at an
+eligible window midpoint. Left: SHSE evaluates one L2 macro-action against the
+L3 subgoal via dense endpoint projection, with unchanged L1 execution and
+observation feedback. The target is persistent or refreshed; all pretrained
+weights remain frozen. Right: a schematic contrast between a native plan whose
+tail is replaced on replanning and SHSE's next segment under high-level guidance.}
+\label{fig:interface}
+\end{figure}
+
+\paragraph{Dense cross-level endpoint projection.}
+In H-JEPA, each L2 macro-action $u \in \mathbb{R}^{d_u}$ ($d_u = 4$ in the
+evaluated setup) spans ten physical steps executed by L1 through two cached
+five-step action blocks before observation-based replanning ($k = 1$ L2 step).
+Native L2 planning uses $H = 2 > k$, executing only the first macro-action, and
+projects L2 rollouts to L3 with stride two (sampling indices $0, 2, 4, \dots$).
+Naively setting $H = 1$ in the native interface either hides the short-range
+endpoint from L3 or triggers H-JEPA's horizon-one skip route, which bypasses L2
+and clears generated subgoals.
+
+SHSE maintains an explicit $H = k = 1$ solve at L2,
+\begin{equation}
+  \hat{z}_{t+1}^{(2)}(u) = F_2(z_t^{(2)}, u), \qquad
+  \widehat{Z}_t^{(2)}(u) =
+  [z_t^{(2)}, \hat{z}_{t+1}^{(2)}(u)],
+  \label{eq:shortprediction}
+\end{equation}
+and applies the frozen single-window encoder $E_3$ with \emph{dense stride-one
+projection} so the executable endpoint remains visible without padding or new
+weights (Figure~\ref{fig:projectiontiming}a):
+\begin{equation}
+  \Pi_{2\rightarrow 3}^{\mathrm{dense}}(\widehat{Z}_t^{(2)}(u))
+  =
+  [E_3(z_t^{(2)}),\, E_3(\hat{z}_{t+1}^{(2)}(u))].
+  \label{eq:denseprojection}
+\end{equation}
+Specializing Eq.~\eqref{eq:multi_obj} to the single executable segment yields
+the terminal-state objective:
+\begin{equation}
+  u_t^\star \approx \mathop{\arg\min}_{u}
+  \sum_{j=1}^{d_3} \left[
+    E_3\!\left(F_2(z_t^{(2)}, u)\right)_j - g_{t,j}^{(3)}
+  \right]^2.
+  \label{eq:shse}
+\end{equation}
+In navigation, the L2 action-matching weight is zero, whereas Push-T retains
+its native L1 action-matching weight of $0.2$. Optimization uses the
+environment's native AdamW candidate count (100 at L2 in AntMaze) and at most
+90 updates with existing early stopping (Section~\ref{sec:setup}). The
+predicted endpoint $\hat{z}_{t+1}^{(2)}(u_t^\star)$ and $u_t^\star$ are passed
+to L1 as unchanged execution requests.
+
+\paragraph{Decoupling target refresh from the planning horizon.}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/projection_timing_v21.pdf}
+\caption{Projection and target timing. (a) Dense projection exposes the
+one-step L2 endpoint to the frozen L3 encoder. (b) Persistent/refreshed targets
+refer nominally to $t_0+20$/$t_0+30$, but both execute only to $D=t_0+20$.}
+\label{fig:projectiontiming}
+\end{figure}
+Setting $H = k$ decouples intermediate search length from the upper-level
+target refresh interval $T_g$ (Figure~\ref{fig:projectiontiming}b). Following H-JEPA's
+native two-segment L2 temporal scale without tuning, windows start at
+$t_0 = 0, 20, 40, \dots$ and expire at $D = t_0 + 20$. A valid start stores the
+L3 subgoal (whose nominal prediction time is $t_0 + 20$) and executes ten
+native steps. At the window midpoint $t_0 + 10$, one ten-step L2 segment
+remains until $D$. Within this unified interface, \emph{persistent SHSE} holds
+the stored $t_0$ target across the full 20-step window ($T_g = 20$), whereas
+\emph{refreshed SHSE} updates the target at the midpoint ($T_g = 10$) using the
+current native L3 subgoal (nominally predicting $t_0 + 30$). Both variants
+solve from current observation feedback and execute to $D = t_0 + 20$ without
+replay or window extension.
+
+\endgroup
+\subsection{Execution Protocol in a Frozen Hierarchy}
+\label{sec:protocol}
+
+Algorithm~\ref{alg:shse} uses window record $C$ and eligibility $G_t$: an
+unfinished task with a generated L3--L2--L1 chain and native two-step L2/L1
+calls. When native planning uses the true task goal instead of a generated
+subgoal (true-goal anchoring), skips levels, or lacks a valid window, use native
+actions. Records are consumed at the midpoint or cleared at the next window.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\refstepcounter{algorithm}\label{alg:shse}
+\hrule\smallskip
+\textbf{Algorithm \thealgorithm. Short-Horizon Subgoal Execution}\par\smallskip
+\small
+\textit{Input:} observation, physical step $t$, budget $B$, variant $v$, record $C$.\par
+\begin{tabular}{@{}r@{\quad}p{0.90\linewidth}@{}}
+1 & Run the native hierarchy; retain native actions $a_{\rm N}$, current L3 target $g_{\rm new}$ when available, and eligibility $G_t$.\\
+2 & If $t\bmod20=0$: clear $C$; if $G_t$ and $B-t\ge20$, store $C=(t,t+20,g_{\rm new})$. Return $a_{\rm N}$.\\
+3 & If $t\bmod20\ne10$, return $a_{\rm N}$.\\
+4 & Read $C_{\rm old}\gets C$ and clear $C$.\\
+5 & If $G_t$ is false or $C_{\rm old}$ is not a valid record with start $t-10$ and expiry $t+10$, return $a_{\rm N}$.\\
+6 & Set $g_t^{(3)}$ to the stored target if $v$ is persistent; otherwise use $g_{\rm new}$.\\
+7 & Save the native post-solve planner state $Q$.\\
+8 & \textbf{Try:} solve Eq.~\ref{eq:shse} for one L2 macro-action $u_t^\star$.\\
+9 & \quad Compute alternative actions $a_{\rm S}$ with native L1, using $F_2(z_t^{(2)},u_t^\star)$ and $u_t^\star$ as its requests.\\
+10 & \textbf{Finally:} restore $Q$, including RNG, initializations, records, and model buffers.\\
+11 & Return $a_{\rm S}$.\\
+\end{tabular}
+\smallskip\hrule
+\end{minipage}
+\end{center}
+
+All paired native-versus-SHSE success comparisons use this wrapper: native
+control executes $a_{\rm N}$ and SHSE executes $a_{\rm S}$, with unchanged
+action caching and feedback. Replacing the native two-step L2 call with a
+standalone one-step solve remains unverified for equivalence in random streams,
+initialization, caches, and behavior. Wrapper timings include both solves
+(Section~\ref{sec:execution}).

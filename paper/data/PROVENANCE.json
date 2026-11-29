@@ -1,0 +1,79 @@
+{
+  "source_path": "/home/wgh/wgj/hjepa-history/runs/e041_fixed_feedback_controls_20261123_v1/RESULTS.csv",
+  "source_sha256": "1184e363f7d628fa670b58372725f12cabb5eb17a49a92bf093cc1834b6574d4",
+  "snapshot": "e041_results.csv",
+  "scope": "Published 1200-row table including 450 reused E040 rows; no new experiment.",
+  "original_main_tex_sha256_before_split": "d34d6de35e061ef2b2a47562c891ae53f00eef42b76e21b5066f1449e185a063",
+  "additional_sources": {
+    "e042_results.csv": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e042_antmaze_interface_controls_20261123_v1/RESULTS.csv",
+      "sha256": "d28cd674323480a47e3c70b4d8cae8acbc291cff05c757421274300fff427cbe"
+    },
+    "e042_results.json": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e042_antmaze_interface_controls_20261123_v1/RESULTS.json",
+      "sha256": "dec0345c585aa6d8f23e08e915c91365d20032fdce8be1dd6fdfa2102e8f947c"
+    },
+    "e042_audit.json": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runtime/repo/docs/analysis/e042_final_query_20261123/AUDIT.json",
+      "sha256": "d2a1dae83a48f34d9430616918c553e52cbf354d344847bdbc948dc04288aca8"
+    },
+    "e043_results.csv": {
+      "source_path": "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/RESULTS.csv",
+      "sha256": "baa8d5ac38f4bd8b24a5c752f73431fc70ac930df6190594c60f77004ddbe3d2"
+    },
+    "e043_results.json": {
+      "source_path": "/data/wgh/hjepa-history/runs/e043_fourroom_pusht_baselines_20261123_v1/RESULTS.json",
+      "sha256": "239d159f385c5c3bcd028b0528ec8ba3c0ce24ec1cdf3744ebc1f7c2be8df88c"
+    },
+    "e044_results.json": {
+      "source_path": "/data/wgh/hjepa-history/runs/e044_native_fourroom_pusht_20261123_v1/RESULTS.json",
+      "sha256": "8243b1c4f56305d489cbdca8f00b24c66fdb854dffc25dd88f3ebb518df307fb"
+    },
+    "e045_results.csv": {
+      "source_path": "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/RESULTS.csv",
+      "sha256": "2ccbbbaf50ea08a089b453053c4577696d816b4ca474f00aab269662a7974163"
+    },
+    "e045_results.json": {
+      "source_path": "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/RESULTS.json",
+      "sha256": "34a622f95b72035bd461f7f335088a18962cac3cdd320ea333ed3a71d8f7c571"
+    },
+    "e045_audit.json": {
+      "source_path": "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/queries/FINAL_AUDIT_20261123.json",
+      "sha256": "a87d985f20eed7b54b35cade15d6a3965f687eda4d8c55bd186c88cd074de5aa"
+    },
+    "e045_design.md": {
+      "source_path": "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/EXPERIMENT_DESIGN.md",
+      "sha256": "fe8f57b266299e37d9a3a05af8333bf10b82be17d69cdaf64279aec9f9c715e2"
+    },
+    "e045_task_provenance.json": {
+      "source_path": "/data/wgh/hjepa-history/runs/e045_shse_cross_environment_20261123_v1/TASK_PROVENANCE.json",
+      "sha256": "1a4c90d1750cd47c473f6cb05c14fcea606346d454765c6126a36dd3732c633b"
+    },
+    "e046_results.csv": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/RESULTS.csv",
+      "sha256": "e91eabda7205bcea2dd9cc8718ec519e79bf602f38d4cce1fcb9a1a29c16ae3e"
+    },
+    "e046_results.json": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/RESULTS.json",
+      "sha256": "97009fa59934f6e828eeca087cb92222bcebbecb3d3dbdd51ded52d1438fdf4f"
+    },
+    "e046_audit.json": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/queries/AUDIT.json",
+      "sha256": "3f7e63fc1ae0dd37f2945971ab0afc900fcc8a8c6d578d7adc6f8f2397b93b50"
+    },
+    "e046_design.md": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/EXPERIMENT_DESIGN.md",
+      "sha256": "f98f72a8af957b35bdcab5d300f386919b69d594c13ea1912f3944fcb3c2f2fe"
+    },
+    "e046_config.json": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/CONFIG_FROZEN.json",
+      "sha256": "f85cd9b4ae0f9a18ba6114614e22c6b5bdcc4478cf36c2f56c918d7f3a5531f9"
+    },
+    "e046_final_review.md": {
+      "source_path": "/home/wgh/wgj/hjepa-history/runs/e046_shse_horizon_mechanism_20261124_v1/queries/FINAL_REVIEW_20261124_zh.md",
+      "sha256": "0c1489119fa73bef64fe0b347faf6fc47c01e954c21d9a5b5d31dacd4aee2353"
+    }
+  },
+  "combined_scope": "Main evidence: AntMaze1500 unique + E043 baseline450 + E045 SHSE600 =2550 environment/depth/method/model/task identities. E044450 native-protocol sensitivity outcomes are reported separately and never pooled as paired B. No new execution for manuscript update.",
+  "local_mechanism_scope": "E046 v1.2: 300 historical B-source states, 50 task clusters, 960 local 20-step branch outcomes; separate from 2550 full-task evaluations and 450 native-protocol sensitivity evaluations. No new simulation."
+}

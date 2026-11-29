@@ -1,0 +1,208 @@
+{
+  "level": 0.95,
+  "draws": 10000,
+  "interval_method": "unadjusted paired cluster-bootstrap percentile",
+  "full_task_pp": {
+    "AntMaze/FIXED-B": {
+      "mean": 4.666666666666666,
+      "ci": [
+        -2.0,
+        11.333333333333332
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261122,
+      "level": 0.95
+    },
+    "AntMaze/FEEDBACK-FIXED": {
+      "mean": -4.666666666666667,
+      "ci": [
+        -11.999999999999998,
+        2.0
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261122,
+      "level": 0.95
+    },
+    "AntMaze/N1-B": {
+      "mean": 3.9999999999999996,
+      "ci": [
+        -4.666666666666667,
+        12.666666666666664
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/N2-B": {
+      "mean": -2.000000000000001,
+      "ci": [
+        -12.0,
+        7.999999999999999
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/target_effect": {
+      "mean": -2.6666666666666656,
+      "ci": [
+        -8.666666666666668,
+        3.666666666666666
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/short_horizon_effect": {
+      "mean": 9.333333333333334,
+      "ci": [
+        2.999999999999999,
+        16.666666666666664
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/interaction": {
+      "mean": 6.666666666666667,
+      "ci": [
+        -4.0,
+        18.0
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/R1-FIXED": {
+      "mean": -6.0,
+      "ci": [
+        -12.666666666666664,
+        0.6666666666666664
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/P1-FIXED": {
+      "mean": -4.0,
+      "ci": [
+        -9.333333333333332,
+        0.6666666666666669
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/N1-A1": {
+      "mean": 44.66666666666666,
+      "ci": [
+        33.99999999999999,
+        55.33333333333332
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "AntMaze/N1-A2": {
+      "mean": 6.666666666666665,
+      "ci": [
+        -4.0,
+        17.333333333333332
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "fourroom_l3/FIXED-B": {
+      "mean": 4.0,
+      "ci": [
+        0.6666666666666666,
+        7.333333333333333
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "fourroom_l3/N1-B": {
+      "mean": 5.333333333333333,
+      "ci": [
+        1.3333333333333333,
+        10.0
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "pusht_l3/FIXED-B": {
+      "mean": 0.6666666666666666,
+      "ci": [
+        -7.547169811320755,
+        7.64022435897434
+      ],
+      "clusters": 21,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    },
+    "pusht_l3/N1-B": {
+      "mean": -0.6666666666666666,
+      "ci": [
+        -7.335185185185183,
+        5.072463768115942
+      ],
+      "clusters": 21,
+      "bootstrap_seed": 20261123,
+      "level": 0.95
+    }
+  },
+  "continuation_cells": {
+    "H1R-H2R@20": {
+      "mean": 0.029825900189225582,
+      "ci": [
+        0.009945707451640008,
+        0.04927299482857824
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261124,
+      "level": 0.95
+    },
+    "H2T-H2R@20": {
+      "mean": 0.036086278651806504,
+      "ci": [
+        0.016504900842053704,
+        0.056526493061137904
+      ],
+      "clusters": 50,
+      "bootstrap_seed": 20261124,
+      "level": 0.95
+    },
+    "H2PLUS_R-H2R@20_descriptive": {
+      "mean": -0.0037383501959398643,
+      "ci": [
+        -0.03228928732650595,
+        0.03209442282825345
+      ],
+      "clusters": 10,
+      "bootstrap_seed": 20261124,
+      "level": 0.95
+    },
+    "H2T-H1R@20": {
+      "mean": 0.00626037846258092,
+      "ci": [
+        -0.012718248052910974,
+        0.026060825459479072
+      ],
+      "clusters": 50,
+      "level": 0.95,
+      "bootstrap_seed": 20261124
+    }
+  },
+  "source_sha256": {
+    "/data/wgh/hjepa-history/runs/e040_subgoal_commitment_20261122_v1/RESULTS.json": "9cef891579fed8589e51ddc255b1301e638e31eb07eb2927f0b79f1622982fe8",
+    "/data/wgh/hjepa-history/runs/e041_fixed_feedback_controls_20261123_v1/RESULTS.json": "bb495775ced6798cb79b87d6a61d40830752a807218a2fc1b27464c541ed1460",
+    "/data/wgh/hjepa-history/runtime/repo/papers/shse/data/e042_results.json": "dec0345c585aa6d8f23e08e915c91365d20032fdce8be1dd6fdfa2102e8f947c",
+    "/data/wgh/hjepa-history/runtime/repo/docs/analysis/shse_confidence_audit_20261125/AUDIT.json": "e1f85e0ea544219efa22f2b28b9cd0d1dbe91b8098144199cdf992ac3354cc32",
+    "/data/wgh/hjepa-history/runtime/repo/papers/shse/data/e046_results.json": "97009fa59934f6e828eeca087cb92222bcebbecb3d3dbdd51ded52d1438fdf4f",
+    "/data/wgh/hjepa-history/runtime/repo/papers/shse/data/e046_audit.json": "3f7e63fc1ae0dd37f2945971ab0afc900fcc8a8c6d578d7adc6f8f2397b93b50"
+  },
+  "reporting_revision": "v19 uses 95% for all current paper analyses at the user request; historical protocols and results are unchanged."
+}

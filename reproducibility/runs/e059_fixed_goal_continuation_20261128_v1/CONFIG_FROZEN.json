@@ -1,0 +1,39 @@
+{
+  "experiment": "E059",
+  "version": "v1.0",
+  "workers_per_gpu": 8,
+  "gpus": [
+    0,
+    1
+  ],
+  "worker_timeout_seconds": 1800,
+  "first_event_seconds": 900,
+  "total_physical_steps_cap": 15000,
+  "engineering_steps_cap": 1500,
+  "formal_physical_steps_cap": 13500,
+  "max_storage_gib": 16,
+  "reserve_gib": 128,
+  "automatic_retry": false,
+  "automatic_resume": false,
+  "engineering_wall_seconds": 7200,
+  "total_wall_seconds": 43200,
+  "start_epoch": null,
+  "deadline_epoch": null,
+  "engineering_deadline_epoch": null,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261128,
+  "source_task_count": 50,
+  "checkpoints": [
+    42,
+    43,
+    44
+  ],
+  "delta_local_maze_cells": 0.25,
+  "delta_local_use": "historical geometric context only; no equivalence or deployment claim",
+  "minimum_meaningful_effect": null,
+  "equivalence_margin": null,
+  "statistical_scope": "L1 controlled continuation diagnostic on reused development tasks; estimate and CI only",
+  "numeric_atol": 1e-05,
+  "physical_atol": 1e-10,
+  "post_launch_assistant_monitoring": false
+}
