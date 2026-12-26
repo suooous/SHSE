@@ -1,6 +1,6 @@
 {
   "wheel": "shse-1.0.0-py3-none-any.whl",
-  "installed_directory": "/tmp/shse-wheel-oh7b3yu8",
+  "installed_directory": "/tmp/shse-wheel-b51lgoz6",
   "commands": [
     {
       "command": [
@@ -23,8 +23,8 @@
     }
   ],
   "bundled_imports": [
-    "/tmp/shse-wheel-oh7b3yu8/shse/_vendor/h_jepa/planning_eval.py",
-    "/tmp/shse-wheel-oh7b3yu8/shse/_vendor/stable_worldmodel/__init__.py"
+    "/tmp/shse-wheel-b51lgoz6/shse/_vendor/h_jepa/planning_eval.py",
+    "/tmp/shse-wheel-b51lgoz6/shse/_vendor/stable_worldmodel/__init__.py"
   ],
   "source_checkout_not_required": true
 }

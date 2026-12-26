@@ -2,26 +2,45 @@
 
 # SHSE
 
-### Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models
+### Short-Horizon Planning with Long-Horizon Guidance<br>in Hierarchical World Models
 
 Guojie Wang · Haitao Wang · Guowei Zou · Hejun Wu<br>
 Sun Yat-sen University
 
-[**Project page**](https://suooous.github.io/SHSE/) · [**Paper**](paper/SHSE_v41.pdf) · [**Videos**](website/videos) · [**中文**](README_zh.md)
-
-**One short intermediate planning step, guided by a frozen long-horizon world model.**
+[**Paper**](paper/SHSE_v41.pdf) · [**Project page**](https://suooous.github.io/SHSE/) · [**Videos**](#simulation-videos) · [**中文**](README_zh.md)
 
 </div>
 
-![SHSE framework](website/assets/framework.svg)
+<p align="center">
+  <a href="paper/SHSE_v41.pdf"><img src="assets/framework.jpg" width="100%" alt="The paper's SHSE framework: a one-step L2 solve scores its endpoint against an L3 latent goal through dense projection, with a frozen L1 executor."></a>
+</p>
 
-SHSE optimizes a single L2 latent macro-action while retaining L3 endpoint guidance through dense cross-level projection. The world model and L1 executor remain frozen; no additional training is required. **SHSE-P** retains the upper target; **SHSE-R** refreshes it at the midpoint.
+**Short-Horizon Subgoal Execution (SHSE)** focuses intermediate planning on the next executable segment while preserving long-horizon latent guidance. It reuses a frozen three-level H-JEPA model and requires no additional training. **SHSE-P** retains the upper-level target; **SHSE-R** refreshes it at the window midpoint.
 
-This release implements the **v41 author manuscript**. Later local research manuscripts are separate work. The original source/configuration snapshots remain available at [the historical commit](https://github.com/suooous/SHSE/tree/e920ad4d5a8f751cf232b7942efb0256f29f8568); the runtime uses a standalone package and one frozen H-JEPA backbone. [Implementation provenance](docs/provenance/implementation.json).
+[Quick start](#quick-start) · [Results](#results) · [Reproduction](#reproduction) · [Documentation](#documentation) · [Citation](#citation)
 
-## Installation
+## Simulation videos
 
-Python **3.11** is required. Reading saved results needs only the standard library:
+<table>
+  <tr>
+    <th width="50%">A rescued trajectory · task 08</th>
+    <th width="50%">A counterexample · task 26</th>
+  </tr>
+  <tr>
+    <td><a href="website/videos/antmaze-rescue.mp4"><img src="website/videos/antmaze-rescue.jpg" alt="Video cover: native H-JEPA and SHSE-P on AntMaze task 8."></a></td>
+    <td><a href="website/videos/antmaze-loss.mp4"><img src="website/videos/antmaze-loss.jpg" alt="Video cover: native H-JEPA and SHSE-P on AntMaze task 26."></a></td>
+  </tr>
+  <tr>
+    <td>Native: failure at 350<br>SHSE-P: success at 222<br><a href="website/videos/antmaze-rescue.mp4">Open video</a></td>
+    <td>Native: success at 219<br>SHSE-P: failure at 350<br><a href="website/videos/antmaze-loss.mp4">Open video</a></td>
+  </tr>
+</table>
+
+These post-hoc AntMaze examples use the same checkpoint and physical-step timeline. Videos render existing MuJoCo states without a policy call or physics step. Playback does not measure planning speed. [Source and regeneration](docs/VIDEOS.md) · [Project-page player](https://suooous.github.io/SHSE/#demos).
+
+## Quick start
+
+Use **Python 3.11**. Inspecting the released results needs no GPU or model download:
 
 ```bash
 git clone https://github.com/suooous/SHSE.git
@@ -30,7 +49,10 @@ python -m pip install -e .
 shse results
 ```
 
-For model evaluation on Linux/CUDA, install the matching PyTorch wheels and evaluation dependencies:
+To evaluate a model, install the CUDA dependencies, fetch the verified assets and run one bounded example:
+
+<details>
+<summary>Evaluation setup and a 12-step example</summary>
 
 ```bash
 python -m pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 \
@@ -38,44 +60,33 @@ python -m pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 \
 python -m pip install -e '.[eval,video]'
 export MUJOCO_GL=egl
 export PYOPENGL_PLATFORM=egl
-```
 
-The dependency declarations reconstruct the reference stack; they are not an exact historical environment lock. See [installation](docs/INSTALL.md) for graphics libraries, runtime requirements and troubleshooting.
-
-## Run a working example
-
-Fetch the seed-42 checkpoint, its normalizer and the official task file. Downloads are SHA256-checked and reused when already valid:
-
-```bash
 shse assets fetch --environment fourroom --assets ./data
 shse evaluate --environment fourroom --method shse_p \
   --checkpoint-seed 42 --tasks 0 --assets ./data \
   --output ./outputs/fourroom-smoke --max-steps 12 --record-video
 ```
 
-The smoke run reaches the midpoint short L2 solve. It writes configuration, progress, trajectory, planner events, an observation video and a result receipt. Its status is `smoke_completed`; it is excluded from full-task statistics. The default per-task wall-clock limit is one hour and can be changed with `--max-seconds`. Existing task output directories are never overwritten. A file named `STOP` in the output root requests a stop before the next action.
+Evaluation requires Linux and CUDA; AntMaze additionally requires NVIDIA EGL. The 12-step example reaches the midpoint short L2 solve and writes configuration, trajectories, events, video and a result receipt. Its `smoke_completed` status is excluded from full-task statistics. Existing task outputs are never overwritten. Use `--max-seconds` to bound per-task wall time, or a `STOP` file in the output root to stop before the next action.
 
-Replace `fourroom` with `antmaze` or `pusht` after fetching that environment's assets. Public method names are `native`, `shse_p`, `shse_r`. Evaluation requires a CUDA GPU; AntMaze also requires NVIDIA EGL (the runner checks the renderer). To inspect a configuration without downloading or running anything:
+The dependency declarations reconstruct the reference stack and are not an exact historical lock. See [installation and troubleshooting](docs/INSTALL.md) for driver requirements, constraints, asset caching and download endpoints.
+
+</details>
+
+You can inspect a configuration without importing a model or starting a simulator:
 
 ```bash
 shse evaluate --config configs/antmaze/shse_r.json \
   --tasks 0 --output ./outputs/preview --dry-run
 ```
 
-## Reproduce the full-task experiments
-
-```bash
-shse assets fetch --environment antmaze --checkpoint-seeds 42 43 44 --assets ./data
-shse evaluate --config configs/antmaze/shse_p.json \
-  --checkpoint-seed 42 --assets ./data --output ./outputs/antmaze-shse-p-s42
-shse results --directory ./outputs
-```
-
-Omitting `--max-steps` uses the original full episode budget. The configuration above selects tasks 0–49. Run the three methods and three checkpoint seeds in each environment. [Reproduction guide](docs/REPRODUCING.md) describes the exact matrix and provides a bounded launcher. `python scripts/reproduce.py --assets ./data --output ./outputs --dry-run` prints all 27 commands. Full paper reruns are expensive and are not triggered by installation or CI.
-
 ## Results
 
-Success rate (%), 150 checkpoint–task outcomes per cell:
+<p align="center">
+  <img src="paper/figures/main_results_v21.png" width="100%" alt="Paper results: success rates for three environments and paired rescue/loss counts for each SHSE target schedule.">
+</p>
+
+Success rate (%), with 150 checkpoint-task outcomes per cell:
 
 | Method | Visual AntMaze | FourRoom | Push-T |
 | :--- | ---: | ---: | ---: |
@@ -83,57 +94,75 @@ Success rate (%), 150 checkpoint–task outcomes per cell:
 | SHSE-P | **78.67** | 95.33 | **11.33** |
 | SHSE-R | 78.00 | **96.67** | 10.00 |
 
-The checkpoints are 42/43/44 on the same 50 tasks. Physical-step budgets are 350/210/90. Navigation intervals cluster by 50 tasks; overlapping Push-T windows cluster by 21 source episodes. AntMaze intervals include zero and the task panel was reused during development. FourRoom's unadjusted intervals exclude zero, while multiplicity-adjusted lower bounds reach zero. Push-T establishes no net benefit. See [protocol](docs/PROTOCOL.md) and [saved results](results/main.csv).
+Gains concentrate in navigation. AntMaze's paired intervals include zero and its task panel was reused during development. FourRoom's unadjusted intervals exclude zero, while multiplicity-adjusted lower bounds reach zero. Push-T establishes no net benefit.
+
+Checkpoints 42/43/44 use the same 50 tasks; physical-step budgets are 350/210/90. Navigation inference clusters by 50 tasks, and overlapping Push-T windows by 21 source episodes. [Evaluation protocol](docs/PROTOCOL.md) · [Per-task results](results/main.csv).
+
+## Reproduction
+
+The public methods are `native`, `shse_p` and `shse_r`; environments are `antmaze`, `fourroom` and `pusht`. Named configurations and a finite launcher cover the complete 27-command matrix: 3 environments × 3 methods × 3 checkpoints, each on 50 tasks.
 
 ```bash
-shse results                         # Read existing released results
-python scripts/summarize_results.py  # Verify original CSV identities and saved intervals
-python verify_materials.py           # Verify release bytes
+# Inspect all commands without launching evaluation.
+python scripts/reproduce.py --assets ./data --output ./outputs --dry-run
+
+# Summarize completed full-task runs.
+shse results --directory ./outputs
 ```
 
-## Simulation videos
+The [reproduction guide](docs/REPRODUCING.md) covers asset retrieval, explicit execution, episode budgets and output validation. Installation and CI do not launch the full matrix.
 
-[Native vs. SHSE-P: rescue](website/videos/antmaze-rescue.mp4) · [Counterexample](website/videos/antmaze-loss.mp4)
+Historical behavior is checked against a frozen adapter and bounded real-model prefixes in three environments. The original paper outcomes are preserved; these engineering checks are not a new 1,350-outcome evaluation. See [executed validation and its limits](validation/README.md).
 
-The videos restore recorded MuJoCo integration states and render them at higher resolution, with equal physical-step playback. They do not run a policy or step the simulator. The first case succeeds at step 222 under SHSE-P; the second retains a case where native succeeds and SHSE-P fails. These are post-hoc qualitative examples. See [video provenance and regeneration](docs/VIDEOS.md).
+## Documentation
 
-```bash
-shse video --trajectory examples/trajectories/antmaze_comparison.npz \
-  --case rescue --output ./outputs/antmaze-rescue.mp4
-```
+| Guide | Contents |
+| :--- | :--- |
+| [Installation](docs/INSTALL.md) | Dependencies, CUDA/EGL, checkpoints and verified asset downloads |
+| [Reproduction](docs/REPRODUCING.md) | Smoke run, full matrix, receipts and result summaries |
+| [Protocol](docs/PROTOCOL.md) | Target schedules, budgets, paired comparisons and uncertainty |
+| [Videos](docs/VIDEOS.md) | Existing trajectories, provenance and regeneration |
+| [Migration](docs/MIGRATION.md) | Historical behavior, source mapping and compatibility |
+| [Contributing](CONTRIBUTING.md) | Development and behavior checks |
 
-## Repository guide
+<details>
+<summary>Repository layout</summary>
 
 ```text
-src/shse/              Core planner, guidance, state isolation and public CLI
+src/shse/              Standalone planner, public CLI and evaluation
   backbones/           Adapter for one frozen H-JEPA backbone
-  evaluation/          Independent task loading, evaluation and receipts
-  visualization/       Observation encoding and saved-state video rendering
-  resources/           Packaged protocol configs, asset manifest, saved results
-  _vendor/             One attributed H-JEPA source version for checkpoint compatibility
-configs/               Named environment/method configurations
-examples/trajectories/ Portable saved-state video examples and rendering scene
+  visualization/       Saved-state rendering and observation videos
+  resources/           Protocol configs, asset manifest and saved results
+  _vendor/             Attributed, fixed H-JEPA source for checkpoint compatibility
+configs/               Named environment and method configurations
+examples/trajectories/ Portable video examples and rendering scene
 results/               Released per-task outcomes
-website/               Static project page and videos; GitHub Pages workflow included
-docs/                  Installation, protocol, reproduction and provenance
+website/               Project page, paper figures and videos
+docs/                  Installation, reproduction, protocol and provenance
 tests/                 Historical behavior comparison and release checks
-paper/                 v41 manuscript, saved figures/tables and original evidence
+paper/                 Manuscript, original figures and evidence
 ```
 
-The reference adapter in `tests/fixtures/` is a frozen test oracle, never used by the runtime. No evaluation reads an `Exxx` directory. See [migration and historical compatibility](docs/MIGRATION.md).
+Runtime evaluation does not import experiment-number directories or parent-run receipts. The original snapshots remain available at [the historical commit](https://github.com/suooous/SHSE/tree/e920ad4d5a8f751cf232b7942efb0256f29f8568). [Implementation provenance](docs/provenance/implementation.json).
 
-## Development
+</details>
+
+<details>
+<summary>Verify the released evidence and preview the website</summary>
 
 ```bash
-python -m pip install -e '.[dev]'
-# Planner tests also need torch and numpy (included in the eval extra).
-python -m pytest -q
+python scripts/summarize_results.py
+python verify_materials.py
 python -m http.server 8000 --directory website
 ```
 
-[Validation evidence](validation/README.md) distinguishes unit tests, bounded GPU smoke tests, historical trace comparisons and full task reproduction. No full 1,350-outcome rerun is claimed by the engineering checks.
+The first two commands verify saved results and release bytes without a model rollout. Visit `http://localhost:8000` for the project-page preview. [Publishing guide](docs/PUBLISHING.md).
 
-## Citation and license
+</details>
+
+## Citation
+
+This release accompanies the v41 author manuscript.
 
 ```bibtex
 @misc{wang2026shse,
@@ -145,6 +174,8 @@ python -m http.server 8000 --directory website
 }
 ```
 
-SHSE software is MIT-licensed; see [LICENSE](LICENSE) for scope. The [H-JEPA license](third_party/H-JEPA-LICENSE) and original template notices are preserved. Manuscript and third-party figure rights are separate. We thank the [H-JEPA authors](https://github.com/kevinghst/H-JEPA) for their models, code and evaluation tasks.
+## Acknowledgments and license
 
-Questions: [open an issue](https://github.com/suooous/SHSE/issues) or contact Hejun Wu at [wuhejun@mail.sysu.edu.cn](mailto:wuhejun@mail.sysu.edu.cn).
+We thank the [H-JEPA authors](https://github.com/kevinghst/H-JEPA) for their models, code and tasks. SHSE software is [MIT-licensed](LICENSE); the [H-JEPA license](third_party/H-JEPA-LICENSE) and original template notices are retained. Manuscript and third-party figure rights are separate.
+
+Questions: [open an issue](https://github.com/suooous/SHSE/issues) or contact [Hejun Wu](mailto:wuhejun@mail.sysu.edu.cn).

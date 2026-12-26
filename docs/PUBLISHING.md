@@ -10,7 +10,7 @@ python -m http.server 8000 --directory website
 
 The included `.github/workflows/pages.yml` builds and deploys this directory through GitHub Pages on `main` changes or manual dispatch. The intended URL is `https://suooous.github.io/SHSE/`; this URL is only live after an authenticated deployment succeeds.
 
-`scripts/publish_github.py` can read `GH_TOKEN` / `GITHUB_TOKEN` from the process environment or an authenticated `gh auth token` session. It checks repository push permission and a clean committed tree, enables Pages with Actions, pushes `HEAD:main` without force and pushes the historical and v1.0.0 tags, then creates the version release. It never prints or persists the token. Use the dry check before running:
+`scripts/publish_github.py` can read `GH_TOKEN` / `GITHUB_TOKEN` from the process environment or an authenticated `gh auth token` session. It checks repository push permission and a clean committed tree, enables Pages with Actions, pushes `HEAD:main` without force and pushes the historical and v1.0.0 tags, updates the About description/homepage and research topics, then creates the version release. It never prints or persists the token. Use the dry check before running:
 
 ```bash
 python scripts/publish_github.py --check

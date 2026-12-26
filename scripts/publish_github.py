@@ -73,7 +73,12 @@ def main():
         if error.code != 409:
             raise
         api(secret, 'repos/' + REPOSITORY + '/pages', 'PUT', {'build_type': 'workflow'})
-    api(secret, 'repos/' + REPOSITORY, 'PATCH', {'homepage': 'https://suooous.github.io/SHSE/'})
+    api(secret, 'repos/' + REPOSITORY, 'PATCH', {
+        'homepage': 'https://suooous.github.io/SHSE/',
+        'description': 'SHSE: short-horizon subgoal execution with long-horizon guidance in frozen hierarchical world models. Code, evaluation and simulation videos.'})
+    api(secret, 'repos/' + REPOSITORY + '/topics', 'PUT', {
+        'names': ['world-models', 'hierarchical-planning', 'model-based-control',
+                  'jepa', 'robotics', 'reproducible-research']})
     api(secret, 'repos/' + REPOSITORY + '/actions/workflows/pages.yml/dispatches', 'POST', {'ref': 'main'})
     try:
         api(secret, 'repos/' + REPOSITORY + '/releases', 'POST', {

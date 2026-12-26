@@ -1,0 +1,40 @@
+{
+  "scope": "Local Markdown preview approximating GitHub README rendering; not a live GitHub screenshot.",
+  "languages": [
+    "English",
+    "Chinese"
+  ],
+  "local_asset_and_document_links_checked": 50,
+  "layouts": [
+    {
+      "language": "en",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "language": "zh",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "language": "zh",
+      "width": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "javascript_errors": [],
+  "failed_local_responses": [],
+  "checks": [
+    "four paper/video images per language",
+    "local files and in-page anchors",
+    "quick-start anchor navigation",
+    "evaluation disclosure",
+    "no horizontal page overflow"
+  ],
+  "github_live_fetch": "Failed with network connection refused; remote page was not verified."
+}
