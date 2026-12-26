@@ -1,19 +1,57 @@
 {
+  "design": "Paper-centered SHSE project page, four published figures",
   "desktop": "1440x1000",
   "mobile": "390x844",
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "paper_figures_loaded": 4,
   "javascript_errors": [],
-  "video": {
-    "time": 1.4737,
-    "duration": 18.55,
-    "ready": 4,
-    "error": null
+  "failed_local_responses": [],
+  "videos": {
+    "rescue": {
+      "time": 0.2136,
+      "duration": 18.55,
+      "ready": 4,
+      "width": 1200,
+      "height": 624,
+      "error": null
+    },
+    "loss": {
+      "time": 0.2137,
+      "duration": 18.55,
+      "ready": 4,
+      "width": 1200,
+      "height": 624,
+      "error": null
+    }
   },
   "tests": [
-    "desktop render",
-    "mobile render",
-    "navigation menu",
-    "guidance tabs",
-    "video decoding and playback",
-    "no horizontal page overflow"
+    "desktop and mobile screenshots",
+    "four responsive widths without page overflow",
+    "all four published figures loaded",
+    "guidance tabs and arrow-key navigation",
+    "full abstract disclosure",
+    "four figure viewers, zoom, Escape and focus restoration",
+    "mobile figure zoom and close button",
+    "both videos decoded and played",
+    "inactive video paused on case switch",
+    "quickstart and citation clipboard copy",
+    "mobile navigation open, anchor jump and close"
   ]
 }

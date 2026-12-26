@@ -1,0 +1,41 @@
+{
+  "paper": "paper/SHSE_v41.pdf",
+  "scope": "Display assets only. No experimental data, paper source or original figures changed.",
+  "figures": [
+    {
+      "source": "paper/figures/framework_v28.pdf",
+      "source_sha256": "9d455da33ae753eac3615720a43133feb6189835478c4aef1c96cf5e8782b201",
+      "output": "website/assets/figures/framework.webp",
+      "output_sha256": "3e942897c27cff7ae8b7916ab7c2986229abbcf1b60925193820620645663fc1",
+      "transformation": "Page 1 rendered at 72 dpi from the published figure PDF and encoded as lossless WebP; no content edits."
+    },
+    {
+      "source": "paper/figures/projection_timing_v21.svg",
+      "source_sha256": "7565e7265749b920ff52ec17496c93fc487bc21ebb091bb68a3eb29da3923d6f",
+      "output": "website/assets/figures/projection-timing.svg",
+      "output_sha256": "7565e7265749b920ff52ec17496c93fc487bc21ebb091bb68a3eb29da3923d6f",
+      "transformation": "Unmodified SVG counterpart of the published paper figure."
+    },
+    {
+      "source": "paper/figures/main_results_v21.svg",
+      "source_sha256": "263c33a29be5b5e07c72fd4a8ed687fab28ad7ebe063d621b42ab389ea731d9a",
+      "output": "website/assets/figures/main-results.svg",
+      "output_sha256": "263c33a29be5b5e07c72fd4a8ed687fab28ad7ebe063d621b42ab389ea731d9a",
+      "transformation": "Unmodified SVG counterpart of the published paper figure."
+    },
+    {
+      "source": "paper/figures/execution_diagnostics_v21.svg",
+      "source_sha256": "0ea6b4e11f1f641e81b3ec14445e345ceba1e6abd4edf67c4aea91673d61e8f6",
+      "output": "website/assets/figures/execution-diagnostics.svg",
+      "output_sha256": "0ea6b4e11f1f641e81b3ec14445e345ceba1e6abd4edf67c4aea91673d61e8f6",
+      "transformation": "Unmodified SVG counterpart of the published paper figure."
+    },
+    {
+      "source": "website/assets/figures/framework.webp",
+      "source_sha256": "3e942897c27cff7ae8b7916ab7c2986229abbcf1b60925193820620645663fc1",
+      "output": "website/assets/figures/framework-small.webp",
+      "output_sha256": "0d26dbe1267b99322e7f775d40ea7e8f1ac0eda21ff85a26fb6015de2f105b24",
+      "transformation": "1120-pixel-wide responsive display copy, Lanczos resize and lossless WebP encoding."
+    }
+  ]
+}

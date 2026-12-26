@@ -17,7 +17,7 @@
 2. 三环境真实模型checkpoint42/task0各12步，覆盖实际中点短L2求解；与历史前12步动作、策略输入哈希、flags逐项完全一致；AntMaze integration state也完全一致。见historical_prefixes.json及各smoke.json。只验收这些方法/任务/前缀，未声称重跑全部1350回合。
 3. AntMaze初验定位Mesa与NVIDIA EGL差异：前10步状态/动作相同，后续像素最大差4级导致重规划分叉。冻结旧适配器在新运行层同样分叉，公开与旧适配器12步动作完全一致。显式使用匹配NVIDIA EGL后历史前12步完全一致；修复加入生产检查及安装文档。保留全部工程输出，累计6次12步、72控制步，环境初始化另计。
 4. wheel安装到与源码无关的临时目录后，可执行结果查询、配置dry-run并从wheel加载唯一骨干模块和初始化资源。见wheel.json。
-5. 浏览器1440桌面、390手机布局、菜单、目标时序切换、视频实际解码与播放通过；无JavaScript错误或横向页面溢出。见browser.json和截图。
+5. 主页重新设计后，浏览器检查覆盖320/390/768/1440四种宽度、四张论文图加载与放大、键盘切换、两段视频实际解码与播放、手机菜单和两种复制按钮；无JavaScript错误、资源404或横向页面溢出。见browser.json和更新后的桌面/首屏/手机截图。
 6. 87个原论文/图表/结果资产与原始Git提交SHA256相同；已保存1350结果汇总和原统计快照核查通过。见original_artifacts.json。
 
 ## 外部状态与限制
@@ -35,3 +35,7 @@ GitHub公共读取可用，但当前环境无GH_TOKEN/GITHUB_TOKEN、gh登录或
 - 视频：website/videos/antmaze-rescue.mp4、antmaze-loss.mp4。
 - 二进制安装包：dist/shse-1.0.0-py3-none-any.whl。
 - 仓库外SHSE_standalone_v1.zip及SHSE_standalone_v1.bundle提供最终源码/视频和Git历史交付。
+
+## 主页视觉修订（2026-12-26）
+
+依照用户反馈重做主页：正式论文标题与作者居中，白底配深绿/铜色，使用论文实际框架图、投影时序图、主结果图和执行诊断图。去除原产品落地页式标语；视频使用两个可直接切换的案例标签。四图均支持弹窗放大、滚动查看与下载；原图/显示副本SHA256见website/assets/figures/provenance.json。框架图提供响应式WebP副本，其他三图保留原SVG字节。此次仅修改展示与网页验收，不改算法、论文、原始图表、统计数据或实验协议。

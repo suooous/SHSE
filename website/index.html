@@ -1,21 +1,174 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models. Paper, research code, simulation comparisons and reproducibility guide."><meta name="theme-color" content="#f9f9f6"><meta property="og:title" content="SHSE — Short plans. Long-horizon guidance."><meta property="og:description" content="Short intermediate planning guided by a frozen hierarchical world model."><meta property="og:type" content="website"><meta property="og:image" content="https://suooous.github.io/SHSE/assets/framework.svg"><title>SHSE | Short-Horizon Planning with Long-Horizon Guidance</title><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="topbar"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#"><img src="assets/mark.svg" width="30" height="30" alt=""><span>SHSE</span></a><button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">Menu</button><div id="nav-links" class="nav-links"><a href="#method">Method</a><a href="#demos">Demos</a><a href="#results">Results</a><a href="#reproduce">Reproduce</a><a class="nav-code" href="https://github.com/suooous/SHSE">GitHub <span aria-hidden="true">↗</span></a></div></nav></header>
-<main id="main"><section class="hero wrap"><div class="eyebrow"><span class="dot"></span> HIERARCHICAL VISUAL WORLD MODELS</div><h1>Short plans.<br><span>Long-horizon guidance.</span></h1><p class="paper-title">SHSE: Short-Horizon Planning with Long-Horizon Guidance<br class="desktop"> in Hierarchical World Models</p><p class="authors">Guojie Wang <span>·</span> Haitao Wang <span>·</span> Guowei Zou <span>·</span> Hejun Wu</p><p class="affiliation">Sun Yat-sen University</p><div class="actions"><a class="button primary" href="assets/paper.pdf">Read the paper <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/suooous/SHSE">Explore the code <span aria-hidden="true">↗</span></a><a class="text-link" href="#demos">Watch the comparison <span aria-hidden="true">↓</span></a></div><div class="hero-caption"><span>Inference-time planning</span><span>Frozen models</span><span>No extra training</span></div><div class="hero-line" aria-hidden="true"></div></section>
-<section id="method" class="section wrap"><div class="section-intro"><p class="section-number">01 / THE IDEA</p><h2>Keep the guidance.<br>Shorten the intermediate plan.</h2><p>A hierarchical world model plans at several temporal scales. SHSE optimizes a single L2 macro-action while scoring its endpoint against an L3 latent goal. The world model and low-level executor stay frozen.</p></div><figure class="framework"><img src="assets/framework.svg" width="1120" height="430" alt="L3 supplies long-range guidance; one-step L2 planning scores its endpoint through dense projection; L1 executes two cached five-step action blocks."><figcaption>One L2 macro-action spans ten physical steps in the evaluated three-level H-JEPA model.</figcaption></figure><div class="schedule"><div><p class="small-label">TWO GUIDANCE SCHEDULES</p><div class="tabs" role="tablist" aria-label="Guidance schedule"><button role="tab" id="tab-p" aria-selected="true" aria-controls="schedule-panel" data-method="p">SHSE-P <span>persistent</span></button><button role="tab" id="tab-r" aria-selected="false" aria-controls="schedule-panel" data-method="r" tabindex="-1">SHSE-R <span>refreshed</span></button></div><p id="schedule-description">Retain the existing L3 target at the midpoint of the guidance window.</p></div><div id="schedule-panel" role="tabpanel" aria-labelledby="tab-p"><div class="timeline"><span class="timeline-target">L3 target A</span><span class="timeline-target" id="second-target">L3 target A</span></div><div class="timeline-labels"><span>0 steps</span><span>10 · short solve</span><span>20</span></div></div></div></section>
-<section id="demos" class="section demos"><div class="wrap"><div class="section-intro"><p class="section-number">02 / IN SIMULATION</p><h2>Watch the execution unfold.</h2><p>The same Visual AntMaze task, checkpoint and physical-step timeline. SHSE-P reaches the goal at step 222; the native policy does not succeed within its 350-step budget.</p></div><div class="video-shell"><video controls playsinline preload="metadata" poster="videos/antmaze-rescue.jpg" aria-label="Saved-state comparison of native H-JEPA and SHSE-P on AntMaze task 8"><source src="videos/antmaze-rescue.mp4" type="video/mp4">Your browser does not support embedded video. <a href="videos/antmaze-rescue.mp4">Download the comparison.</a></video></div><div class="video-meta"><span><i class="blue-dot"></i> AntMaze · task 8 · checkpoint 42</span><a href="videos/antmaze-rescue.json">Video provenance ↗</a></div><details class="counterexample"><summary>Inspect a counterexample: native succeeds, SHSE-P fails <span aria-hidden="true">+</span></summary><p>Task 26 illustrates a loss: native succeeds at step 219, while SHSE-P exhausts the 350-step budget. These two post-hoc examples illustrate behavior; aggregate results are below.</p><video controls playsinline preload="none" poster="videos/antmaze-loss.jpg" aria-label="Counterexample on AntMaze task 26"><source src="videos/antmaze-loss.mp4" type="video/mp4"></video><a href="videos/antmaze-loss.json">Counterexample provenance ↗</a></details><p class="media-note">Videos render recorded simulator states at a higher display resolution. No new policy rollout or physics stepping is used to create these comparisons. Playback follows physical steps and does not measure planning speed.</p></div></section>
-<section id="results" class="section wrap"><div class="section-intro"><p class="section-number">03 / THE EVALUATION</p><h2>Three environments.<br>One frozen planning interface.</h2><p>Paired local evaluation against native H-JEPA L3. Each cell contains three fixed checkpoints on the same 50 tasks.</p></div><div class="table-wrap"><table><caption class="sr-only">Full-task success rate, percent</caption><thead><tr><th scope="col">Method</th><th scope="col">Visual AntMaze</th><th scope="col">FourRoom</th><th scope="col">Push-T</th></tr></thead><tbody><tr><th scope="row">Native H-JEPA L3</th><td>74.00</td><td>91.33</td><td>10.67</td></tr><tr class="method-row"><th scope="row">SHSE-P <small>persistent</small></th><td><strong>78.67</strong></td><td>95.33</td><td><strong>11.33</strong></td></tr><tr class="method-row"><th scope="row">SHSE-R <small>refreshed</small></th><td>78.00</td><td><strong>96.67</strong></td><td>10.00</td></tr></tbody></table></div><p class="table-note">Success rate (%), 150 checkpoint-task outcomes per cell. Physical-step budgets: 350 / 210 / 90. Checkpoint seeds: 42, 43, 44.</p><div class="result-context"><h3>Read the evidence in context.</h3><p>Gains concentrate in navigation. AntMaze's paired intervals include zero and its task panel was also used during development. FourRoom's unadjusted intervals exclude zero, while multiplicity-adjusted lower bounds reach zero. Push-T establishes no net benefit. Navigation inference clusters by task; overlapping Push-T windows cluster by 21 source episodes.</p><a class="text-link" href="https://github.com/suooous/SHSE/blob/main/docs/PROTOCOL.md">Protocol and saved results ↗</a></div></section>
-<section id="reproduce" class="section reproduce"><div class="wrap reproduce-grid"><div><p class="section-number">04 / RUN IT YOURSELF</p><h2>From the paper<br>to a working example.</h2><p>A standalone Python package, named environment configurations, verified assets and one evaluation entry point.</p><a class="button secondary" href="https://github.com/suooous/SHSE#installation">Installation & reproduction ↗</a></div><div class="code-card"><div class="code-header"><span>Inspect the released results · Python 3.11</span><button class="copy" data-copy="quickstart" aria-label="Copy quick start commands">Copy</button></div><pre id="quickstart"><code>git clone https://github.com/suooous/SHSE.git
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models. Research paper, method, results, simulation videos and code.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="SHSE: Short-Horizon Planning with Long-Horizon Guidance">
+  <meta property="og:description" content="Short-Horizon Subgoal Execution in frozen hierarchical world models. Paper, figures, simulation videos and research code.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://suooous.github.io/SHSE/assets/figures/framework.webp">
+  <meta property="og:url" content="https://suooous.github.io/SHSE/">
+  <title>SHSE | Short-Horizon Planning with Long-Horizon Guidance</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="wordmark" href="#main" aria-label="SHSE home">SHSE<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation"><span></span><span></span></button>
+      <div id="nav-links" class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#method">Method</a>
+        <a href="#demos">Videos</a>
+        <a href="#results">Results</a>
+        <a href="#reproduce">Code</a>
+        <a href="#citation">Citation</a>
+      </div>
+      <a class="header-code" href="https://github.com/suooous/SHSE" aria-label="SHSE on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7m12 5v-3.9c0-1.1-.4-1.7-.8-2.1 2.7-.3 5.5-1.3 5.5-6a4.7 4.7 0 0 0-1.3-3.3c.2-.8.2-1.8-.1-3 0 0-1-.3-3.4 1.3a11.8 11.8 0 0 0-6.2 0C6.3 2.7 5.3 3 5.3 3c-.3 1.2-.3 2.2-.1 3a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6-.4.4-.8 1-.8 2.1v3.9"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="project-title">
+      <p class="research-label">Short-Horizon Subgoal Execution</p>
+      <h1 id="project-title"><em>SHSE:</em> Short-Horizon Planning<br class="title-break"> with Long-Horizon Guidance<br class="title-break"> in Hierarchical World Models</h1>
+      <div class="authors"><span>Guojie Wang</span><span>Haitao Wang</span><a href="https://guowei-zou.github.io/Guowei-Zou/">Guowei Zou</a><a href="mailto:wuhejun@mail.sysu.edu.cn">Hejun Wu<sup>*</sup></a></div>
+      <p class="affiliation">Sun Yat-sen University <span>·</span> <small>* Corresponding author</small></p>
+      <div class="resource-links">
+        <a class="resource primary" href="assets/paper.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v6h5M8 13h8M8 17h6"/></svg>Paper</a>
+        <a class="resource" href="https://github.com/suooous/SHSE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>Code</a>
+        <a class="resource" href="#demos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/></svg>Videos</a>
+      </div>
+      <figure class="paper-figure hero-figure">
+        <a class="figure-open" href="assets/figures/framework.webp" data-figure data-title="SHSE in a frozen hierarchical world model" aria-label="Enlarge the SHSE framework figure">
+          <img src="assets/figures/framework-small.webp" srcset="assets/figures/framework-small.webp 1120w, assets/figures/framework.webp 2705w" sizes="(max-width: 760px) calc(100vw - 60px), (max-width: 1216px) calc(100vw - 112px), 1120px" width="2705" height="1015" fetchpriority="high" alt="The SHSE framework from the paper. L3 supplies a long-horizon goal; L2 searches for one macro-action and scores its endpoint through dense upper-level projection; frozen L1 executes the control. A latent-space schematic contrasts a replaced native planning tail with SHSE's next segment.">
+          <span class="enlarge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span>
+        </a>
+        <figcaption><span class="figure-label">Framework</span><span>One intermediate macro-action, scored against an upper-level latent goal. All pretrained weights remain frozen.</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="overview" class="section container overview" aria-labelledby="overview-title">
+      <div class="section-side"><p class="section-kicker">Overview</p><h2 id="overview-title">Short-horizon<br>subgoal execution</h2></div>
+      <div class="overview-body">
+        <p class="lead">A long-horizon goal can stay useful even when the next action needs replanning.</p>
+        <p>SHSE focuses intermediate search on the next executable segment. It optimizes one latent macro-action, scores the predicted endpoint against a high-level subgoal through dense projection, and delegates physical control to the existing low-level executor.</p>
+        <p>The method reuses a frozen three-level H-JEPA model. Planning length and target updating are specified separately, supporting both persistent and refreshed upper-level guidance without additional training.</p>
+        <details class="abstract-details">
+          <summary>Read the full abstract <span class="plus" aria-hidden="true">+</span></summary>
+          <div class="abstract-text">
+            <p>In long-horizon tasks, an overarching goal can remain stable while the path toward it is revised during execution. An action with limited immediate progress may prepare a later step, yet replanning can replace the continuation on which its value depends. We study how intermediate planning should coordinate its reliance on predicted continuations with selecting the next executable action in hierarchical world models. We propose Short-Horizon Subgoal Execution (SHSE), a training-free method that focuses intermediate search on the next executable segment while preserving upper-level goal guidance. SHSE optimizes one latent macro-action, scores its predicted endpoint against a high-level subgoal via dense upper-level projection, and delegates physical execution to the existing low-level controller. Planning length and goal updating are specified separately, supporting persistent and refreshed targets within one interface.</p>
+            <p>Using frozen H-JEPA models, SHSE achieves positive success-rate gains over the locally reproduced native baseline on two visual navigation benchmarks: persistent SHSE improves success by 4.67 percentage points on Visual AntMaze and 4.00 points on FourRoom, while refreshed SHSE improves success by 4.00 and 5.33 points, respectively. AntMaze paired intervals include zero, and the contact-rich Push-T manipulation task shows no established net benefit. Controlled AntMaze comparisons favor the short/dense configuration and distinguish explicit intermediate planning from skip routing. A shared-prefix diagnostic further shows that retaining the original second-segment request improves twenty-step local progress over native refresh, whereas additional optimization on the matched compute subset does not establish a gain. These findings provide controlled evidence that continuation replacement can be an active source of local execution degradation under replanning.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="method" class="section container method" aria-labelledby="method-title">
+      <div class="section-heading"><div><p class="section-kicker">Method</p><h2 id="method-title">Planning the next executable segment</h2></div><a class="quiet-link" href="assets/paper.pdf">Read the paper <span aria-hidden="true">↗</span></a></div>
+      <div class="method-grid">
+        <div class="method-copy">
+          <h3>Dense endpoint projection</h3>
+          <p>Dense cross-level projection makes the one-step L2 endpoint visible to the L3 objective. The unchanged L1 controller executes ten physical steps through two cached five-step action blocks.</p>
+          <h3>Two target schedules</h3>
+          <div class="variant-tabs" role="tablist" aria-label="Guidance schedule">
+            <button id="guidance-p" role="tab" aria-selected="true" aria-controls="guidance-panel" data-guidance="p">SHSE-P</button>
+            <button id="guidance-r" role="tab" aria-selected="false" aria-controls="guidance-panel" tabindex="-1" data-guidance="r">SHSE-R</button>
+          </div>
+          <div id="guidance-panel" role="tabpanel" aria-labelledby="guidance-p" tabindex="0">
+            <p id="guidance-description"><strong>Persistent guidance.</strong> Retain the existing L3 target at the midpoint of the guidance window.</p>
+            <div class="guidance-track" aria-hidden="true"><span>Target A</span><span id="next-target">Target A</span></div>
+            <div class="track-labels" aria-hidden="true"><span>0 steps</span><span>10 · short solve</span><span>20</span></div>
+          </div>
+        </div>
+        <figure class="paper-figure timing-figure">
+          <a class="figure-open" href="assets/figures/projection-timing.svg" data-figure data-title="Projection and target timing" aria-label="Enlarge the projection and target timing figure">
+            <img src="assets/figures/projection-timing.svg" width="1630" height="580" loading="lazy" alt="Paper figure contrasting native stride-two projection, which omits the one-step endpoint, with SHSE's dense stride-one projection. A second panel shows persistent and refreshed targets at the midpoint of the execution window.">
+            <span class="enlarge" aria-hidden="true">+</span>
+          </a>
+          <figcaption><span class="figure-label">Projection & timing</span><span>Keep the short endpoint visible to upper-level guidance; specify when the target is updated.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="demos" class="section simulation" aria-labelledby="demos-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">Simulation</p><h2 id="demos-title">Visual AntMaze</h2></div><p class="section-aside">Native H-JEPA and SHSE-P on the same task,<br>checkpoint and physical-step timeline.</p></div>
+        <div class="demo-tabs" role="tablist" aria-label="Simulation comparison">
+          <button id="demo-rescue" role="tab" aria-selected="true" aria-controls="panel-rescue" data-demo="rescue"><span class="case-dot rescue-dot" aria-hidden="true"></span>A rescued trajectory <small>Task 08</small></button>
+          <button id="demo-loss" role="tab" aria-selected="false" aria-controls="panel-loss" tabindex="-1" data-demo="loss"><span class="case-dot loss-dot" aria-hidden="true"></span>A counterexample <small>Task 26</small></button>
+        </div>
+        <div class="demo-panel" id="panel-rescue" role="tabpanel" aria-labelledby="demo-rescue" tabindex="0">
+          <div class="video-frame"><video controls playsinline preload="metadata" poster="videos/antmaze-rescue.jpg" aria-label="Native H-JEPA versus SHSE-P on AntMaze task 8"><source src="videos/antmaze-rescue.mp4" type="video/mp4">Your browser does not support embedded video. <a href="videos/antmaze-rescue.mp4">Download the rescue video.</a></video></div>
+          <div class="demo-caption"><p><span class="outcome-label">Native</span> Failure at 350 <span class="caption-divider">/</span> <span class="outcome-label shse-label">SHSE-P</span> Success at 222</p><a href="videos/antmaze-rescue.json">Source & settings <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="demo-panel" id="panel-loss" role="tabpanel" aria-labelledby="demo-loss" tabindex="0" hidden>
+          <div class="video-frame"><video controls playsinline preload="none" poster="videos/antmaze-loss.jpg" aria-label="Counterexample: native H-JEPA versus SHSE-P on AntMaze task 26"><source src="videos/antmaze-loss.mp4" type="video/mp4">Your browser does not support embedded video. <a href="videos/antmaze-loss.mp4">Download the counterexample video.</a></video></div>
+          <div class="demo-caption"><p><span class="outcome-label">Native</span> Success at 219 <span class="caption-divider">/</span> <span class="outcome-label shse-label">SHSE-P</span> Failure at 350</p><a href="videos/antmaze-loss.json">Source & settings <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="simulation-note"><p>Two post-hoc qualitative cases from checkpoint 42. Recorded simulator states are rendered at higher resolution, with one physical step per frame at 20 fps. Playback does not measure planning speed.</p><a href="videos/antmaze-rescue.mp4" download>Download rescue</a><a href="videos/antmaze-loss.mp4" download>Download counterexample</a></div>
+      </div>
+    </section>
+
+    <section class="section container execution" aria-labelledby="execution-title">
+      <div class="section-heading"><div><p class="section-kicker">Execution analysis</p><h2 id="execution-title">Paths, observations and latent tracking</h2></div></div>
+      <figure class="paper-figure execution-figure">
+        <a class="figure-open" href="assets/figures/execution-diagnostics.svg" data-figure data-title="Execution and tracking in Visual AntMaze" aria-label="Enlarge the execution and tracking figure">
+          <img src="assets/figures/execution-diagnostics.svg" width="1572" height="766" loading="lazy" alt="Paper execution diagnostic: native and SHSE-P paths for checkpoint 42, task 8, with original visual observations. The third panel compares latent tracking error for all 19 rescues and 12 losses in the saved audit.">
+          <span class="enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption><span class="figure-label">Execution & tracking</span><span>The task-8 rescue and its original observations. The tracking panel includes all 19 rescues and 12 losses in the saved audit; it conditions on discordant outcomes.</span></figcaption>
+      </figure>
+      <p class="execution-note">Both methods share the first ten physical steps. The SHSE observation at <i>t</i> = 160 precedes success at step 222. In the right panel, points below the diagonal indicate lower SHSE error to the stored L3 target at the first intervention's original deadline.</p>
+    </section>
+
+    <section id="results" class="section results" aria-labelledby="results-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">Evaluation</p><h2 id="results-title">Results across visual control tasks</h2></div><p class="section-aside">Three frozen checkpoints.<br>The same 50 tasks in each environment.</p></div>
+        <figure class="paper-figure results-figure">
+          <a class="figure-open" href="assets/figures/main-results.svg" data-figure data-title="Full-task performance and paired outcomes" aria-label="Enlarge the main results figure">
+            <img src="assets/figures/main-results.svg" width="1590" height="670" loading="lazy" alt="Paper results figure. Left: full-task success for native H-JEPA, SHSE-P and SHSE-R across AntMaze, FourRoom and Push-T, with three checkpoint markers. Right: paired rescues and losses for each SHSE variant.">
+            <span class="enlarge" aria-hidden="true">+</span>
+          </a>
+          <figcaption><span class="figure-label">Full-task performance</span><span>Success over 150 outcomes per bar. Matched losses extend left and rescues right; markers show the three fixed checkpoints.</span></figcaption>
+        </figure>
+        <div class="results-bottom">
+          <div class="results-commentary"><h3>Gains concentrate in navigation.</h3><p>AntMaze's paired intervals include zero. FourRoom improves under both target schedules; its unadjusted intervals exclude zero, while multiplicity-adjusted lower bounds reach zero. Push-T establishes no net benefit.</p><a class="quiet-link" href="https://github.com/suooous/SHSE/blob/main/docs/PROTOCOL.md">Protocol and saved results <span aria-hidden="true">↗</span></a></div>
+          <div class="table-wrap"><table><caption>Full-task success <span>(%)</span></caption><thead><tr><th scope="col">Method</th><th scope="col">AntMaze</th><th scope="col">FourRoom</th><th scope="col">Push-T</th></tr></thead><tbody><tr><th scope="row">Native H-JEPA</th><td>74.00</td><td>91.33</td><td>10.67</td></tr><tr><th scope="row">SHSE-P</th><td><strong>78.67</strong></td><td>95.33</td><td><strong>11.33</strong></td></tr><tr><th scope="row">SHSE-R</th><td>78.00</td><td><strong>96.67</strong></td><td>10.00</td></tr></tbody></table></div>
+        </div>
+        <details class="protocol-details"><summary>Evaluation protocol and uncertainty <span class="plus" aria-hidden="true">+</span></summary><p>Each cell contains 150 checkpoint-task outcomes: checkpoint seeds 42, 43 and 44, each evaluated on the same 50 tasks. Physical-step budgets are 350 for Visual AntMaze, 210 for FourRoom and 90 for Push-T. Navigation inference clusters by task; overlapping Push-T windows cluster by 21 source episodes. The AntMaze task panel was reused during development. The paper reports unadjusted 95% task-cluster bootstrap intervals and multiplicity-adjusted qualifications. These figures show saved paper outcomes, not a new full-task rerun.</p></details>
+      </div>
+    </section>
+
+    <section id="reproduce" class="section container reproduce" aria-labelledby="reproduce-title">
+      <div class="reproduce-copy"><p class="section-kicker">Code & reproduction</p><h2 id="reproduce-title">Run SHSE</h2><p>The standalone package includes named configurations for all three environments, verified model assets and an evaluation entry point.</p><div class="documentation-links"><a href="https://github.com/suooous/SHSE/blob/main/docs/INSTALL.md">Installation <span aria-hidden="true">↗</span></a><a href="https://github.com/suooous/SHSE/blob/main/docs/REPRODUCING.md">Reproduction guide <span aria-hidden="true">↗</span></a></div></div>
+      <div class="code-block"><div class="code-header"><span>Inspect saved results · Python 3.11</span><button data-copy="quickstart" class="copy-button" aria-label="Copy quick start commands"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg><span>Copy</span></button></div><pre id="quickstart"><code>git clone https://github.com/suooous/SHSE.git
 cd SHSE
 pip install -e .
-shse results</code></pre><div class="code-footer">Model evaluation uses the <code>eval</code> extra, CUDA and downloaded assets. See the reproduction guide for a bounded smoke run and full paper configurations.</div></div></div></section>
-<section id="citation" class="section wrap citation"><div><p class="section-number">05 / REFERENCE</p><h2>Build on SHSE.</h2><p>Author manuscript · v41</p><a href="mailto:wuhejun@mail.sysu.edu.cn">Contact the corresponding author ↗</a></div><div class="citation-code"><div class="code-header"><span>BibTeX</span><button class="copy" data-copy="bibtex" aria-label="Copy BibTeX citation">Copy</button></div><pre id="bibtex"><code>@misc{wang2026shse,
-  title = {SHSE: Short-Horizon Planning with
-    Long-Horizon Guidance in Hierarchical World Models},
+shse results</code></pre><p class="code-note">Model evaluation uses the <code>eval</code> extra, CUDA and downloaded assets. The reproduction guide covers a bounded smoke run and the full paper configurations.</p></div>
+    </section>
+
+    <section id="citation" class="section container citation" aria-labelledby="citation-title">
+      <div><p class="section-kicker">Reference</p><h2 id="citation-title">Citation</h2><p>Author manuscript, 2026.</p><a class="quiet-link" href="mailto:wuhejun@mail.sysu.edu.cn">Contact the corresponding author <span aria-hidden="true">↗</span></a></div>
+      <div class="code-block citation-block"><div class="code-header"><span>BibTeX</span><button data-copy="bibtex" class="copy-button" aria-label="Copy BibTeX citation"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg><span>Copy</span></button></div><pre id="bibtex"><code>@misc{wang2026shse,
+  title = {SHSE: Short-Horizon Planning with Long-Horizon
+    Guidance in Hierarchical World Models},
   author = {Wang, Guojie and Wang, Haitao and
     Zou, Guowei and Wu, Hejun},
   year = {2026},
   howpublished = {Author manuscript},
   url = {https://github.com/suooous/SHSE}
-}</code></pre></div></section></main>
-<footer class="footer wrap"><a class="brand" href="#"><img src="assets/mark.svg" width="24" height="24" alt=""><span>SHSE</span></a><span>Sun Yat-sen University · 2026</span><div><a href="assets/paper.pdf">Paper</a><a href="https://github.com/suooous/SHSE">Code</a><a href="https://github.com/kevinghst/H-JEPA">Built on H-JEPA ↗</a></div></footer><div class="sr-only" id="copy-status" role="status" aria-live="polite"></div></body></html>
+}</code></pre></div>
+    </section>
+  </main>
+
+  <footer class="site-footer container"><div><a class="wordmark" href="#main">SHSE<span>.</span></a><p>Sun Yat-sen University · 2026</p></div><div class="footer-links"><a href="assets/paper.pdf">Paper</a><a href="https://github.com/suooous/SHSE">GitHub</a><a href="https://github.com/kevinghst/H-JEPA">H-JEPA</a><a href="assets/figures/provenance.json">Figure sources</a></div></footer>
+  <dialog id="figure-viewer" class="figure-viewer" aria-labelledby="viewer-title"><div class="viewer-toolbar"><h2 id="viewer-title">Paper figure</h2><div><button id="viewer-zoom" type="button">Zoom in</button><a id="viewer-download" href="assets/figures/framework.webp" download>Download</a><button id="viewer-close" type="button" aria-label="Close figure viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></div><div id="viewer-stage" class="viewer-stage"><img id="viewer-image" alt=""></div></dialog>
+  <div id="copy-status" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>
