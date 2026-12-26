@@ -1,0 +1,19 @@
+{
+  "desktop": "1440x1000",
+  "mobile": "390x844",
+  "javascript_errors": [],
+  "video": {
+    "time": 1.4737,
+    "duration": 18.55,
+    "ready": 4,
+    "error": null
+  },
+  "tests": [
+    "desktop render",
+    "mobile render",
+    "navigation menu",
+    "guidance tabs",
+    "video decoding and playback",
+    "no horizontal page overflow"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "environment": "pusht",
+  "method": "shse_r",
+  "checkpoint_seed": 42,
+  "task": 0,
+  "protocol": "paired-v41",
+  "status": "smoke_completed",
+  "success": false,
+  "steps": 12,
+  "error": null,
+  "model_sha256": "98cc1a3849630ffab96f10fd4cab12ce7e689bcae719a4d76aff8c5cf1958f48",
+  "side_calls": 1,
+  "native_seconds": 34.76595573499799,
+  "side_seconds": 4.629588103387505,
+  "side_restored": true,
+  "elapsed_seconds": 40.37112580705434,
+  "trajectory_sha256": "8cbe9cdad18569dc98b640bdfb6bc6e1b45c94e0f28cce5d0cda6f881326cd93",
+  "runtime": {
+    "python": "3.11.13",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "gpu": "Tesla V100S-PCIE-32GB"
+  }
+}

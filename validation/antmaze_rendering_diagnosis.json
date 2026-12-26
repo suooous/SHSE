@@ -1,0 +1,10 @@
+{
+  "reference_vs_public_actions_exact": true,
+  "software_rendering_initial_ten_actions_and_states_exact_to_history": true,
+  "subsequent_observation_max_channel_difference": 4,
+  "resolution": "Use matching NVIDIA EGL; final 12-step historical comparison is fully exact.",
+  "additional_engineering_runs": 3,
+  "total_engineering_runs": 6,
+  "total_control_steps": 72,
+  "initialization_steps": "Not included in control-step count; no training or full-task evaluation."
+}

@@ -1,5 +1,5 @@
 TECTONIC ?= tectonic
-.PHONY: paper paper-offline verify results environment
+.PHONY: paper paper-offline verify results test preview
 paper:
 	mkdir -p paper/build
 	cd paper && $(TECTONIC) --keep-logs --outdir build main.tex
@@ -9,6 +9,8 @@ paper-offline:
 verify:
 	python verify_materials.py
 results:
-	python scripts/summarize_results.py
-environment:
-	python scripts/check_environment.py
+	python -m shse results
+test:
+	python -m pytest -q
+preview:
+	python -m http.server 8000 --directory website

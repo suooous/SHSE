@@ -1,0 +1,29 @@
+{
+  "case": "loss",
+  "task": 26,
+  "checkpoint_seed": 42,
+  "fps": 20,
+  "frame_count": 371,
+  "source_sha256": "b5b9d3642fb847319b928e080f48ca1ca0ed6853ffcf4669cc95d73297e38271",
+  "scene_sha256": "cf1c08603c1f2fc313cac0cabacc7fd9fc0b091649278745c896e081e2934ee2",
+  "video_sha256": "0fe5daaab795b637db9b84300926bfdd2bcb2adad2e6f963ba26720ccc852813",
+  "method": "Existing integration states restored with mj_setState + mj_forward; no policy calls or mj_step.",
+  "graphics": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "Tesla V100S-PCIE-32GB/PCIe/SSE2",
+    "version": "4.6.0 NVIDIA 550.163.01"
+  },
+  "camera": "back",
+  "display": "560x420 per panel; goal sphere overlay; equal physical-step playback; one-second final hold.",
+  "outcomes": {
+    "native": {
+      "success": true,
+      "last_step": 219
+    },
+    "shse_p": {
+      "success": false,
+      "last_step": 350
+    }
+  },
+  "scope": "Post-hoc qualitative case. See docs/VIDEOS.md; not a representative sample or planning-speed measurement."
+}

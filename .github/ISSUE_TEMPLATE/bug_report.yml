@@ -1,0 +1,22 @@
+name: Reproduction or software issue
+description: Report a problem installing, running, or reproducing SHSE.
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and expected behavior
+      description: Include the environment, method, checkpoint seed and task IDs.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Runtime and version
+      description: SHSE commit/version, OS, Python/PyTorch, GPU/driver, graphics vendor.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error and result receipt
+      description: Paste the traceback and relevant result.json fields. Remove secrets and personal paths.

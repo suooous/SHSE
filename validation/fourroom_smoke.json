@@ -1,0 +1,24 @@
+{
+  "environment": "fourroom",
+  "method": "shse_p",
+  "checkpoint_seed": 42,
+  "task": 0,
+  "protocol": "paired-v41",
+  "status": "smoke_completed",
+  "success": false,
+  "steps": 12,
+  "error": null,
+  "model_sha256": "d40d9f06279c4840e92330923dee437e7742df86bffb985285abf78f2f315163",
+  "side_calls": 1,
+  "native_seconds": 19.739287705160677,
+  "side_seconds": 3.856724128127098,
+  "side_restored": true,
+  "elapsed_seconds": 24.472179301083088,
+  "trajectory_sha256": "20a9c41e39cdb7cabc3185e6ca9ae2e80df34110a6877e01dc7f7586fb5b500d",
+  "runtime": {
+    "python": "3.11.13",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "gpu": "Tesla V100S-PCIE-32GB"
+  }
+}

@@ -5,123 +5,135 @@
 ### Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models
 
 Guojie Wang · Haitao Wang · Guowei Zou · Hejun Wu<br>
-Sun Yat-sen University, Guangzhou, China
+Sun Yat-sen University
 
-[**Paper (PDF)**](paper/SHSE_v41.pdf) · [**中文**](README_zh.md) · [**Installation**](docs/INSTALL.md) · [**Code & Data**](docs/CODE_AND_DATA.md) · [**Citation**](#citation)
+[**Project page**](https://suooous.github.io/SHSE/) · [**Paper**](paper/SHSE_v41.pdf) · [**Videos**](website/videos) · [**中文**](README_zh.md)
 
-**Short intermediate planning, with long-range guidance from a frozen hierarchical world model.**
+**One short intermediate planning step, guided by a frozen long-horizon world model.**
 
 </div>
 
-## Overview
+![SHSE framework](website/assets/framework.svg)
 
-Hierarchical world models plan at multiple temporal scales. When only the first segment of an intermediate plan is executed before replanning, optimizing its remaining continuation can influence an action sequence that will later be replaced.
+SHSE optimizes a single L2 latent macro-action while retaining L3 endpoint guidance through dense cross-level projection. The world model and L1 executor remain frozen; no additional training is required. **SHSE-P** retains the upper target; **SHSE-R** refreshes it at the midpoint.
 
-**Short-Horizon Subgoal Execution (SHSE)** addresses this planning–execution mismatch at inference time. It optimizes one L2 latent macro-action while retaining L3 endpoint guidance through dense cross-level projection. The world model and L1 executor remain frozen; SHSE requires no additional training.
+This release implements the **v41 author manuscript**. Later local research manuscripts are separate work. The original source/configuration snapshots remain available at [the historical commit](https://github.com/suooous/SHSE/tree/e920ad4d5a8f751cf232b7942efb0256f29f8568); the runtime uses a standalone package and one frozen H-JEPA backbone. [Implementation provenance](docs/provenance/implementation.json).
 
-<p align="center">
-  <img src="assets/framework.jpg" alt="SHSE framework: a one-step L2 solve retains L3 endpoint scoring, compared with native planning and its replaced continuation." width="100%">
-</p>
+## Installation
 
-- **Long-range guidance:** L3 supplies a latent subgoal; dense projection lets the short L2 solve score its endpoint in L3 space.
-- **Short intermediate execution:** one L2 macro-action spans 10 physical steps, executed as two cached five-step action blocks by L1.
-- **Explicit target timing:** persistent SHSE (**SHSE-P**, archive ID `FIXED`) retains its target within the guidance window; refreshed SHSE (**SHSE-R**, `N1`) refreshes it at the midpoint.
-
-See the [method and algorithm](paper/sections/03_method.tex) for the objective, eligibility rules, state restoration, and target schedule. The released manuscript is the **v41 author manuscript**.
-
-## Main results
-
-Success rates (%) on the paired local three-level H-JEPA evaluation:
-
-| Method | Visual AntMaze | FourRoom | Push-T |
-| :--- | ---: | ---: | ---: |
-| Native H-JEPA L3 | 74.00 | 91.33 | 10.67 |
-| SHSE-P (`FIXED`) | **78.67** | 95.33 | **11.33** |
-| SHSE-R (`N1`) | 78.00 | **96.67** | 10.00 |
-
-<p align="center">
-  <img src="paper/figures/main_results_v21.png" alt="Success rates and paired rescue/loss counts for native H-JEPA and the two SHSE variants on three environments." width="100%">
-</p>
-
-Each cell contains **150 checkpoint–task outcomes**: checkpoints 42/43/44 on the same 50 tasks. Budgets are 350/210/90 physical steps for AntMaze/FourRoom/Push-T. Comparisons use our local native L3 baseline with matched inputs and solver settings.
-
-Gains concentrate in navigation. FourRoom's unadjusted paired 95% intervals exclude zero, while the corresponding multiplicity-adjusted lower bounds reach zero. AntMaze's paired intervals include zero, and its task panel was also used during method development. Push-T establishes no net benefit. The paper includes interface controls, continuation analyses, and separate native-protocol sensitivity checks; see [protocol and data coverage](docs/CODE_AND_DATA.md).
-
-## Quick start
-
-### Inspect the released evidence
-
-These commands need only Python's standard library and launch no model or simulator:
+Python **3.11** is required. Reading saved results needs only the standard library:
 
 ```bash
 git clone https://github.com/suooous/SHSE.git
 cd SHSE
-python verify_materials.py
-python scripts/summarize_results.py
-python reproducibility/v30_snapshot/verify_package.py
+python -m pip install -e .
+shse results
 ```
 
-The summary command checks source hashes and checkpoint–task identities, then reconstructs the table above and displays the saved paired 95% intervals. It does not generate new experimental outcomes or rerun the bootstrap.
-
-### Configure the evaluation dependencies
-
-The archived H-JEPA code declares **Python 3.11** and **PyTorch 2.7.1**. A Linux/CUDA 11.8 setup matching the inspected V100 reference environment is:
+For model evaluation on Linux/CUDA, install the matching PyTorch wheels and evaluation dependencies:
 
 ```bash
-conda create -n shse python=3.11.13 -y
-conda activate shse
-python -m pip install --upgrade pip
 python -m pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 \
   --index-url https://download.pytorch.org/whl/cu118
-python -m pip install -r requirements/eval.txt
-python scripts/check_environment.py
+python -m pip install -e '.[eval,video]'
+export MUJOCO_GL=egl
+export PYOPENGL_PLATFORM=egl
 ```
 
-[Installation instructions](docs/INSTALL.md) cover headless rendering, source imports, upstream checkpoint/task downloads, and historical path dependencies. The requirements reconstruct the declared dependency set; they are not an exact historical lockfile.
+The dependency declarations reconstruct the reference stack; they are not an exact historical environment lock. See [installation](docs/INSTALL.md) for graphics libraries, runtime requirements and troubleshooting.
 
-**Evaluation status:** this release includes historical implementations and frozen configurations. Checkpoints, full task banks, parent-run receipts, and path adaptation are still required for fresh evaluation. An end-to-end evaluator for a clean checkout has not been validated. The environment check verifies installed metadata and module discovery only.
+## Run a working example
 
-### Build the paper
-
-Install [Tectonic](https://tectonic-typesetting.github.io/), then run:
+Fetch the seed-42 checkpoint, its normalizer and the official task file. Downloads are SHA256-checked and reused when already valid:
 
 ```bash
-make paper
-# After the required TeX packages have been cached:
-make paper-offline
+shse assets fetch --environment fourroom --assets ./data
+shse evaluate --environment fourroom --method shse_p \
+  --checkpoint-seed 42 --tasks 0 --assets ./data \
+  --output ./outputs/fourroom-smoke --max-steps 12 --record-video
 ```
 
-Output: `paper/build/main.pdf`. These targets compile the saved v41 tables and figures. Some historical regeneration scripts use original workspace paths or older display labels; see [paper and figure tooling](docs/INSTALL.md#paper-and-figures) before using them.
+The smoke run reaches the midpoint short L2 solve. It writes configuration, progress, trajectory, planner events, an observation video and a result receipt. Its status is `smoke_completed`; it is excluded from full-task statistics. The default per-task wall-clock limit is one hour and can be changed with `--max-seconds`. Existing task output directories are never overwritten. A file named `STOP` in the output root requests a stop before the next action.
+
+Replace `fourroom` with `antmaze` or `pusht` after fetching that environment's assets. Public method names are `native`, `shse_p`, `shse_r`. Evaluation requires a CUDA GPU; AntMaze also requires NVIDIA EGL (the runner checks the renderer). To inspect a configuration without downloading or running anything:
+
+```bash
+shse evaluate --config configs/antmaze/shse_r.json \
+  --tasks 0 --output ./outputs/preview --dry-run
+```
+
+## Reproduce the full-task experiments
+
+```bash
+shse assets fetch --environment antmaze --checkpoint-seeds 42 43 44 --assets ./data
+shse evaluate --config configs/antmaze/shse_p.json \
+  --checkpoint-seed 42 --assets ./data --output ./outputs/antmaze-shse-p-s42
+shse results --directory ./outputs
+```
+
+Omitting `--max-steps` uses the original full episode budget. The configuration above selects tasks 0–49. Run the three methods and three checkpoint seeds in each environment. [Reproduction guide](docs/REPRODUCING.md) describes the exact matrix and provides a bounded launcher. `python scripts/reproduce.py --assets ./data --output ./outputs --dry-run` prints all 27 commands. Full paper reruns are expensive and are not triggered by installation or CI.
+
+## Results
+
+Success rate (%), 150 checkpoint–task outcomes per cell:
+
+| Method | Visual AntMaze | FourRoom | Push-T |
+| :--- | ---: | ---: | ---: |
+| Native H-JEPA L3 | 74.00 | 91.33 | 10.67 |
+| SHSE-P | **78.67** | 95.33 | **11.33** |
+| SHSE-R | 78.00 | **96.67** | 10.00 |
+
+The checkpoints are 42/43/44 on the same 50 tasks. Physical-step budgets are 350/210/90. Navigation intervals cluster by 50 tasks; overlapping Push-T windows cluster by 21 source episodes. AntMaze intervals include zero and the task panel was reused during development. FourRoom's unadjusted intervals exclude zero, while multiplicity-adjusted lower bounds reach zero. Push-T establishes no net benefit. See [protocol](docs/PROTOCOL.md) and [saved results](results/main.csv).
+
+```bash
+shse results                         # Read existing released results
+python scripts/summarize_results.py  # Verify original CSV identities and saved intervals
+python verify_materials.py           # Verify release bytes
+```
+
+## Simulation videos
+
+[Native vs. SHSE-P: rescue](website/videos/antmaze-rescue.mp4) · [Counterexample](website/videos/antmaze-loss.mp4)
+
+The videos restore recorded MuJoCo integration states and render them at higher resolution, with equal physical-step playback. They do not run a policy or step the simulator. The first case succeeds at step 222 under SHSE-P; the second retains a case where native succeeds and SHSE-P fails. These are post-hoc qualitative examples. See [video provenance and regeneration](docs/VIDEOS.md).
+
+```bash
+shse video --trajectory examples/trajectories/antmaze_comparison.npz \
+  --case rescue --output ./outputs/antmaze-rescue.mp4
+```
 
 ## Repository guide
 
 ```text
-SHSE/
-├── paper/                      # v41 PDF, LaTeX, figures, tables, saved data
-├── reproducibility/
-│   ├── v30_snapshot/           # E040–E043, E045–E046, E049 source/config snapshots
-│   └── runs/                   # E044 and E059 source/config/result snapshots
-├── assets/                     # README artwork and its provenance
-├── docs/                       # Installation, environment reference, code/data map
-├── requirements/               # Evaluation and figure dependencies
-├── scripts/                    # Environment check and saved-result summary
-├── CITATION.cff
-└── MANIFEST_SHA256.json         # Release integrity manifest
+src/shse/              Core planner, guidance, state isolation and public CLI
+  backbones/           Adapter for one frozen H-JEPA backbone
+  evaluation/          Independent task loading, evaluation and receipts
+  visualization/       Observation encoding and saved-state video rendering
+  resources/           Packaged protocol configs, asset manifest, saved results
+  _vendor/             One attributed H-JEPA source version for checkpoint compatibility
+configs/               Named environment/method configurations
+examples/trajectories/ Portable saved-state video examples and rendering scene
+results/               Released per-task outcomes
+website/               Static project page and videos; GitHub Pages workflow included
+docs/                  Installation, protocol, reproduction and provenance
+tests/                 Historical behavior comparison and release checks
+paper/                 v41 manuscript, saved figures/tables and original evidence
 ```
 
-Start with [the code and data map](docs/CODE_AND_DATA.md) to locate the core `Commitment` implementation, experiment configurations, result CSVs, and provenance. E049 has a source/configuration snapshot but no standalone result table in this release. Selected case visualization arrays are included; full trajectories, all raw logs, and model weights are not bundled.
+The reference adapter in `tests/fixtures/` is a frozen test oracle, never used by the runtime. No evaluation reads an `Exxx` directory. See [migration and historical compatibility](docs/MIGRATION.md).
 
-## Related work and acknowledgments
+## Development
 
-SHSE builds on **[H-JEPA](https://arxiv.org/abs/2610.06805)** and its [implementation](https://github.com/kevinghst/H-JEPA). We thank the authors for releasing code, [checkpoints](https://huggingface.co/jepa-world-models/h-jepa), and [evaluation data](https://huggingface.co/datasets/jepa-world-models/h-jepa).
+```bash
+python -m pip install -e '.[dev]'
+# Planner tests also need torch and numpy (included in the eval extra).
+python -m pytest -q
+python -m http.server 8000 --directory website
+```
 
-Relevant background includes [LeWorldModel](https://arxiv.org/abs/2603.19312) and [Hierarchical Planning with Latent World Models](https://arxiv.org/abs/2604.03208). [D²PPO](https://doi.org/10.1609/aaai.v40i22.38959) and [OGPO](https://arxiv.org/abs/2601.20701) study generative policies; their policy-generation steps concern a different operation from SHSE's intermediate latent planning horizon. The manuscript's [bibliography](paper/sections/07_references.tex) contains the full references and the [related-work section](paper/sections/02_related_work.tex) explains these connections.
+[Validation evidence](validation/README.md) distinguishes unit tests, bounded GPU smoke tests, historical trace comparisons and full task reproduction. No full 1,350-outcome rerun is claimed by the engineering checks.
 
-Redistributed H-JEPA code retains its [MIT license](third_party/H-JEPA-LICENSE). The LNCS template retains its original notices. This release does not assign a new license to the manuscript or SHSE-specific material.
-
-## Citation
-
-If you use this work, please cite the author manuscript. GitHub's **Cite this repository** action is also available through [CITATION.cff](CITATION.cff).
+## Citation and license
 
 ```bibtex
 @misc{wang2026shse,
@@ -133,4 +145,6 @@ If you use this work, please cite the author manuscript. GitHub's **Cite this re
 }
 ```
 
-For questions about the release, please [open an issue](https://github.com/suooous/SHSE/issues). Corresponding author: Hejun Wu ([wuhejun@mail.sysu.edu.cn](mailto:wuhejun@mail.sysu.edu.cn)).
+SHSE software is MIT-licensed; see [LICENSE](LICENSE) for scope. The [H-JEPA license](third_party/H-JEPA-LICENSE) and original template notices are preserved. Manuscript and third-party figure rights are separate. We thank the [H-JEPA authors](https://github.com/kevinghst/H-JEPA) for their models, code and evaluation tasks.
+
+Questions: [open an issue](https://github.com/suooous/SHSE/issues) or contact Hejun Wu at [wuhejun@mail.sysu.edu.cn](mailto:wuhejun@mail.sysu.edu.cn).

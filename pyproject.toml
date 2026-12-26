@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shse"
+version = "1.0.0"
+description = "Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = {file = "LICENSE"}
+authors = [{name = "Guojie Wang"}, {name = "Haitao Wang"}, {name = "Guowei Zou"}, {name = "Hejun Wu"}]
+dependencies = []
+
+[project.optional-dependencies]
+eval = ["torch==2.7.1", "torchvision==0.22.1", "torchaudio==2.7.1", "numpy", "scipy", "einops", "loguru", "tabulate", "h5py", "hdf5plugin", "tqdm", "gdown", "typer", "rich", "hydra-core", "omegaconf", "scikit-learn", "pillow", "gymnasium==1.2.3", "mujoco==3.14.0", "dm-control==1.0.47", "ogbench==1.2.1", "pygame", "pymunk", "shapely", "minigrid", "opencv-python", "stable-baselines3", "imageio", "PyOpenGL", "huggingface-hub", "stable-pretraining==0.1.7", "transformers>=4.50", "datasets>=4", "lightning>=2.5", "torchmetrics", "wandb", "decord", "matplotlib"]
+video = ["numpy", "pillow", "imageio", "imageio-ffmpeg", "mujoco==3.14.0", "ogbench==1.2.1", "dm-control==1.0.47"]
+dev = ["pytest>=8", "build", "playwright"]
+
+[project.scripts]
+shse = "shse.cli:main"
+
+[project.urls]
+Repository = "https://github.com/suooous/SHSE"
+Homepage = "https://suooous.github.io/SHSE/"
+Issues = "https://github.com/suooous/SHSE/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["shse*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+shse = ["resources/*", "_vendor/LICENSE", "_vendor/**/*.yaml", "_vendor/**/*.xml", "_vendor/**/*.png", "_vendor/**/*.jpg", "_vendor/**/*.stl", "_vendor/**/*.obj", "_vendor/**/*.json", "_vendor/**/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

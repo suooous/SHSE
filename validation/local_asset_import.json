@@ -1,0 +1,6 @@
+{
+  "command": "shse assets fetch --environment antmaze --from-local CACHE --assets NEW_CACHE",
+  "verified_files": 3,
+  "all_sha256_match": true,
+  "scope": "Copied into a separate cache; no symbolic links or original experiment paths required at runtime."
+}

@@ -1,0 +1,7 @@
+{
+  "environment": "fourroom",
+  "method": "native",
+  "checkpoint_seed": 42,
+  "tasks": "0:50",
+  "protocol": "paired-v41"
+}

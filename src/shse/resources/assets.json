@@ -1,0 +1,170 @@
+{
+  "models/ant/ant_hjepa_l3/seed42/ant_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "ant/ant_hjepa_l3/seed42/ant_hjepa_l3_object.ckpt",
+    "sha256": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+    "bytes": 139538683
+  },
+  "models/ant/ant_hjepa_l3/seed42/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "ant/ant_hjepa_l3/seed42/normalizer.pt",
+    "sha256": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "bytes": 3071
+  },
+  "models/ant/ant_hjepa_l3/seed43/ant_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "ant/ant_hjepa_l3/seed43/ant_hjepa_l3_object.ckpt",
+    "sha256": "425d5e06f919c001bbe1ffa13d5e1039bde68f2b0340851342fcc5e44671352b",
+    "bytes": 139538683
+  },
+  "models/ant/ant_hjepa_l3/seed43/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "ant/ant_hjepa_l3/seed43/normalizer.pt",
+    "sha256": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "bytes": 3071
+  },
+  "models/ant/ant_hjepa_l3/seed44/ant_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "ant/ant_hjepa_l3/seed44/ant_hjepa_l3_object.ckpt",
+    "sha256": "40e53bf9e8dc6101abf5c606d61597e412c261a82671da86b559fb4a84ce5637",
+    "bytes": 139538683
+  },
+  "models/ant/ant_hjepa_l3/seed44/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "ant/ant_hjepa_l3/seed44/normalizer.pt",
+    "sha256": "1e86ce0a72836c69455a73f614765b7c186bebeca0904be60a9db12ed889fb44",
+    "bytes": 3071
+  },
+  "models/fourroom/fourroom_hjepa_l3/seed42/fourroom_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "fourroom/fourroom_hjepa_l3/seed42/fourroom_hjepa_l3_object.ckpt",
+    "sha256": "d40d9f06279c4840e92330923dee437e7742df86bffb985285abf78f2f315163",
+    "bytes": 87128555
+  },
+  "models/fourroom/fourroom_hjepa_l3/seed42/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "fourroom/fourroom_hjepa_l3/seed42/normalizer.pt",
+    "sha256": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "bytes": 2239
+  },
+  "models/fourroom/fourroom_hjepa_l3/seed43/fourroom_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "fourroom/fourroom_hjepa_l3/seed43/fourroom_hjepa_l3_object.ckpt",
+    "sha256": "0b99116e132f7f738c47be055875dc2dd7040d10f5fc78ffa93c6ff3c6af89c0",
+    "bytes": 87128555
+  },
+  "models/fourroom/fourroom_hjepa_l3/seed43/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "fourroom/fourroom_hjepa_l3/seed43/normalizer.pt",
+    "sha256": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "bytes": 2239
+  },
+  "models/fourroom/fourroom_hjepa_l3/seed44/fourroom_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "fourroom/fourroom_hjepa_l3/seed44/fourroom_hjepa_l3_object.ckpt",
+    "sha256": "022432d85ddc12faf1328747a1e7d3cfd399757040c4b4d6788f418dfa28e794",
+    "bytes": 87128555
+  },
+  "models/fourroom/fourroom_hjepa_l3/seed44/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "fourroom/fourroom_hjepa_l3/seed44/normalizer.pt",
+    "sha256": "2bea02d68a9126303779a1bd9896191556b221d4723d2f0525ae9414e3fab9bf",
+    "bytes": 2239
+  },
+  "models/pusht/pusht_hjepa_l3/seed42/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "pusht/pusht_hjepa_l3/seed42/normalizer.pt",
+    "sha256": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "bytes": 2815
+  },
+  "models/pusht/pusht_hjepa_l3/seed42/pusht_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "pusht/pusht_hjepa_l3/seed42/pusht_hjepa_l3_object.ckpt",
+    "sha256": "98cc1a3849630ffab96f10fd4cab12ce7e689bcae719a4d76aff8c5cf1958f48",
+    "bytes": 141134971
+  },
+  "models/pusht/pusht_hjepa_l3/seed43/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "pusht/pusht_hjepa_l3/seed43/normalizer.pt",
+    "sha256": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "bytes": 2815
+  },
+  "models/pusht/pusht_hjepa_l3/seed43/pusht_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "pusht/pusht_hjepa_l3/seed43/pusht_hjepa_l3_object.ckpt",
+    "sha256": "574282558e714da43a0e9dacd6d62bdaf9c3fdf56c584097b8d178272062f08d",
+    "bytes": 141134971
+  },
+  "models/pusht/pusht_hjepa_l3/seed44/normalizer.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "pusht/pusht_hjepa_l3/seed44/normalizer.pt",
+    "sha256": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b",
+    "bytes": 2815
+  },
+  "models/pusht/pusht_hjepa_l3/seed44/pusht_hjepa_l3_object.ckpt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "model",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "filename": "pusht/pusht_hjepa_l3/seed44/pusht_hjepa_l3_object.ckpt",
+    "sha256": "70511cc73ac0b7315d4e7b3eb40b9a5f93a6108d0693c923533e360173ad2f97",
+    "bytes": 141134971
+  },
+  "tasks/antmaze.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "dataset",
+    "revision": "main",
+    "filename": "eval_trajs/ant/expert_grid_d3_n50.pt",
+    "sha256": "72325de082844e0fb85459ae970c2197dd9030edb1bab3891be9a18d465f4362",
+    "bytes": 155119789
+  },
+  "tasks/fourroom.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "dataset",
+    "revision": "main",
+    "filename": "eval_trajs/fourroom/fourroom_tp35_cross2_goal75_n50_d1.pt",
+    "sha256": "c2942918f7f6484de3b58f26023a8a49349da8d4bc82bb293e7347699c5f52ba",
+    "bytes": 573644209
+  },
+  "tasks/pusht.pt": {
+    "repo_id": "jepa-world-models/h-jepa",
+    "repo_type": "dataset",
+    "revision": "main",
+    "filename": "eval_trajs/pusht/goal_offset_75_val.pt",
+    "sha256": "588e8db4a6be13e41f00b83332906ac91bc6fda8e3e211a06c8a31431b0d0742",
+    "bytes": 564814221
+  }
+}

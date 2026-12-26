@@ -1,0 +1,29 @@
+{
+  "environment": "antmaze",
+  "method": "shse_r",
+  "checkpoint_seed": 42,
+  "task": 0,
+  "protocol": "paired-v41",
+  "status": "smoke_completed",
+  "success": false,
+  "steps": 12,
+  "error": null,
+  "model_sha256": "c55d9835d6c774da4363c45f8c390c8abed5a496282dd5b9815615e417f69f99",
+  "graphics": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "Tesla V100S-PCIE-32GB/PCIe/SSE2",
+    "version": "4.6.0 NVIDIA 550.163.01"
+  },
+  "side_calls": 1,
+  "native_seconds": 27.56552078202367,
+  "side_seconds": 4.717555180191994,
+  "side_restored": true,
+  "elapsed_seconds": 33.662929635029286,
+  "trajectory_sha256": "cc447d62d1ccc3bd1d6bc939a3468697b2200c16b78d90057b8b4f530a6f4cbc",
+  "runtime": {
+    "python": "3.11.13",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "gpu": "Tesla V100S-PCIE-32GB"
+  }
+}

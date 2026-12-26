@@ -1,0 +1,7 @@
+{
+  "environment": "pusht",
+  "method": "shse_p",
+  "checkpoint_seed": 42,
+  "tasks": "0:50",
+  "protocol": "paired-v41"
+}

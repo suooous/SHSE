@@ -1,0 +1,36 @@
+[
+  {
+    "environment": "antmaze",
+    "method": "shse_r",
+    "task": 0,
+    "checkpoint_seed": 42,
+    "physical_steps": 12,
+    "actions_exact": true,
+    "max_action_abs_difference": 0.0,
+    "flags_exact": true,
+    "inputs_exact": true,
+    "integration_states_exact": true
+  },
+  {
+    "environment": "fourroom",
+    "method": "shse_p",
+    "task": 0,
+    "checkpoint_seed": 42,
+    "physical_steps": 12,
+    "actions_exact": true,
+    "max_action_abs_difference": 0.0,
+    "flags_exact": true,
+    "inputs_exact": true
+  },
+  {
+    "environment": "pusht",
+    "method": "shse_r",
+    "task": 0,
+    "checkpoint_seed": 42,
+    "physical_steps": 12,
+    "actions_exact": true,
+    "max_action_abs_difference": 0.0,
+    "flags_exact": true,
+    "inputs_exact": true
+  }
+]
