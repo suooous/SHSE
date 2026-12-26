@@ -4,7 +4,7 @@
 
 ### Short-Horizon Planning with Long-Horizon Guidance<br>in Hierarchical World Models
 
-Guojie Wang · Haitao Wang · Guowei Zou · Hejun Wu<br>
+[Guojie Wang](https://scholar.google.com/citations?user=X5e0UiQAAAAJ) · Haitao Wang · Guowei Zou · Hejun Wu<br>
 中山大学
 
 [**论文**](paper/SHSE_v41.pdf) · [**项目主页**](https://suooous.github.io/SHSE/) · [**视频**](#仿真视频) · [**English**](README.md)
