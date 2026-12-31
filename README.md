@@ -7,8 +7,9 @@
 [Guojie Wang](https://scholar.google.com/citations?user=X5e0UiQAAAAJ) · Haitao Wang · Guowei Zou · Hejun Wu<br>
 Sun Yat-sen University
 
-[**Paper**](paper/SHSE_v41.pdf) · [**Project page**](https://suooous.github.io/SHSE/) · [**Videos**](#simulation-videos) · [**中文**](README_zh.md)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.47561-b31b1b.svg)](https://arxiv.org/abs/2612.47561)
 
+[**Paper**](https://arxiv.org/pdf/2612.47561) · [**Project page**](https://suooous.github.io/SHSE/) · [**Videos**](#simulation-videos) · [**中文**](README_zh.md)
 </div>
 
 <p align="center">
@@ -160,17 +161,19 @@ The first two commands verify saved results and release bytes without a model ro
 
 </details>
 
+
 ## Citation
 
-This release accompanies the v41 author manuscript.
+If you find SHSE useful in your research, please consider citing our paper.
 
 ```bibtex
-@misc{wang2026shse,
-  title = {SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models},
-  author = {Wang, Guojie and Wang, Haitao and Zou, Guowei and Wu, Hejun},
-  year = {2026},
-  howpublished = {Author manuscript},
-  url = {https://github.com/suooous/SHSE}
+@article{wang2026shse,
+  title   = {{SHSE}: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models},
+  author  = {Wang, Guojie and Wang, Haitao and Zou, Guowei and Wu, Hejun},
+  journal = {arXiv preprint arXiv:2612.47561},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.47561},
+  url     = {https://arxiv.org/abs/2612.47561}
 }
 ```
 
